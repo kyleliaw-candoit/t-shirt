@@ -1,6 +1,14 @@
 # Still a Find launch preparation
 
-## Current checkpoint — November 13, 2026
+## Current domain checkpoint — December 11, 2026
+
+**stillafind.com is registered and Active in Cloudflare.** Initial one-year purchase: **USD $11.17**, using Kyle's business card. Expiration: **December 11, 2027**. **Auto-renewal is off.** The renewal display was $11.17/year at purchase; recheck the live amount before renewing.
+
+Read the [canonical domain registration and renewal record](Domain-Registration-20261211.md). [Issue #161](https://github.com/kyleliaw-candoit/t-shirt/issues/161) owns the **November 11, 2027 renewal decision**, one calendar month before expiration. A one-time reminder is active for that morning in America/Chicago. Renewal is conditional on Kyle's decision and approval of the then-current charge; neither the task nor reminder authorizes a purchase.
+
+This completed registration supersedes older domain “not acquired” and purchase-preparation statements below. It does not establish trademark clearance, a connected storefront, DNS/email readiness or public-launch approval. [Issue #146](https://github.com/kyleliaw-candoit/t-shirt/issues/146) remains the mutable launch/legal-work tracker. Other November status rows below are dated history, not a fresh full-project audit.
+
+## Previous checkpoint — November 13, 2026
 
 Coordinator: **Main**, under Kyle's registration/launch-support mandate. Shared tracker: [Issue #146](https://github.com/kyleliaw-candoit/t-shirt/issues/146). Creative session paused; no duplicate Dot assignment or background task started.
 
