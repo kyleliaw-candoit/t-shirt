@@ -1,5 +1,13 @@
 # Still a Find launch preparation
 
+## Current legal-review checkpoint — December 14, 2026
+
+Kyle ruled out SMU's several-months-to-one-year interview wait as a **hard stop**. Intake preparation is stopped; private-counsel preparation proceeds without waiting for December 18.
+
+Read the [private trademark review packet](Private-Trademark-Review-20261214.md): two exact **UNSENT** quote requests, verified public contacts and advertised fee distinctions, current versus historical evidence, prepared application facts, and next approval. No legal engagement, payment, application or launch authorized. Name status remains **Caution / incomplete**.
+
+The December 11 SMU follow-up was sent; December 14 checks found no reply. The existing response watch was not changed by this documentation update. Older clinic/domain/EIN/sample pending notes below remain dated history; #146 and newer checkpoints govern.
+
 ## Current domain checkpoint — December 11, 2026
 
 **stillafind.com is registered and Active in Cloudflare.** Initial one-year purchase: **USD $11.17**, using Kyle's business card. Expiration: **December 11, 2027**. **Auto-renewal is off.** The renewal display was $11.17/year at purchase; recheck the live amount before renewing.
