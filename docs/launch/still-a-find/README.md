@@ -1,6 +1,16 @@
 # Still a Find launch preparation
 
-## Current legal-review checkpoint — December 14, 2026
+## Current Markify report checkpoint — December 14, 2026
+
+**US Full report received and reviewed; name status remains Caution / incomplete.** Read the [report review and conclusion](Markify-Report-Review-20261214.md), [original 1,052-page PDF](evidence/Markify-STILL-A-FIND-US-Full-20261214.pdf), [source record](evidence/Markify-20261214-Source-Record.md) and [2,776-entry navigation index](evidence/Markify-20261214-Record-Index.tsv).
+
+Whole-report screening found no exact STILL A FIND name in the extracted trademark-result inventory. Priority comparisons include STEELFIN, STILL / STILL. clothing applications, STELLA & FINNS, STYLLA, A LITTLE FIND, STILL A HOMO and I AM A RARE FIND. These are review priorities, not proven legal barriers. Still Fine Designs/Apparel/Co remains unresolved; the report names them only in the order comment. Its state-source dates vary, including Texas September 22, 2025. Automated social checks omit Instagram and flag Facebook unavailable without establishing ownership.
+
+Next: verify the material official records and missing common-law leads, reconcile newer Texas correspondence, and clarify report coverage before a filing/launch recommendation. The review includes an **unsent** Markify clarification draft; no new outreach, spend, filing or public launch occurred. Class 35 was searched, not approved for filing. The $169 actual expense is recorded as FIN-0006 in separate bookkeeping PR #154; do not duplicate it.
+
+This checkpoint supersedes the earlier private-counsel preparation queue: SMU is ruled out for delay, Vargas for cost, and Das outreach remains on hold. Any later professional advice should address concrete remaining ambiguities with an exact bounded quote. Main owns execution through [Issue #146](https://github.com/kyleliaw-candoit/t-shirt/issues/146).
+
+## Earlier legal-review checkpoint — December 14, 2026 (superseded by Markify review above)
 
 Kyle ruled out SMU's several-months-to-one-year interview wait as a **hard stop**. Intake preparation is stopped; private-counsel preparation proceeds without waiting for December 18.
 
