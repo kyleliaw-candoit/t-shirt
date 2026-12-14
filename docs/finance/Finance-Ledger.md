@@ -2,8 +2,8 @@
 title: Finance Ledger
 owner: Finance Analyst
 status: Active
-version: 0.6
-last_updated: 2026-11-13
+version: 0.7
+last_updated: 2026-12-14
 ---
 
 # Finance Ledger
@@ -28,20 +28,22 @@ Amounts should be recorded in the transaction currency. Do not infer taxes, fees
 | FIN-0004 | 2026-10-23 | Expense | 46.01 | USD | Printful | Product samples | R012 — antiques / vintage (Still a Find; formerly Worth the Detour) | — (R012 production sample testing) | First sample order PF182528033: A3, T-E-A and N-D-B; three Comfort Colors 1717 shirts | No | Founder confirmed purchase; order confirmation verifies $46.01 and states Credit Card. November 13 provider audit shows a completed matching card-funded wallet deposit and order debit; count the purchase once. [Evidence and breakdown](evidence/2026-10-23-Printful-PF182528033.md). Date is America/Chicago; vendor displays Oct 24 UTC. Bank/card statement settlement not reconciled. |
 | FIN-0005 | 2026-10-25 | Expense | 16.21 | USD | Printful | Product samples | R012 — antiques / vintage (Still a Find; formerly Worth the Detour) | — (R012 garment comparison) | Second sample order PF182807793: T-E-A on Gildan 64000 Softstyle, Charcoal / M, front DTG, quantity 1 | No | Founder confirmed purchase; supplied checkout screenshot verifies $9.63 fulfillment + $4.95 shipping + $0.40 surcharge + $1.23 tax = $16.21. [Evidence and breakdown](evidence/2026-10-25-Printful-PF182807793.md). Screenshot alone is not a paid receipt; October 25 order confirmation now verifies Printful Wallet and $16.21. November 13 provider audit shows completed matching deposit/order debit. Bank/card statement settlement remains unreconciled. C3B removed and not purchased. |
 
+| FIN-0006 | 2026-12-14 | Expense | 169.00 | USD | Markify AB | Trademark search | Still a Find | — (brand registration preparation) | One US Full Comprehensive word-mark search for STILL A FIND, classes 25 and 35; order 2380477 | No | Stripe-issued Markify receipt #1035-9410 confirms $169.00 paid; Main verified order/report in the authenticated account. [Evidence and reconciliation](evidence/2026-12-14-Markify-2380477.md). Bank/card statement settlement remains unreconciled. |
+
 ---
 
 # Running Summary
 
-Transactions through 2026-10-25; evidence refreshed 2026-11-13 (recorded transactions only; not a complete bank reconciliation):
+Transactions through 2026-12-14; evidence refreshed 2026-12-14 (recorded transactions only; not a complete bank reconciliation):
 
-- **Recorded expenses:** $479.08
+- **Recorded expenses:** $648.08
 - **Recorded revenue:** $0.00
-- **Net recorded cash flow:** -$479.08
+- **Net recorded cash flow:** -$648.08
 - **Known recurring commitments:**
   - $106.40/month for ChatGPT Pro 5x, subject to future plan/pricing changes
   - $10.46/year for `worth-the-detour.com`, subject to future registrar pricing / renewal decisions
 
-Matching Printful wallet funding and order debits are not separate sample expenses. No quotes, later renewals or refunds were added by the November 13 evidence refresh.
+Matching Printful wallet funding and order debits are not separate sample expenses. FIN-0006 adds the one-time paid Markify search once. These totals cover only rows recorded here, not all company spending or a complete bank reconciliation.
 
 ---
 
