@@ -4,10 +4,16 @@ brand: Worth the Detour (working / replacement under review)
 opportunity: R012 — Antiques Treasure Hunters
 owner: Brand Manager
 status: Still a Find + new consumer-facing line are current branding champion; name remains provisional
-last_updated: 2026-10-22
+last_updated: 2026-12-15
 ---
 
 # R012 Brand Renaming Shortlist
+
+## December 15, 2026 — backup comparison after Markify
+
+Still a Find remains the current champion, with Caution / incomplete name-risk status. Kyle authorized Brand Manager and Main to recover historical runners-up and brainstorm alternatives. The [completed joint review](R012-Backup-Name-Review-20261215.md) records eight new proposals, the October 22 shortlist recovered from open PR #143, fresh bounded federal/commercial checks and two registrar offers.
+
+**Recommended backups for comparison: Rummalark and A Fine Excuse**, both Caution / incomplete. A Worthy Tagalong is an unscreened reserve; no new proposal clearly displaced the champion. Kyle's earlier preference for Still a Find over A Fine Excuse is preserved. These are specialist recommendations, not a Founder replacement decision or legal clearance. Approved positioning, line and no-branding-on-shirt-artwork rule remain unchanged; no acquisition, filing or public migration is authorized by this record.
 
 ## October 22, 2026 — current branding champion
 
