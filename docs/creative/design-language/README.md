@@ -8,7 +8,7 @@ Founder approved separating **composition**, **visual treatment** and **Visual V
 
 ## Method evaluation and blind comparison — December 15
 
-Founder approved the [evaluation rubric](Visual-Method-Evaluation-Rubric.md) and an [original one-concept comparison](applications/METHOD-COMPARISON-01/Protocol.md). The review will use anonymous A/B labels with common inputs and budget. Detailed condition mapping and the initial assessment are withheld until the first review. This is a method experiment; existing approved product masters remain unchanged.
+Founder approved the [evaluation rubric](Visual-Method-Evaluation-Rubric.md). The [original one-concept comparison](applications/METHOD-COMPARISON-01/README.md) now shows anonymous A/B designs with common inputs, budget, garment and placement, and awaits blind Founder feedback. Each condition used one generation with no repairs. The protocol was frozen before generation; condition mapping and the frozen initial assessment remain withheld until the first review. This is a method experiment; existing approved product masters remain unchanged.
 
 ## Purpose and boundaries
 

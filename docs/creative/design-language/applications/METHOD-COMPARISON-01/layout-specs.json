@@ -1,0 +1,61 @@
+{
+  "status": "aesthetic simulation; not provider-verified production geometry",
+  "blank": {
+    "path": "../CAR-WRONG-04/blanks/Ivory.png",
+    "sha256": "c6d918d6360e463bf188c5dde453d055997cd0b97d207ba51e5ddf1fc47a37d7",
+    "model": "Comfort Colors 1717",
+    "color": "Ivory",
+    "underlay": "#fff4d9",
+    "pixels": [
+      602,
+      602
+    ]
+  },
+  "geometry": {
+    "center_x_px": 303,
+    "print_origin_y_px": 97,
+    "pixels_per_nominal_inch": 17.8,
+    "top_from_print_origin_in": 2,
+    "canvas_in": [
+      12,
+      16
+    ]
+  },
+  "tested_widths_in": [
+    8.5,
+    10
+  ],
+  "selected_common_width_in": 10,
+  "selection_reason": "Both fit the shared canvas at 10 inches and retain readable headline and response in the enlarged review. Larger of the preregistered widths selected for both.",
+  "rendering": "Inkscape; SVG placement of byte-identical generated PNGs; alpha-bound viewBox; aspect ratio retained",
+  "artwork": {
+    "A": {
+      "native_pixels": [
+        1435,
+        1096
+      ],
+      "visible_alpha_bounds": [
+        11,
+        15,
+        1424,
+        1082
+      ],
+      "alpha_threshold": 16,
+      "sha256": "744f3cc55adebe337e7d9e02ec865e5aa044c074dabe6f5269dcfe97ef69a4d5"
+    },
+    "B": {
+      "native_pixels": [
+        1536,
+        1024
+      ],
+      "visible_alpha_bounds": [
+        44,
+        12,
+        1485,
+        1014
+      ],
+      "alpha_threshold": 16,
+      "sha256": "c0bf32f6cf3617bc53d86009ac92724e6c12bda34a22e1d46b218a83261c2d44"
+    }
+  }
+}

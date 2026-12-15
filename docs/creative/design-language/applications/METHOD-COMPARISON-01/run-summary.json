@@ -1,0 +1,38 @@
+{
+  "experiment": "METHOD-COMPARISON-01",
+  "review_status": "awaiting blind Founder feedback",
+  "protocol_commit": "83b1d2297106e7598b8b6801115d0d3831c2ff10",
+  "configuration": "same available built-in imagegen default; transparent_background=true; new-image requests; no references passed",
+  "backend_model_version": "not exposed",
+  "seed": "not exposed",
+  "calls": {
+    "A": {
+      "initial_generations": 1,
+      "technical_repairs": 0,
+      "discarded_candidates": 0,
+      "label": "A",
+      "started_at": "2026-12-15T16:55:59.112Z",
+      "finished_at": "2026-12-15T16:56:31.556Z",
+      "elapsed_seconds": 32.444,
+      "attempt": 1
+    },
+    "B": {
+      "initial_generations": 1,
+      "technical_repairs": 0,
+      "discarded_candidates": 0,
+      "label": "B",
+      "started_at": "2026-12-15T16:55:59.113Z",
+      "finished_at": "2026-12-15T16:56:49.791Z",
+      "elapsed_seconds": 50.678,
+      "attempt": 1
+    }
+  },
+  "preparation_time": "not measured",
+  "monetary_cost": "not exposed",
+  "common_width_in": 10,
+  "other_width_inspected_in": 8.5,
+  "method_mapping": "withheld until after first Founder feedback",
+  "initial_assessment": "frozen in sealed-evaluation.json",
+  "rubric_outcome": "pending blind feedback and disclosure; no general superiority claim",
+  "production_status": "concept review only; existing approved artwork unchanged"
+}

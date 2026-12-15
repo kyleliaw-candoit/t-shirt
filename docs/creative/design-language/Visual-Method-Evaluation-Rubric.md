@@ -37,4 +37,4 @@ Continue using the revised method provisionally when it produces useful executio
 
 ## Current application
 
-[METHOD-COMPARISON-01](applications/METHOD-COMPARISON-01/Protocol.md) is the authorized one-concept blind smoke test. It holds concept and broad family selection fixed, so it tests execution guidance within that choice. It does not establish superiority across family selection, other concepts, physical printing or customer demand.
+[METHOD-COMPARISON-01](applications/METHOD-COMPARISON-01/README.md) is the authorized one-concept blind smoke test. Both designs and the frozen initial assessment are complete; Founder feedback is pending. It holds concept and broad family selection fixed, so it tests execution guidance within that choice. It does not establish superiority across family selection, other concepts, physical printing or customer demand.
