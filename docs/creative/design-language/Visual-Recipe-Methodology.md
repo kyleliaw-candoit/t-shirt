@@ -1,8 +1,8 @@
 # Visual recipe methodology: composition, treatment and voice
 
-Owner: Creative Director · Version 0.1 · December 15, 2026 (America/Chicago)
+Owner: Creative Director · Version 0.2 · December 15, 2026 (America/Chicago)
 
-**Status:** Founder authorized this working approach and its first 24-design trial. The analysis and recipe interpretations are provisional. This is a refinement of the existing image-native workflow, not a new approval gate. Historical family cards and approved designs stay intact.
+**Status:** Founder authorized this working approach and its first 24-design trial. The analysis and recipe interpretations are provisional. This is a refinement of the existing image-native workflow, not a new approval gate. Historical family cards and approved designs stay intact. The four v0.2 clarifications below are pilot-driven Creative Director recommendations, not yet Founder-reviewed.
 
 ## The agreed distinction
 
@@ -22,10 +22,10 @@ Keep the concept's mechanism, audience meaning and wording distinguishable from 
 
 1. **Recover the source.** Reuse retained full images and source records, preserving IDs, creator/seller information, image hashes, capture dates, commercial signals and known dependencies. View the full garment and useful details; identify folds, crops, props and missing views. Do not silently substitute a newer listing image.
 2. **Describe composition and treatment.** State the relationships that another designer would have to reproduce, not just the objects present. Separate observation, seller-listed facts, interpretation and a proposed adaptation. Estimate proportions only where useful; state the denominator and uncertainty. Do not invent physical print dimensions or font identities.
-3. **Interpret Visual Voice.** Use one concise phrase, supported by two or three visible relationships. Separate the visual contribution from what the caption, depicted action or subject supplies. Preserve uncertainty or plausible alternative readings.
+3. **Interpret Visual Voice.** Use one concise phrase, identifying the dominant visual driver and a supporting or counteracting relationship. Separate visual delivery from the attitude supplied by the caption, depicted action or subject; allow a mixed reading when they conflict. Preserve uncertainty or plausible alternative readings.
 4. **Compare close and distant neighbors.** Include similar compositions with different voices, different compositions with related voices, and useful examples outside the existing families. State the art-direction choice each comparison changes. A contrast is useful even if it disproves a previous grouping.
 5. **Recombine into usable direction.** Write the essential combination of composition, treatment, intended voice and garment relationship. Include a permitted adaptation and a specific change likely to break or alter the effect. Preserve originality: transfer relationships, not distinctive captions, characters or artwork.
-6. **Decide the appropriate scope.** Retain a broad family as a retrieval aid. Add a finer variant only when it resolves a different selection or execution decision. Changed subject, wording or color alone is insufficient. Keep a single-source possibility provisional; leave examples unassigned where a new family would add no practical value.
+6. **Decide the appropriate scope.** Retain a broad family as a retrieval aid. Add a finer variant only when it resolves a different selection or execution decision. Changed subject, wording or color alone is insufficient. Keep a single-source possibility provisional; leave examples unassigned where a new family would add no practical value. If a defining attribute is visibly absent, append a corrected retrieval recommendation rather than forcing a subtype. Preserve the old assessment.
 7. **Freeze the assessment.** Record the Creative Director's judgment before Founder feedback; append feedback and revisions separately. Internal interpretation and aesthetic approval do not establish customer demand, print fidelity or creator intent.
 
 ## Minimum useful source record
@@ -48,7 +48,7 @@ Each operational recipe or variant should answer these together:
 1. **Use and intent:** semantic job, suitable audience/context hypothesis and intended Visual Voice.
 2. **Composition:** hierarchy, shape, proportions, grouping and spacing behavior.
 3. **Treatment:** compatible type, drawing, edges, palette and finish, with their interactions explained.
-4. **Garment relationship:** how cloth color, visible footprint, placement and print process contribute; label unverified physical properties.
+4. **Garment relationship:** how cloth color, visible footprint, placement and print process contribute; identify which are flexible versus effect-dependent, and label unverified physical properties. A changed medium or placement may need its own direction. Describe visual prominence separately from physical or apparent footprint.
 5. **Essential versus flexible:** what must survive an adaptation and what can vary while preserving the effect.
 6. **Boundaries:** a neighboring treatment, failure conditions and a counterfactual change likely to shift the voice.
 7. **Evidence:** source images, actual application evidence, dependence/attribution limits and interpretation confidence.
@@ -73,3 +73,14 @@ Record explicit retain/refine/hold conclusions and counterexamples. Do not claim
 This document refines the [recipe bank](README.md), [Creative Director Methodology §9.1](../../company/Creative-Director-Methodology.md#91-design-language-recipes-and-judgment) and [T-shirt Design Playbook](../../company/Creative-Director-Tshirt-Design-Playbook.md). The [garment and placement workflow](Garment-and-Placement-Workflow.md) still governs execution. The [December 15 discussion](reviews/2026-12-15-Recipe-Specificity-and-Source-Expansion.md) preserves the rationale and later expansion plan.
 
 Preserve front-graphic admission, licensed/celebrity-dependent exclusions, source attribution and commercial-signal limits. A visible front does not verify a blank back. Embroidery, fabric appearance and distressed pixels do not establish a DTG outcome. Historical brand marks can be observed but are not proposed R012 print content. No new collection, product design, production release, purchase or merge is authorized by this methodology alone.
+
+## Pilot refinement — version history
+
+Version 0.1 and the 24-source cohort were committed before new interpretation in [dbd07ef](https://github.com/kyleliaw-candoit/t-shirt/commit/dbd07ef3bcb6bb7142f2370683f51945a1dc71cf). The [completed pilot](pilot-02-voice/README.md) retains its source-by-source assessment and six illustrative recipe directions. Version 0.2 retains the same three dimensions and sharpens four rules:
+
+1. Name the dominant visual driver and one interaction, rather than attach a voice adjective to an attribute inventory.
+2. Distinguish visual delivery from semantic attitude; a rough cartoon can underplay an aggressive premise, and delicate script can carry assertive wording.
+3. Correct a misleading family association when its defining visual attribute is absent, without overwriting the earlier record.
+4. Mark garment, placement and medium choices as flexible or effect-dependent; wide can be quiet and large can be friendly. Changing a source-dependent process requires a new application judgment.
+
+These clarifications are incorporated in the workflow above. They do not add a fourth analytical axis, a fixed voice taxonomy, scoring or an approval step. The same analyst authored the method and pilot; independent agreement and improvement in actual original artwork remain untested. Follow the pilot's bounded application recommendation before claiming transfer effectiveness.

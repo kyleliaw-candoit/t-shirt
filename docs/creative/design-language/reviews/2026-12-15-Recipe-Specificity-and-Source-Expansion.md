@@ -2,7 +2,7 @@
 
 Owner: Creative Director · Founder discussion · America/Chicago
 
-**Current status:** Founder subsequently approved the three-part approach and authorized recording it, trying it on 24 retained designs, and evaluating needed adjustments. See the [working methodology](../Visual-Recipe-Methodology.md). The earlier discussion below is preserved as history; its pause is superseded by this authorization. Merge, new artwork and broader collection remain separate.
+**Current status:** Founder subsequently approved the three-part approach and authorized recording it, trying it on 24 retained designs, and evaluating needed adjustments. The [24-design pilot is complete](../pilot-02-voice/README.md), with six provisional directions and four clarifications incorporated into [method v0.2](../Visual-Recipe-Methodology.md). The Creative Director recommends keeping the three-part structure; Founder review of results remains pending. The earlier discussion below is preserved as history; its pause is superseded by this authorization. Merge, new artwork and broader collection remain separate.
 
 **Earlier discussion status:** Founder endorsed recording the direction below. The proposed 24-design reanalysis pilot has not begun and is paused while we discuss how to capture visual personality and attitude. This record does not authorize a new artwork round, purchases, publication or a merge. Existing approved artwork, assessments and family records remain intact.
 
@@ -94,3 +94,7 @@ Finish defining how Visual Voice enters the pilot brief before beginning the 24-
 Founder: “Agreed. please record this new methodology and then try it on the first 24 designs and evaluate if we need to tweak the methodology.”
 
 Implement the three dimensions as interacting analytical views and recombine them into complete recipes. The pilot uses a purposive diagnostic set from the existing archive, consistent with the proposed selection of broad-family, boundary and unassigned references. Preserve the initial method and cohort before new interpretations; record pilot-driven changes afterward. No source-expansion scan or new product artwork is included in this authorization.
+
+## Pilot completion — December 15
+
+The [evaluation](../pilot-02-voice/README.md) records 24 new source analyses, six complete provisional directions, two proposed retrieval corrections and four method clarifications. The pre-pilot method/cohort were preserved in commit dbd07ef. The three-part structure remains; broader source expansion and original application artwork were not started. Existing approved designs and historical family/source records were preserved. The Founder also allowed model choice; this was not a model-comparison experiment.

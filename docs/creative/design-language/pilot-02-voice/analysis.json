@@ -1,0 +1,1147 @@
+[
+  {
+    "pilot_number": 1,
+    "id": "DLS-BEE-001",
+    "title": "Mama Bird Shirt for Women",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-001.md",
+    "image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-001-0.jpg",
+    "sha256": "06c081bc439bdeaceda72d920774ecefcf919c11f021546df07ccf7543a59a44",
+    "url": "https://www.thebeeandthefox.com/products/mama-bird-shirt",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-001"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Carry forward DLS-BEE-001 and its existing image/analysis in ../../discovery-28/BEE.md. Two compact lines of heavy rounded black serif type on pale fitted cotton tee. Lifestyle styling partly obscures the print; no illustration.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-BEE-001",
+      "composition": "Two centered, closely grouped lines; similar word weights; no icon or enclosing rule. Bare cloth isolates the compact block.",
+      "treatment": "Broad, heavy, softly bracketed serif capitals with rounded terminals and clear counters; dark lettering against a light tee. The letters are not condensed.",
+      "voice": "Warm, sturdy and assured. Broad soft letter shapes temper the weight; the unboxed block feels less forceful than the framed declaration in 03.",
+      "semantic": "Maternal affection comes principally from the wording. The visual treatment supplies warmth and solidity, not evidence of any wearer's personality.",
+      "direction": "Preserve generous letter breadth, soft serif construction and a short balanced stack. A different short affiliation can use the relationship; narrow capitals and a hard box would shift it toward a forceful label.",
+      "comparison": "Compare 02 and 03: the shared text-only stack hides materially different letter construction and intensity.",
+      "disposition": "Reindex in this pilot as a soft serif statement; retain DLF-001 only as a historical broad association, not a literal condensed-type recipe.",
+      "limit": "Hair and pose obscure edges; the lifestyle setting may contribute warmth. No exact font or physical footprint established."
+    },
+    "detail_evidence": {
+      "id": "DLS-BEE-001",
+      "source_image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-001-0.jpg",
+      "source_sha256": "06c081bc439bdeaceda72d920774ecefcf919c11f021546df07ccf7543a59a44",
+      "source_size": [
+        1000,
+        1500
+      ],
+      "crop_xyxy": [
+        340,
+        790,
+        800,
+        1040
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-01.jpg",
+      "annotation": "Broad soft serifs, open counters"
+    }
+  },
+  {
+    "pilot_number": 2,
+    "id": "DLS-BEE-002",
+    "title": "Here's to Strong Women Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-002.md",
+    "image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-002-0.jpg",
+    "sha256": "d839324f23f2ddc058bdfa401d893de18213bea978942c25cec934f9ebd8fa57",
+    "url": "https://www.thebeeandthefox.com/products/heres-to-strong-women",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-001"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Carry forward DLS-BEE-002 and its existing image/analysis in ../../discovery-28/BEE.md. Tall condensed gray capitals form two dominant lines under a small introductory line on pale fitted cotton. Original garment/color evidence and lighting uncertainty preserved.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-BEE-002",
+      "composition": "Small introductory line above two nearly equal dominant lines; centered, open stack without a box.",
+      "treatment": "Tall narrow dark capitals, relatively even stroke weight and restrained spacing on pale cloth; the small header leaves the two large lines dominant.",
+      "voice": "Direct and composed. Condensed vertical rhythm provides resolve while the open perimeter and subordinate header avoid the aggressive emphasis of 03.",
+      "semantic": "The wording supplies the solidarity message; the type contributes firmness. Two models wearing it are one artwork reference, not two independent observations.",
+      "direction": "Keep parallel main ideas at comparable weight and use a subordinate introduction only when the new copy needs it. Making one central word enormous changes the cadence and intensity.",
+      "comparison": "01 has softer, wider serifs; 03 has a hard enclosure and extreme middle-line emphasis.",
+      "disposition": "Retain as a useful DLF-001 anchor for an open condensed declaration; distinguish from boxed emphasis.",
+      "limit": "Perspective and fabric folds differ between the two worn views; no exact letter-spacing or garment measurement is inferred."
+    },
+    "detail_evidence": {
+      "id": "DLS-BEE-002",
+      "source_image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-002-0.jpg",
+      "source_sha256": "d839324f23f2ddc058bdfa401d893de18213bea978942c25cec934f9ebd8fa57",
+      "source_size": [
+        1000,
+        1500
+      ],
+      "crop_xyxy": [
+        200,
+        780,
+        900,
+        1030
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-01.jpg",
+      "annotation": "Tall narrow capitals, restrained header"
+    }
+  },
+  {
+    "pilot_number": 3,
+    "id": "DLS-ZZ-024",
+    "title": "Funny T-Shirt, Straight Outta Patience T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-024.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-024.jpg",
+    "sha256": "dc6ab6bc268e911ace8cac5d842398822a1b5b5fdbe40a713fd29cf6764a19f4",
+    "url": "https://www.zazzle.com/funny_t_shirt_straight_outta_patience_t_shirt-235226176704239643",
+    "contact_sheet": "assets/sheet-10.jpg",
+    "core_families": [
+      "DLF-001"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Black regular crew-neck with centered white rectangular label. STRAIGHT and PATIENCE occupy smaller top/bottom bands; oversized condensed OUTTA fills middle. Hard white rules enclose tightly stacked bold capitals; distressed gray-white texture. Cultural format allusion retained without character imagery; wording is complete, not a placeholder.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ZZ-024",
+      "composition": "A tight three-band rectangle with a disproportionately tall middle word; enclosing rules reinforce the block.",
+      "treatment": "Narrow white capitals on black, strong size contrast, hard rules and visibly uneven or worn-looking edges at the retained resolution.",
+      "voice": "Forceful and blunt. The boxed mass and outsized center word create visual insistence; apparent wear adds roughness without proving a printing technique.",
+      "semantic": "Impatience comes from the words. The familiar cultural format may also carry associations, so forcefulness cannot be attributed solely to geometry.",
+      "direction": "When emphasis is wanted, use one clear dominant verbal beat and readable supporting bands. Removing the box and evening the line weights would reduce insistence. Do not reuse the distinctive source formula as an original design.",
+      "comparison": "02 shares condensed uppercase but has an open perimeter and balanced dominant lines.",
+      "disposition": "Retain a framed-emphasis variant alongside the open declaration; do not make distress essential to either.",
+      "limit": "494-pixel promotional image; fine edge wear cannot distinguish intentional distress from reproduction artifacts. Creator attribution unresolved."
+    },
+    "detail_evidence": {
+      "id": "DLS-ZZ-024",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-024.jpg",
+      "source_sha256": "dc6ab6bc268e911ace8cac5d842398822a1b5b5fdbe40a713fd29cf6764a19f4",
+      "source_size": [
+        494,
+        494
+      ],
+      "crop_xyxy": [
+        155,
+        125,
+        330,
+        320
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-01.jpg",
+      "annotation": "Hard bands, extreme type-size contrast"
+    }
+  },
+  {
+    "pilot_number": 4,
+    "id": "DLS-RB-005",
+    "title": "Attempted Murder (White design) Essential T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-005.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-005.jpg",
+    "sha256": "083364836969f53eec7d668e7a9deb159221db32f8639a222c93f0292d035a1f",
+    "url": "https://www.redbubble.com/i/t-shirt/Attempted-Murder-White-design-by-jezkemp/9115097/z5wf",
+    "contact_sheet": "assets/sheet-05.jpg",
+    "core_families": [
+      "DLF-002"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Black essential tee with a single fine white serif sentence above two white crow silhouettes on a branch. Type is wider than bird group and substantial gap separates them. One-color, sparse composition centered high on chest; slender branch and normal-case serif line feel quieter than a heavy badge. Joke comprehension depends on crow-group word knowledge, a subject mechanism observation only.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-RB-005",
+      "composition": "One sentence above two bird silhouettes on a thin horizontal perch; a pronounced gap separates caption and image; open garment surrounds both.",
+      "treatment": "Fine normal-case serif caption and solid white silhouettes on black; minimal internal drawing detail.",
+      "voice": "Measured and matter-of-fact. Quiet typography and static silhouettes present the subject with little expressive flourish; this supports a deadpan reading when the premise is understood.",
+      "semantic": "The joke requires the bird-group meaning of murder. The visual execution alone is restrained, not inherently funny.",
+      "direction": "Use a recognizable simple object group, a modest caption and deliberate separation. A bold shout or animated face changes the delivery. Keep the context-bearing silhouette large enough to understand.",
+      "comparison": "21 uses the same crow premise in a serial panel arrangement; 05 achieves related restraint with detailed drawing instead of silhouettes.",
+      "disposition": "Retain DLF-002 as a retrieval family; specify the sober silhouette-and-caption delivery when executing.",
+      "limit": "600-pixel mockup; fine type and perch details are limited. Same premise as 21 does not mean duplicate artwork or independent concept evidence."
+    },
+    "detail_evidence": {
+      "id": "DLS-RB-005",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-005.jpg",
+      "source_sha256": "083364836969f53eec7d668e7a9deb159221db32f8639a222c93f0292d035a1f",
+      "source_size": [
+        600,
+        600
+      ],
+      "crop_xyxy": [
+        190,
+        180,
+        435,
+        330
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-01.jpg",
+      "annotation": "Fine serif caption, separated silhouettes"
+    }
+  },
+  {
+    "pilot_number": 5,
+    "id": "DLS-ETSY-010",
+    "title": "Funny Pigeon Comfort Colors Tshirt - That's Coo Graphic Tee - Bird Lover Shirts",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-010.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-010.jpg",
+    "sha256": "869e48975c5629e6f197e58d934d0facdcc8c3ed0737413cbd74bd394676929d",
+    "url": "https://www.etsy.com/listing/4448445020/funny-pigeon-comfort-colors-tshirt-thats",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-002"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Ivory roomy crew-neck on model. Medium-small teal pigeon rendered with vintage engraved/hatching texture, small uppercase THAT'S COO at upper left. Asymmetric bird-and-caption relationship with large blank torso area; single teal color on warm white. Seller watermark at lower right is not artwork.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ETSY-010",
+      "composition": "Detailed upright bird sits to the right of a small caption, whose baseline is above the bird's midpoint; an open, asymmetrical unit.",
+      "treatment": "Fine hatch-like teal marks describe a naturalistic bird; small plain capitals use the same ink against warm pale cloth.",
+      "voice": "Observant and gently offhand. Careful specimen-like drawing contrasts with the casual, small side caption; restricted color and empty cloth keep the delivery restrained.",
+      "semantic": "The phonetic joke comes from bird plus wording. Drawing seriousness helps the contrast; an engraving treatment does not automatically mean formal heritage.",
+      "direction": "Keep anatomical recognition and a lightly placed conversational aside. Subject and accent hue may change; a large rounded headline or thick cartoon outline would make the delivery more overtly playful.",
+      "comparison": "04 reaches related understatement through flat silhouettes; 06 uses rough cartoon drawing and different expressive cues despite a similarly isolated figure.",
+      "disposition": "Develop an observational vignette variant within the DLF-002 retrieval area; do not prescribe one drawing technique for all quiet work.",
+      "limit": "Seller watermark and styled accessories are not print content. Exact hatch fineness and printed dimensions remain unknown."
+    },
+    "detail_evidence": {
+      "id": "DLS-ETSY-010",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-010.jpg",
+      "source_sha256": "869e48975c5629e6f197e58d934d0facdcc8c3ed0737413cbd74bd394676929d",
+      "source_size": [
+        794,
+        783
+      ],
+      "crop_xyxy": [
+        300,
+        120,
+        570,
+        390
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-02.jpg",
+      "annotation": "Hatched drawing, small off-axis caption"
+    }
+  },
+  {
+    "pilot_number": 6,
+    "id": "DLS-ETSY-024",
+    "title": "Flight Was Never An Option Shirt, Funny Penguin Knife Tee, Sarcastic Dark Humor Gift, Retro Penguin Punk Graphic Comfort Chaotic T-shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-024.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-024.jpg",
+    "sha256": "bd44dd7872d0a20fce57bf6d63086e927d176b543ee986482303c541864f50c9",
+    "url": "https://www.etsy.com/listing/4512475221/flight-was-never-an-option-shirt-funny",
+    "contact_sheet": "assets/sheet-02.jpg",
+    "core_families": [
+      "DLF-002"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Charcoal folded crew-neck. Medium upright penguin holding knife, white/gray scratchy fill and muted brown/orange accents; small narrow irregular uppercase caption below. Sparse isolated character silhouette, no border. Knife and penguin visible at first glance; caption subordinate. Accepted organic appearance of same listing as ad28.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ETSY-024",
+      "composition": "Single upright character with a raised object; small narrow caption underneath; open perimeter on a folded dark tee.",
+      "treatment": "Uneven pale outline, rough speckled belly fill, minimal facial marks and limited muted orange accents; irregular thin capitals.",
+      "voice": "Scruffy and deadpan, with a defiant comic reading once the action is considered. The plain face, rough marks and spare delivery matter more than the absence of a border.",
+      "semantic": "The knife, animal and caption supply the aggressive absurdity. Texture alone is insufficient evidence for rebellion or menace.",
+      "direction": "Preserve simplified anatomy, intentional roughness and an underplayed caption. A polished naturalistic drawing would shift toward the observational delivery of 05; a smiling expressive face would make the gag broader.",
+      "comparison": "05 shares open figure-plus-caption space but needs a different drawing and lettering brief.",
+      "disposition": "Separate a rough cartoon delivery from DLF-002's observational variant; no new top-level family is needed.",
+      "limit": "Folded garment hides total footprint and placement. Rough pixels do not verify distress in the manufactured print."
+    },
+    "detail_evidence": {
+      "id": "DLS-ETSY-024",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-024.jpg",
+      "source_sha256": "bd44dd7872d0a20fce57bf6d63086e927d176b543ee986482303c541864f50c9",
+      "source_size": [
+        794,
+        794
+      ],
+      "crop_xyxy": [
+        220,
+        330,
+        610,
+        715
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-02.jpg",
+      "annotation": "Rough fill, irregular thin caption"
+    }
+  },
+  {
+    "pilot_number": 7,
+    "id": "DLS-HISTOREE-011",
+    "title": "Flying Tigers T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-011.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-HISTOREE-011.jpg",
+    "sha256": "d44192ce534d50bda0d3d493ca40022b5eb87a2f900c9ae5dc5f1cb3d24e703a",
+    "url": "https://historeetees.com/products/flying-tigers-t-shirt",
+    "contact_sheet": "assets/sheet-04.jpg",
+    "core_families": [
+      "DLF-003"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Dark navy arched slab-serif title caps a small wing emblem and a detailed side-view olive/brown aircraft on natural cream. A condensed date range, red/navy stars and tiny service labels form a narrower lower anchor. The plane stretches nearly the full graphic width. Distressed textures soften the illustration and type. Broad medium chest print with open gaps; tiny technical labels and aircraft detail reward close viewing.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-HISTOREE-011",
+      "composition": "Arched title over a wide side-view hero; small emblem above the hero and centered date/label group below create an orderly vertical hierarchy.",
+      "treatment": "Strong slab/serif capitals, detailed muted aircraft rendering, small rules and restrained red/navy accents on cream; worn-looking marks link type and illustration.",
+      "voice": "Formal and commemorative, with technical interest. Orderly framing, precise side view and subordinate annotations work together; neither an arch nor distress supplies the voice alone.",
+      "semantic": "Military-history associations and authenticity depend on the subject and labels. Those elements cannot be transferred indiscriminately to unrelated audience material.",
+      "direction": "Use a structurally clear hero and disciplined hierarchy with restrained annotations only when meaningful. Replace scene, copy and emblems with original relevant material. A lively cartoon pose changes the character substantially.",
+      "comparison": "08 shares an arch/hero/footer skeleton but reads mischievously; 09 is light and invitational rather than institutional.",
+      "disposition": "Retain a specific commemorative-object variant under DLF-003; do not call every member the same vintage voice.",
+      "limit": "Small source labels are visible but do not establish reproduction at a chosen print size. No claimed creator intention or historical-symbol reuse permission."
+    },
+    "detail_evidence": {
+      "id": "DLS-HISTOREE-011",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-HISTOREE-011.jpg",
+      "source_sha256": "d44192ce534d50bda0d3d493ca40022b5eb87a2f900c9ae5dc5f1cb3d24e703a",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "crop_xyxy": [
+        285,
+        240,
+        735,
+        575
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-02.jpg",
+      "annotation": "Arched title, technical hero, orderly footer"
+    }
+  },
+  {
+    "pilot_number": 8,
+    "id": "DLS-ETSY-022",
+    "title": "First of All, I'm a Delight Shirt Funny Raccoon Tshirt Sarcastic Quote Shirt Sarcasm Shirt Funny Animal Raccoon Tee Humor Graphic T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-022.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-022.jpg",
+    "sha256": "75b4a0c63dcf8360772a85eb5c157a5fa3d936d9ca57b932b3e859035b45a30d",
+    "url": "https://www.etsy.com/listing/4347191679/first-of-all-im-a-delight-shirt-funny",
+    "contact_sheet": "assets/sheet-02.jpg",
+    "core_families": [
+      "DLF-003"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Ivory crew-neck on model. Blue engraved/halftone-style dancing raccoon centrally framed by rust-red serif text arched above and straight below. Medium broad chest print, no border; two colored inks separate figure from phrase. Rolled sleeves and tucked hem are styling; seller marks are outside artwork.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ETSY-022",
+      "composition": "Centered lively figure between a broad arched opening and straight lower response; open gaps and perimeter.",
+      "treatment": "Blue engraved-looking fur marks, rust serif copy and an italic lower line on pale cloth; detailed rendering describes a physically implausible playful pose.",
+      "voice": "Sly and mischievous through a composed, old-fashioned presentation. The tension between earnest fine drawing, lively gesture and formal type is the useful combination.",
+      "semantic": "The boast supplies sarcasm; the character's gesture reinforces it. Hatching without that gesture and verbal relationship would not carry the same humor.",
+      "direction": "Preserve controlled type around an expressive original subject, with illustration and copy separated by palette role. Subject and hue can vary; a static technical pose would pull toward 07's formality.",
+      "comparison": "07 and 08 share architecture but require different hero behavior, type cadence and supporting detail.",
+      "disposition": "Specify a mischievous engraved-character variant beside the commemorative DLF-003 variant.",
+      "limit": "Hair, folds and seller overlays affect the photographed edges. Exact engraving or printing process is unverified."
+    },
+    "detail_evidence": {
+      "id": "DLS-ETSY-022",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-022.jpg",
+      "source_sha256": "75b4a0c63dcf8360772a85eb5c157a5fa3d936d9ca57b932b3e859035b45a30d",
+      "source_size": [
+        794,
+        596
+      ],
+      "crop_xyxy": [
+        230,
+        145,
+        580,
+        515
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-02.jpg",
+      "annotation": "Engraved marks, lively pose, warm/cool split"
+    }
+  },
+  {
+    "pilot_number": 9,
+    "id": "DLS-ZZ-040",
+    "title": "Vintage Bee and Wild Flowers  T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-040.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-040.jpg",
+    "sha256": "3fe9e334da60ca0b8b849b9c1cf32448d646f76906d33fae508c281082af8e5b",
+    "url": "https://www.zazzle.com/vintage_bee_and_wild_flowers_t_shirt-256385862165696722",
+    "contact_sheet": "assets/sheet-11.jpg",
+    "core_families": [
+      "DLF-003"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "White crew-neck with medium centered botanical illustration: ochre flowers, green stems and small bee, delicate naturalistic line/color treatment. Small curved uppercase motto wraps upper sides; larger Bee Kind script anchors bottom. Open oval-like composition without hard frame; narrow floral stems maintain abundant garment negative space.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ZZ-040",
+      "composition": "Slender botanical bouquet inside a loose curved motto, with a larger script phrase below; the result is an open oval, not a dense badge.",
+      "treatment": "Fine stems, small naturalistic flowers in soft ochre/green and restrained accents; small spaced capitals contrast with flowing black script on white.",
+      "voice": "Gentle and invitational. Delicate branching, air between stems and words, and the fluid lower phrase soften the enclosing arc.",
+      "semantic": "Kindness is explicit in the wording; botany supplies nature association. The soft impression is not proof of a gender preference.",
+      "direction": "Preserve the contrast of light botanical detail and fluent verbal anchor. A different botanical subject can fit; bold slab capitals and a heavy hero silhouette would change the impression toward an emblem.",
+      "comparison": "07 uses an arch but relies on weight and institutional order; 19 also feels personal through script but uses different placement and process.",
+      "disposition": "Keep a botanical invitation as a provisional DLF-003 boundary interpretation; one source does not justify a newly validated family.",
+      "limit": "494-pixel image limits fine detail; creator unknown. Styling and white ground may contribute to the soft reading."
+    },
+    "detail_evidence": {
+      "id": "DLS-ZZ-040",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-040.jpg",
+      "source_sha256": "3fe9e334da60ca0b8b849b9c1cf32448d646f76906d33fae508c281082af8e5b",
+      "source_size": [
+        494,
+        494
+      ],
+      "crop_xyxy": [
+        155,
+        160,
+        330,
+        345
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-03.jpg",
+      "annotation": "Fine stems, airy curved motto, script"
+    }
+  },
+  {
+    "pilot_number": 10,
+    "id": "DLS-SNORG-002",
+    "title": "Axolotl Questions Men's Classic Tee",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-002.md",
+    "image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-SNORG-002-0.jpg",
+    "sha256": "dd6f663193ca49d8eb21061253ac37e1803a79cb4e08394f2203f7588b021c1a",
+    "url": "https://www.snorgtees.com/products/axolotl-questions-mens-classic-tee",
+    "contact_sheet": "assets/sheet-08.jpg",
+    "core_families": [
+      "DLF-004"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Carry forward the existing visual analysis without repeating or replacing it: [Snorg initial research](../../discovery-28/SNORG.md).",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-SNORG-002",
+      "composition": "Rounded heading and lower word groups bracket three repeated seated characters; regular horizontal character rhythm anchors the centered block.",
+      "treatment": "Simple cyan figures, lavender rounded capitals and small dots/lines on dark navy; smooth outlines, smiling faces and restrained internal detail.",
+      "voice": "Friendly and encouraging. Repeated smiles, soft letter shapes and cool pastel contrast produce a welcoming character without requiring loose composition.",
+      "semantic": "The classroom pose and wordplay supply the curiosity message. The visual treatment makes that message approachable.",
+      "direction": "Use consistent character rhythm and related rounded type, allowing meaningful pose differences. Changing the scene is flexible; adding scratchy realism or severe condensed capitals would undermine the gentle delivery.",
+      "comparison": "12 is also friendly but achieves higher energy through irregular letters and competing line/solid masses; 11 is slower and storybook-like.",
+      "disposition": "Retain a neat cartoon-group delivery under DLF-004; friendly work need not be tightly interlocked or chaotic.",
+      "limit": "Source is a promotional mockup, not evidence of ink or fabric feel; physical print scale unverified."
+    },
+    "detail_evidence": {
+      "id": "DLS-SNORG-002",
+      "source_image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-SNORG-002-0.jpg",
+      "source_sha256": "dd6f663193ca49d8eb21061253ac37e1803a79cb4e08394f2203f7588b021c1a",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "crop_xyxy": [
+        325,
+        235,
+        675,
+        575
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-03.jpg",
+      "annotation": "Rounded figures, repeated poses, soft contrast"
+    }
+  },
+  {
+    "pilot_number": 11,
+    "id": "DLS-SLOTH-013",
+    "title": "Slow Hiking Society Snail T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-013.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-013.jpg",
+    "sha256": "662be4df483078a74359d8d2505ac55e0228360bf3182a18b48018808bb6280b",
+    "url": "https://slothhikingclub.com/products/slow-hiking-society-snail-t-shirt",
+    "contact_sheet": "assets/sheet-08.jpg",
+    "core_families": [],
+    "boundary_families": [
+      "DLF-003",
+      "DLF-004"
+    ],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Warm coral bold serif title occupies two offset lines above a smiling backpack-wearing snail and tall mushrooms. Cream, coral and olive flat fills are held by dark hand-drawn outlines; a smaller serif sentence anchors the bottom. Broad large center-front on pale sage, with mushroom height balancing the shorter snail. Cute character props supply hiking context; the lower sentence is much smaller than the title and image.",
+    "disposition": "boundary / partial relationship",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-SLOTH-013",
+      "composition": "Two offset title lines above a tall mushroom group and shorter character; a small footer spans the base. Unequal subject heights balance the open cluster.",
+      "treatment": "Coral serif lettering, soft flat fills and dark hand-drawn contours on pale sage; small interior lines add storybook detail without engraved density.",
+      "voice": "Companionable and unhurried. Soft shapes, calm face, muted colors and a settled scene outweigh the conventional serif framing.",
+      "semantic": "The snail, backpack and slogan provide the slow-hiking joke. The drawing treatment contributes warmth rather than proving the audience connection alone.",
+      "direction": "Preserve the calm scene balance and friendly contour treatment; let the new material determine the objects. Sharp angular lettering or high-contrast distressed engraving would change the mood.",
+      "comparison": "08 shares old-fashioned type but is more sly; 10 uses repeated cartoons with greater visual regularity; 22 shares storybook warmth in a very different composition.",
+      "disposition": "Retain the DLF-003/004 boundary as a useful bridge; specify a storybook treatment instead of forcing a single family assignment.",
+      "limit": "Seller-listed blank facts remain in the source record; staged boots and background are not garment features."
+    },
+    "detail_evidence": {
+      "id": "DLS-SLOTH-013",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-013.jpg",
+      "source_sha256": "662be4df483078a74359d8d2505ac55e0228360bf3182a18b48018808bb6280b",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "crop_xyxy": [
+        220,
+        200,
+        790,
+        705
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-03.jpg",
+      "annotation": "Storybook outlines, serif title, offset grouping"
+    }
+  },
+  {
+    "pilot_number": 12,
+    "id": "DLS-ETSY-025",
+    "title": "Tired Moms Coffee Club Shirt, Mom Life T-shirt, Coffee Lover Gift, Caffeinated Mama Tee, Iced Coffee Lover",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-025.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-025.jpg",
+    "sha256": "594012a58e13679f13d0d4f632be2bf2fd6dd847a3eda1e7a6b2594c3f1195e6",
+    "url": "https://www.etsy.com/listing/4486104985/tired-moms-coffee-club-shirt-mom-life-t",
+    "contact_sheet": "assets/sheet-02.jpg",
+    "core_families": [
+      "DLF-004"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Ivory roomy crew-neck on model. Very large coral-red playful irregular capitals surround cobalt-blue line drawings of mug and moka pot, with small flower doodles. TIRED MOMS top, COFFEE CLUB bottom, tiny handwritten signoff beside. Type and drawings tightly interlock into tall torso-filling composition; two bold colors against warm white.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ETSY-025",
+      "composition": "Large irregular word groups surround a mug/pot pair; varying letter heights, object handles and small script nest into a tall open cluster.",
+      "treatment": "Heavy coral letter mass contrasts with thin cobalt object contours and small doodles on ivory; letter wobble and line drawing create an informal hand-made appearance.",
+      "voice": "Bouncy and sociable. Uneven rhythm and warm/cool contrast produce energy, while rounded letter forms and airy object interiors keep it friendly.",
+      "semantic": "Exhaustion and coffee-club belonging come from the words and objects. Large footprint does not itself make the voice aggressive.",
+      "direction": "Preserve the intentional heavy-type/light-drawing contrast and uneven rhythm. Colors and objects may vary; making every element equally heavy would fill the breathing spaces and weaken the effect.",
+      "comparison": "10 is friendly through orderly cartoons; 03 is emphatic through enclosure. Similar visual prominence does not imply the same attitude.",
+      "disposition": "Keep as a DLF-004 interlock anchor, clarifying that compatible strokes need not have equal weight.",
+      "limit": "Pose and a cropped torso prevent exact footprint assessment. Tiny script and flowers need independent production-size checks."
+    },
+    "detail_evidence": {
+      "id": "DLS-ETSY-025",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-025.jpg",
+      "source_sha256": "594012a58e13679f13d0d4f632be2bf2fd6dd847a3eda1e7a6b2594c3f1195e6",
+      "source_size": [
+        794,
+        794
+      ],
+      "crop_xyxy": [
+        205,
+        160,
+        685,
+        705
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-03.jpg",
+      "annotation": "Irregular letter mass, thin object lines"
+    }
+  },
+  {
+    "pilot_number": 13,
+    "id": "DLS-BEE-003",
+    "title": "Feel Your Feelings | Fitted Ringer",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-003.md",
+    "image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-003-0.jpg",
+    "sha256": "1e9d170e6027f52c5267a8eb52774310b28ddb818e7f59cbce802e887e5ac3cd",
+    "url": "https://www.thebeeandthefox.com/products/feel-your-feelings",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-005"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Carry forward DLS-BEE-003 and its existing image/analysis in ../../discovery-28/BEE.md. Staggered chunky light mixed-case lettering on a warm dark fitted ringer echoes the collar/cuff trim. Original seller color naming and lighting uncertainty preserved.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-BEE-003",
+      "composition": "Three closely nested, staggered lines form an irregular compact word image; no supporting illustration or frame.",
+      "treatment": "Soft chunky mixed-case letters, changing widths and playful joins; light ink echoes the pale trim of a warm rust ringer.",
+      "voice": "Warm and candid with a buoyant rhythm. Soft letter construction and intimate grouping matter alongside the garment's coordinated trim.",
+      "semantic": "Emotional permission comes from the wording. Vintage styling and the photographed setting may amplify the nostalgic reading.",
+      "direction": "Preserve supple letter shapes and readable counter-space within close nesting. A different short phrase can work; rigid capitals or disconnected default line spacing would change the rhythm.",
+      "comparison": "14 uses the same seller and ringer relationship but sharper contrast and ornate capitals; 01 also uses warm type-led confidence with different construction.",
+      "disposition": "Retain a soft nested-letter variant under DLF-005; keep it distinct from ornamental swash display.",
+      "limit": "Seated pose, folds and styling limit footprint judgment. Ringer trim is part of the source effect, not an automatic feature of the approved R012 blanks."
+    },
+    "detail_evidence": {
+      "id": "DLS-BEE-003",
+      "source_image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-003-0.jpg",
+      "source_sha256": "1e9d170e6027f52c5267a8eb52774310b28ddb818e7f59cbce802e887e5ac3cd",
+      "source_size": [
+        1000,
+        1500
+      ],
+      "crop_xyxy": [
+        380,
+        570,
+        730,
+        795
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-04.jpg",
+      "annotation": "Soft nested mixed-case lettering"
+    }
+  },
+  {
+    "pilot_number": 14,
+    "id": "DLS-BEE-007",
+    "title": "Soul Shine | Fitted Ringer",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-007.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-007.jpg",
+    "sha256": "364f07f2f2fc7210672d4fccc46f93808adab007fb1fa416fbf0bf48b607cff7",
+    "url": "https://www.thebeeandthefox.com/products/soul-shine-fitted-ringer",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-005"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Large light decorative serif letters interlock across two lines, with curled terminals and broad high-contrast strokes. Four much smaller serif lines form a narrow lower block. Front graphic on warm red/rust fitted ringer; light collar trim echoes the lettering. Primary photo is a close torso crop, so full-garment proportions are not established. The seller identifies a classic-rock song connection; retain that confound without assuming wording transfer or celebrity depiction.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-BEE-007",
+      "composition": "Two large interlocking title lines above a much smaller centered footer; the title occupies most of the visual mass.",
+      "treatment": "High-contrast display capitals with curled terminals and swashes, light on warm red; pale ringer trim echoes the ink.",
+      "voice": "Ornate and exuberant. Curving terminals and a confident broad title create theatrical warmth, distinct from 13's softer conversational rhythm.",
+      "semantic": "The seller identifies a song connection, which can drive recognition independently of visual treatment. No lyrical wording is proposed for reuse.",
+      "direction": "Preserve a dominant readable title, controlled swash interactions and a clearly secondary footer only if new meaning needs it. Replacing swashes with blunt rounded forms would shift toward 13.",
+      "comparison": "13 shares brand, warm light-on-dark palette and ringer context, so it is a useful contrast but not independent cross-brand corroboration.",
+      "disposition": "Keep an ornamental-display variant within DLF-005; no extra family for the particular phrase or hue.",
+      "limit": "Torso crop prevents total-shirt proportions. Source song association and lifestyle photography confound appeal."
+    },
+    "detail_evidence": {
+      "id": "DLS-BEE-007",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-007.jpg",
+      "source_sha256": "364f07f2f2fc7210672d4fccc46f93808adab007fb1fa416fbf0bf48b607cff7",
+      "source_size": [
+        1000,
+        1500
+      ],
+      "crop_xyxy": [
+        140,
+        380,
+        860,
+        850
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-04.jpg",
+      "annotation": "High-contrast capitals with curled terminals"
+    }
+  },
+  {
+    "pilot_number": 15,
+    "id": "DLS-ETSY-016",
+    "title": "Le Boop Dragon Shirt, Comfort Colors Medieval Tee, Funny Knight and Dragon Sweatshirt, Fantasy Meme Lover Gift, Renaissance Fair Apparel",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-016.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-016.jpg",
+    "sha256": "b634b7f1494903c47fcf455500747ce0b2b4ef1f7d512276be6ebf96baaddd1c",
+    "url": "https://www.etsy.com/listing/4545932867/le-boop-dragon-shirt-comfort-colors",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-006"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Ivory folded crew-neck with medium tall illuminated-manuscript-style rectangular panel. Muted rust, teal and ochre decorative floral border encloses knight reaching toward dragon nose; large serif LE BOOP above. Fine outlines, ornamental corner squares and warm garment ground create aged storybook treatment. Hard frame retained as observed, not filtered out.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ETSY-016",
+      "composition": "Tall rectangular panel with decorated side/top/bottom bands; title above a two-figure interaction; garment acts as the light interior ground.",
+      "treatment": "Fine dark outlines, flat muted teal/rust/ochre fills, formal serif title and small ornamental creatures/flowers create a manuscript-like surface.",
+      "voice": "Courtly and whimsical. Formal ornamental framing contrasts with a gentle comic gesture; restrained color keeps the detail cohesive.",
+      "semantic": "The nose-touch interaction and modern aside create the anachronistic joke. A decorative border alone does not create whimsy.",
+      "direction": "Use an original clear gesture inside a coherent illustrative border, keeping title and scene legible. Ornament may simplify; reversing to stark pale-on-black changes the character toward 16.",
+      "comparison": "16 shares a tall frame but calls for different drawing contrast, space and tonal intent.",
+      "disposition": "Separate a light manuscript-narrative variant under DLF-006 from the dark symbolic-card variant.",
+      "limit": "Folded tee obscures full footprint. Small ornaments are visible in the retained image but unverified at production size."
+    },
+    "detail_evidence": {
+      "id": "DLS-ETSY-016",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-016.jpg",
+      "source_sha256": "b634b7f1494903c47fcf455500747ce0b2b4ef1f7d512276be6ebf96baaddd1c",
+      "source_size": [
+        794,
+        794
+      ],
+      "crop_xyxy": [
+        195,
+        280,
+        605,
+        715
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-04.jpg",
+      "annotation": "Decorative border, flat color, narrative gesture"
+    }
+  },
+  {
+    "pilot_number": 16,
+    "id": "DLS-ZZ-029",
+    "title": "The Overthinker Tarot Skeleton T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-029.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-029.jpg",
+    "sha256": "331d6025821f49eff478d884635333f8c556d86f2cc4dab8e5ca93db683e9a84",
+    "url": "https://www.zazzle.com/the_overthinker_tarot_skeleton_t_shirt-256445344356044235",
+    "contact_sheet": "assets/sheet-11.jpg",
+    "core_families": [
+      "DLF-006"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Black crew-neck with large tall cream tarot-card rectangle. Fine double-line border surrounds contemplative skeleton, botanical sprigs, stars and moon phases. Small bottom title THE OVERTHINKER, image dominant. High-detail linework and garment black supply interior shadows; strong rectangular silhouette covers much of torso.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ZZ-029",
+      "composition": "Tall double-line card encloses one central figure; celestial header, side botanicals and a title band organize a strongly vertical silhouette.",
+      "treatment": "Pale linework and selected solid highlights against black cloth; crisp thin borders, dark interior voids and fine decorative marks.",
+      "voice": "Stark and contemplative, with an occult-card association. Strong light/dark opposition and the solemn pose carry the visual impression; the caption makes it self-aware.",
+      "semantic": "The skeleton, celestial symbols and overthinking caption add specific associations. A card layout by itself is neither gothic nor humorous.",
+      "direction": "Preserve a readable central silhouette, coherent pale line system and deliberate dark voids. Original subject/title can vary; muted flat multicolor on cream would move toward 15's storybook character.",
+      "comparison": "15 uses the same broad framed-artifact organization with much softer contrast and a two-figure narrative.",
+      "disposition": "Retain a dark symbolic-card variant under DLF-006; frame shape alone is an insufficient recipe.",
+      "limit": "494-pixel image limits small-mark inspection. Tall footprint may behave differently on an untucked garment; no inch dimensions inferred."
+    },
+    "detail_evidence": {
+      "id": "DLS-ZZ-029",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-029.jpg",
+      "source_sha256": "331d6025821f49eff478d884635333f8c556d86f2cc4dab8e5ca93db683e9a84",
+      "source_size": [
+        494,
+        494
+      ],
+      "crop_xyxy": [
+        158,
+        133,
+        351,
+        435
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-04.jpg",
+      "annotation": "Reversed linework, tall card, stark contrast"
+    }
+  },
+  {
+    "pilot_number": 17,
+    "id": "DLS-LIG-010",
+    "title": "Mens Big Mountains Short Sleeve Crusher Tee",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-010.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-010.jpg",
+    "sha256": "daf3944c49ea04a149fe12bb4ec7296513456faf4b9da7adfb313bf6fbd5b68d",
+    "url": "https://lifeisgood.com/products/mens-big-mountains-short-sleeve-crusher-tee",
+    "contact_sheet": "assets/sheet-04.jpg",
+    "core_families": [
+      "DLF-007"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Navy straight crewneck with a compact mountain/three-tree/water scene. Simplified rounded fills in blue and green are edged with off-white hand-drawn contours; small yellow sun breaks the cool palette. Brand script sits below as a separate line. Graphic about half torso width, with ample blank lower body; informal outline thickness links image and lettering.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-LIG-010",
+      "composition": "Compact mountain/tree scene above loose water lines and a small signature; open irregular skyline, centered on a broad dark shirt field.",
+      "treatment": "Rounded blue/green fills, off-white informal outlines and a small warm sun. Visible lines are clean and hand-drawn in character, not necessarily faded.",
+      "voice": "Easygoing and optimistic. Simplified shapes and imperfect-looking contours make the scene informal; the dark garment supplies calm contrast.",
+      "semantic": "Outdoor association comes from the landscape. Existing brand equity and the signature are separate from the transferable visual relationships.",
+      "direction": "Retain layered separation and relaxed outline character; choose original scenery only when relevant. Hyper-detailed realistic terrain or severe geometric edges would change the voice. Omit source brand identifiers in any R012 application.",
+      "comparison": "18 contains a tree and sun but its word/letter substitution is the organizing structure, not a layered scene.",
+      "disposition": "Retain a clean outlined-scene option under DLF-007; faded texture is not essential and is not clearly observed here.",
+      "limit": "Large retained image helps inspect contours, but does not establish ink process, physical feel, worn fit or demand."
+    },
+    "detail_evidence": {
+      "id": "DLS-LIG-010",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-010.jpg",
+      "source_sha256": "daf3944c49ea04a149fe12bb4ec7296513456faf4b9da7adfb313bf6fbd5b68d",
+      "source_size": [
+        2048,
+        2048
+      ],
+      "crop_xyxy": [
+        650,
+        400,
+        1370,
+        1080
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-05.jpg",
+      "annotation": "Informal outlined scene, cool color blocks"
+    }
+  },
+  {
+    "pilot_number": 18,
+    "id": "DLS-SLOTH-014",
+    "title": "Take A Hike T-shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-014.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-014.jpg",
+    "sha256": "114d470b4da68973ffc1ca0429acdc249a30047bc6b61fdd5f53dd08241ae403",
+    "url": "https://slothhikingclub.com/products/take-a-hike-t-shirt",
+    "contact_sheet": "assets/sheet-08.jpg",
+    "core_families": [
+      "DLF-007"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "One wide row of heavy dark teal rounded capitals shares a letter position with a tall pine trunk; roots extend beneath the baseline. A flat orange semicircle sits behind the pine crown. Large upper-center front print on gray; two flat colors and no texture, frame or supporting copy. The tree creates asymmetric height above an otherwise horizontal word line. Integration must preserve word readability.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-SLOTH-014",
+      "composition": "A single wide word line incorporates a tree trunk into a letter position; the tree rises over the line with a semicircle behind it and roots below.",
+      "treatment": "Heavy rounded dark teal capitals, clean flat tree silhouette and orange semicircle on gray. No necessary faded texture or detailed landscape layers are visible.",
+      "voice": "Direct and relaxed. Simple shapes, warm accent and informal capitals produce a casual invitation; the integrated letter creates the visual hook.",
+      "semantic": "The outdoor message is explicit in words and tree. Shared nature subject is not enough to make this the same recipe as 17.",
+      "direction": "Preserve legibility through a meaningful object/letter substitution and balance the raised object against the baseline. Subjects can change only if they still read; turning the mark into a separate scene abandons the core relationship.",
+      "comparison": "17 is a scene with a small signature; 18 is an integrated wordmark with a supporting motif.",
+      "disposition": "Reindex in this pilot as an integrated word-and-symbol treatment, outside DLF-007's core; retain the old assignment historically.",
+      "limit": "Folded/styled flat lay prevents exact torso relationship. Source lettering should not be treated as a named font."
+    },
+    "detail_evidence": {
+      "id": "DLS-SLOTH-014",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-014.jpg",
+      "source_sha256": "114d470b4da68973ffc1ca0429acdc249a30047bc6b61fdd5f53dd08241ae403",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "crop_xyxy": [
+        180,
+        150,
+        800,
+        620
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-05.jpg",
+      "annotation": "Flat silhouette integrated into word line"
+    }
+  },
+  {
+    "pilot_number": 19,
+    "id": "DLS-BEE-005",
+    "title": "Tough as a Mother Shirt for Women",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-005.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-005.jpg",
+    "sha256": "c48a63e53cf4d9ff529f7515aa8a871324bc183320dd7e8eeb9cf68161a6acd6",
+    "url": "https://www.thebeeandthefox.com/products/tough-as-a-mother",
+    "contact_sheet": "assets/sheet-01.jpg",
+    "core_families": [
+      "DLF-008"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Small red cursive words occupy the wearer's left chest on a white fitted tee. A larger looping final word sits beneath a smaller tilted phrase, with most of the garment bare. Seller describes actual embroidery, so thin raised thread and stitch texture are source-specific. Restrained placement and scale are distinct from center-chest statement styling; photo is tucked and seated, not a full flat garment view.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-BEE-005",
+      "composition": "Small two-level script unit on the wearer's left chest; much of the shirt remains bare; larger lower word has long loops.",
+      "treatment": "Fine red cursive on white. The source record attributes actual embroidery to the seller; the photograph alone does not verify stitch specifications.",
+      "voice": "Personal and discreet. Small off-center placement, fluent script and seller-listed thread treatment support an intimate keepsake-like reading.",
+      "semantic": "The tough message creates a contrast with delicate execution. Script does not by itself mean weak, feminine or sentimental.",
+      "direction": "Preserve restrained placement and a readable personal gesture. Switching to center-wide printed script changes presence; a DTG adaptation must be assessed as a different physical treatment rather than assumed equivalent.",
+      "comparison": "20 is also flowing script but spans the center chest and lacks verified embroidery; 09 reaches related gentleness with botanical framing.",
+      "disposition": "Treat placement and seller-listed embroidery as source-specific dependencies, not universally flexible DLF-008 choices.",
+      "limit": "Seated cropped view limits garment geometry; no thread relief or durability verified directly."
+    },
+    "detail_evidence": {
+      "id": "DLS-BEE-005",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-005.jpg",
+      "source_sha256": "c48a63e53cf4d9ff529f7515aa8a871324bc183320dd7e8eeb9cf68161a6acd6",
+      "source_size": [
+        1000,
+        1500
+      ],
+      "crop_xyxy": [
+        480,
+        600,
+        800,
+        850
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-05.jpg",
+      "annotation": "Small chest script; embroidery seller-listed"
+    }
+  },
+  {
+    "pilot_number": 20,
+    "id": "DLS-ZZ-034",
+    "title": "California Script State Women’s T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-034.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-034.jpg",
+    "sha256": "6841108e73ed215ada1ee0f247ee5a016cc2b987054fb43afc28b1fc975fdb61",
+    "url": "https://www.zazzle.com/california_script_state_women_s_t_shirt-235105372182805567",
+    "contact_sheet": "assets/sheet-11.jpg",
+    "core_families": [
+      "DLF-008"
+    ],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "White flat-laid crew-neck with small black california in thin flowing lowercase handwritten script across upper chest. Horizontal word shape, no picture or enclosure, extensive white negative space. Knotted bottom and staged accessories alter garment presentation but do not establish manufacturing cut.",
+    "disposition": "candidate member",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ZZ-034",
+      "composition": "A wide, shallow, single lowercase word across upper center chest; no frame or illustration; extensive empty garment below.",
+      "treatment": "Thin flowing black script with long joins and changing loop heights on white; visual lightness despite lateral spread.",
+      "voice": "Casual and airy. Low ink density and horizontal flow create ease; wide span does not make it forceful.",
+      "semantic": "The place-name supplies affiliation. The staged denim, shoes and greenery are presentation, not evidence of the shirt's inherent voice.",
+      "direction": "Keep shallow flow, clear joins and enough contrast. Word length may change; a small stacked left-chest version would change the social presence even if the script stayed similar.",
+      "comparison": "19 shares personal-looking script but its compact placement and seller-listed embroidery are materially different.",
+      "disposition": "Retain a broad shallow-script option under DLF-008; specify footprint shape separately from expressive intensity.",
+      "limit": "494-pixel staged image and knot obscure physical proportions. Known near-template relation to ZZ-044 remains in the reconciliation record."
+    },
+    "detail_evidence": {
+      "id": "DLS-ZZ-034",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-034.jpg",
+      "source_sha256": "6841108e73ed215ada1ee0f247ee5a016cc2b987054fb43afc28b1fc975fdb61",
+      "source_size": [
+        494,
+        494
+      ],
+      "crop_xyxy": [
+        105,
+        165,
+        395,
+        235
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-05.jpg",
+      "annotation": "Wide shallow script; physical size unknown"
+    }
+  },
+  {
+    "pilot_number": 21,
+    "id": "DLS-SNORG-010",
+    "title": "Attempted Murder Men's Classic Tee",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-010.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SNORG-010.jpg",
+    "sha256": "e70e10f4aa9b312c81392402df6c98a9dc9f9d2613fcc0c6e33950bd73acd274",
+    "url": "https://www.snorgtees.com/products/attempted-murder-mens-classic-tee",
+    "contact_sheet": "assets/sheet-09.jpg",
+    "core_families": [],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Three thin yellow rectangular comic panels alternate with two large yellow serif words on black. Repeated crow silhouettes, movement between frames and widely separated text establish vertical reading. Tall narrow center-front stack, monochrome warm contrast, light distress. The joke requires both bird-count knowledge and reading panels; the frame structure should be observed separately from that knowledge.",
+    "disposition": "retained outside these eight families; no forced assignment",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-SNORG-010",
+      "composition": "Three repeated horizontal panels alternate with two word lines to create a tall serial reading order; bird positions change across frames.",
+      "treatment": "Thin warm yellow borders and outlined birds, serif uppercase words and black ground; restrained detail and repeated panel dimensions.",
+      "voice": "Dry and methodical, with a gently comic timing effect. The restrained mark system and ordered sequence matter more than expressive illustration.",
+      "semantic": "Humor still depends on the crow-count premise; the sequence supplies staging. Sharing the premise with 04 does not mean the same composition.",
+      "direction": "Retain consistent frames and only the changes needed to understand the sequence. New content must earn multiple panels; collapsing them to one image changes the delivery.",
+      "comparison": "04 is a static vignette with related understatement. This is the clearest pilot example of related voice across different compositions.",
+      "disposition": "Keep an unassigned sequential-delivery candidate; do not force it into DLF-002 or DLF-006 just because it uses quiet type or borders.",
+      "limit": "Tall arrangement needs shirt-scale readability checks; shared wording is not independent concept evidence. One source does not validate a new family."
+    },
+    "detail_evidence": {
+      "id": "DLS-SNORG-010",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SNORG-010.jpg",
+      "source_sha256": "e70e10f4aa9b312c81392402df6c98a9dc9f9d2613fcc0c6e33950bd73acd274",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "crop_xyxy": [
+        340,
+        220,
+        680,
+        700
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-06.jpg",
+      "annotation": "Repeated panels make a timed sequence"
+    }
+  },
+  {
+    "pilot_number": 22,
+    "id": "DLS-ETSY-019",
+    "title": "Comfort Colors® Vintage Insect Music Graphic Tee, Musical Bugs Illustration Tee, Bug Orchestra Shirt, Whimsical Nature Gift",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-019.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-019.jpg",
+    "sha256": "dee97288318fe4f9c57c282248df6fc9c58593d45d383ef2af959066f3c9d668",
+    "url": "https://www.etsy.com/listing/4525716537/comfort-colors-vintage-insect-music",
+    "contact_sheet": "assets/sheet-02.jpg",
+    "core_families": [],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Moss-green folded crew-neck. Small colorful procession of six anthropomorphic insects playing instruments stretches horizontally along thin ground line. Tiny crescent moon and scattered dots/stars above; no text. Ochre/red/blue accents against dark outlined green insects; long low print with abundant empty fabric overhead.",
+    "disposition": "retained outside these eight families; no forced assignment",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-ETSY-019",
+      "composition": "Six small characters form a low procession along a ground line; sparse sky marks balance the band without words or a frame.",
+      "treatment": "Dark illustrative outlines, muted colored bodies/instruments, small interior marks and warm accents against moss cloth; varied silhouettes share a drawing system.",
+      "voice": "Companionable and whimsical. Coordinated small gestures and storybook marks create gentle animation without a large loud headline.",
+      "semantic": "Anthropomorphic music-making supplies much of the whimsy. The rendering makes it affectionate; a procession of static ordinary insects would read differently.",
+      "direction": "Preserve readable individual gestures, common baseline and enough separation to distinguish figures. Instruments and number may change with new meaning; excessive miniaturization would lose the essential action.",
+      "comparison": "11 has related storybook warmth in a title/scene/footer composition; 23 is also detailed but has a much more ornamental voice.",
+      "disposition": "Retain an unassigned narrative-procession candidate; no need to create a family simply to classify it.",
+      "limit": "Folded tee hides full placement; small features are resolution-limited. Moon and stars are observed details, not required decoration for every adaptation."
+    },
+    "detail_evidence": {
+      "id": "DLS-ETSY-019",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-019.jpg",
+      "source_sha256": "dee97288318fe4f9c57c282248df6fc9c58593d45d383ef2af959066f3c9d668",
+      "source_size": [
+        794,
+        686
+      ],
+      "crop_xyxy": [
+        105,
+        320,
+        780,
+        575
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-06.jpg",
+      "annotation": "Low procession; action carries character"
+    }
+  },
+  {
+    "pilot_number": 23,
+    "id": "DLS-RB-028",
+    "title": "Octopsychedelia Classic T-Shirt",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-028.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-028.jpg",
+    "sha256": "df73e30272ac16ce793e4d99933a10d8fb062dc61628ee28fdfb9c2bd5734b5c",
+    "url": "https://www.redbubble.com/i/t-shirt/Octopsychedelia-by-taojb/14477977/lrcw.XYZ",
+    "contact_sheet": "assets/sheet-06.jpg",
+    "core_families": [],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "White classic tee with an intricate multicolored octopus. Long curving tentacles loop asymmetrically and fine repeated internal patterns create an ornamental/psychedelic impression. Green, purple and warm accents remain mostly slender lines against white; no text or container. Tall central illustration around half torso width with irregular open edges.",
+    "disposition": "retained outside these eight families; no forced assignment",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-RB-028",
+      "composition": "One tall, asymmetrical curling figure with open irregular perimeter; loops create internal negative spaces; no caption or frame.",
+      "treatment": "Fine multicolored contours and dense repeated internal ornament, with green/purple and warm accents against white; little broad solid fill.",
+      "voice": "Intricate and otherworldly. Curling motion, decorative density and many fine color changes create visual fascination rather than a verbal punchline.",
+      "semantic": "The octopus supplies the recognizable silhouette; the decorative treatment carries much of the aesthetic interest. A species change alone would not create a new recipe.",
+      "direction": "Preserve the balance of flowing silhouette and open spaces; simplify interior ornament for actual print scale without losing the curl rhythm. Heavy flat fill would alter the airy effect.",
+      "comparison": "24 also fills an animal with ornament, but uses large bounded shapes and a grounded warm palette.",
+      "disposition": "Keep an unassigned fine ornamental-figure candidate; distinguish it from folk-patterned solids before considering a broader family.",
+      "limit": "600-pixel source limits fine-pattern conclusions. Original authorship is attributed to taojb in the retained marketplace record; no print fidelity or transfer test."
+    },
+    "detail_evidence": {
+      "id": "DLS-RB-028",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-028.jpg",
+      "source_sha256": "df73e30272ac16ce793e4d99933a10d8fb062dc61628ee28fdfb9c2bd5734b5c",
+      "source_size": [
+        600,
+        600
+      ],
+      "crop_xyxy": [
+        175,
+        150,
+        400,
+        450
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-06.jpg",
+      "annotation": "Fine ornament; open curling contours"
+    }
+  },
+  {
+    "pilot_number": 24,
+    "id": "DLS-LIG-011",
+    "title": "Womens Patchwork Fox Short Sleeve Crusher Tee",
+    "record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-011.md",
+    "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-011.jpg",
+    "sha256": "40d9c67171fa5a130cd2a1c622495d37d0bce5aecd6365b76edd48b55529805c",
+    "url": "https://lifeisgood.com/products/womens-patchwork-fox-short-sleeve-crusher-tee",
+    "contact_sheet": "assets/sheet-04.jpg",
+    "core_families": [],
+    "boundary_families": [],
+    "review_status": "image visually inspected in 220-reference comparison",
+    "source_observation": "Brown crewneck with a large centered ornamental fox surrounded by botanical sprigs. Orange animal, green leaves, cream muzzle and pink accents are contained by black flowing outlines and repeated internal floral patterns. Brown garment acts as open space between details; text is a small signature below. Strong animal silhouette carries the read before fine decoration.",
+    "disposition": "retained outside these eight families; no forced assignment",
+    "interpretation_date": "2026-12-15",
+    "analysis_status": "Frozen pre-Founder interpretation; provisional, not customer or creator-intent evidence.",
+    "new_analysis": {
+      "id": "DLS-LIG-011",
+      "composition": "Large centered animal silhouette with curling tail, surrounded by small botanical sprigs; internal patterns stay inside the strong outer form; small signature below.",
+      "treatment": "Warm orange flat mass, dark flowing outlines, cream features and green/pink floral details on brown cloth; regular decorative motifs share curved mark shapes.",
+      "voice": "Warm and decorative, with a folk-art character. The sturdy silhouette and cohesive warm ground make the fine pattern feel contained rather than airy or restless.",
+      "semantic": "Fox/nature appeal and source brand recognition remain separate from the pattern relationships. Patchwork in the title does not establish actual appliqué or sewn panels.",
+      "direction": "Preserve a strong recognizable silhouette before adding bounded ornament. New subjects and pattern motifs can vary; thin multicolor contours without the solid mass would move toward 23.",
+      "comparison": "23 shares an ornamental animal idea but needs different fill, line density, palette and negative-space decisions.",
+      "disposition": "Retain an unassigned folk-patterned-figure candidate; do not absorb it into framed artifacts or heritage emblems merely because it is decorative.",
+      "limit": "No tactile construction inferred from visual pattern. Source brand marks are observed, not proposed for R012 products."
+    },
+    "detail_evidence": {
+      "id": "DLS-LIG-011",
+      "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-011.jpg",
+      "source_sha256": "40d9c67171fa5a130cd2a1c622495d37d0bce5aecd6365b76edd48b55529805c",
+      "source_size": [
+        2048,
+        2048
+      ],
+      "crop_xyxy": [
+        630,
+        470,
+        1450,
+        1320
+      ],
+      "max_display_enlargement": 2,
+      "sheet": "assets/detail-06.jpg",
+      "annotation": "Bold silhouette containing floral pattern"
+    }
+  }
+]

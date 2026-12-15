@@ -4,7 +4,7 @@ Owner: Creative Director · Working approach agreed by Founder on October 19, 20
 
 ## Recipe refinement discussion — December 15, 2026
 
-Founder approved separating **composition**, **visual treatment** and **Visual Voice**, then recombining them in each complete recipe. The [working methodology](Visual-Recipe-Methodology.md) records the approach before its authorized 24-design trial. The [discussion record](reviews/2026-12-15-Recipe-Specificity-and-Source-Expansion.md) preserves the earlier proposal and selective expansion plan. Existing families remain provisional; historical records and approved artwork are preserved.
+Founder approved separating **composition**, **visual treatment** and **Visual Voice**, then recombining them in each complete recipe. The [working methodology v0.2](Visual-Recipe-Methodology.md) now includes clarifications from the [completed 24-design pilot](pilot-02-voice/README.md). [Six complete directions](pilot-02-voice/Recipe-Comparisons.md) and [all 24 visual analyses](pilot-02-voice/Source-Analysis.md) show the distinctions. The pre-pilot method and cohort remain preserved in Git history. The [discussion record](reviews/2026-12-15-Recipe-Specificity-and-Source-Expansion.md) preserves the earlier proposal and selective expansion plan. Existing families remain provisional; historical records and approved artwork are preserved.
 
 ## Purpose and boundaries
 

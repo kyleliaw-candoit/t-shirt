@@ -2,8 +2,8 @@
 title: Creative Director T-shirt Design Playbook
 owner: Creative Director
 status: Living Working Guide
-version: 0.6
-last_updated: 2026-10-21
+version: 0.7
+last_updated: 2026-12-15
 ---
 
 # Creative Director T-shirt Design Playbook
@@ -476,6 +476,8 @@ Use judgment, not a numerical score.
 ---
 
 ## 13. Research Use
+
+Use the [three-part visual recipe methodology](../creative/design-language/Visual-Recipe-Methodology.md) when studying or applying visual references. Composition organizes the parts; treatment describes how they are rendered; Visual Voice is the interpreted character of their interaction. Recombine all three in the brief. Name the dominant visual driver, distinguish visual delivery from semantic attitude, and identify garment/process choices whose alteration changes the effect. [Pilot evidence and limits](../creative/design-language/pilot-02-voice/README.md) support these working clarifications, not a universal aesthetic or proven improvement in finished artwork.
 
 The [design-language recipe bank](../creative/design-language/README.md) documents our image-native discovery workflow, visual recipe structure and application records. Use the images as the primary reference; lightweight attributes support comparison and retrieval rather than replacing visual study. Keep mechanism recipes and design-language recipes separately identified. Select and adapt visual relationships to the new concept instead of copying source artwork.
 
