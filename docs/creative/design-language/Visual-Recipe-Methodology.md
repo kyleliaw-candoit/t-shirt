@@ -1,0 +1,75 @@
+# Visual recipe methodology: composition, treatment and voice
+
+Owner: Creative Director · Version 0.1 · December 15, 2026 (America/Chicago)
+
+**Status:** Founder authorized this working approach and its first 24-design trial. The analysis and recipe interpretations are provisional. This is a refinement of the existing image-native workflow, not a new approval gate. Historical family cards and approved designs stay intact.
+
+## The agreed distinction
+
+Analyze three interacting dimensions, then recombine them into a complete recipe:
+
+| Dimension | Question | Record |
+|---|---|---|
+| **Composition** | How are the parts organized? | Arrangement, reading order, hierarchy, relative proportions, grouping, spacing rhythm, silhouette and relationship to the garment. |
+| **Visual treatment** | How are the parts rendered? | Letterform construction and weight; drawing technique and marks; edge quality; ornament; palette/contrast; texture and finish. Describe visible features instead of relying on labels such as retro. |
+| **Visual Voice** | What character or attitude do those choices convey together? | A short interpreted impression, the specific visible relationships supporting it, and what would change that impression. For example, measured and matter-of-fact, affectionate and whimsical, or abrasive and defiant. |
+
+Voice is an interpretation, not a verified creator intention or universal viewer response. Composition contributes to voice; treatments do not have fixed meanings. Distress can suggest affectionate nostalgia, roughness or defiance depending on the rest of the shirt. A complete recipe must carry its voice and the decisions that produce it; a separate adjective list is insufficient.
+
+Keep the concept's mechanism, audience meaning and wording distinguishable from the visual execution. TRACE remains the concept-mechanism system. This methodology does not redefine it or change R012 positioning.
+
+## Analyze images before naming variants
+
+1. **Recover the source.** Reuse retained full images and source records, preserving IDs, creator/seller information, image hashes, capture dates, commercial signals and known dependencies. View the full garment and useful details; identify folds, crops, props and missing views. Do not silently substitute a newer listing image.
+2. **Describe composition and treatment.** State the relationships that another designer would have to reproduce, not just the objects present. Separate observation, seller-listed facts, interpretation and a proposed adaptation. Estimate proportions only where useful; state the denominator and uncertainty. Do not invent physical print dimensions or font identities.
+3. **Interpret Visual Voice.** Use one concise phrase, supported by two or three visible relationships. Separate the visual contribution from what the caption, depicted action or subject supplies. Preserve uncertainty or plausible alternative readings.
+4. **Compare close and distant neighbors.** Include similar compositions with different voices, different compositions with related voices, and useful examples outside the existing families. State the art-direction choice each comparison changes. A contrast is useful even if it disproves a previous grouping.
+5. **Recombine into usable direction.** Write the essential combination of composition, treatment, intended voice and garment relationship. Include a permitted adaptation and a specific change likely to break or alter the effect. Preserve originality: transfer relationships, not distinctive captions, characters or artwork.
+6. **Decide the appropriate scope.** Retain a broad family as a retrieval aid. Add a finer variant only when it resolves a different selection or execution decision. Changed subject, wording or color alone is insufficient. Keep a single-source possibility provisional; leave examples unassigned where a new family would add no practical value.
+7. **Freeze the assessment.** Record the Creative Director's judgment before Founder feedback; append feedback and revisions separately. Internal interpretation and aesthetic approval do not establish customer demand, print fidelity or creator intent.
+
+## Minimum useful source record
+
+Use a compact record containing:
+
+- Source ID, retained full image/detail links and evidence limitations.
+- Composition observations.
+- Visual-treatment observations, including garment contribution.
+- Interpreted voice and the cues supporting it; distinguish semantic contribution.
+- Essential relationship, flexible choices and a failure/change condition.
+- Closest useful comparison and whether it changes family/variant guidance.
+
+Avoid repetitive questionnaires, fixed adjective menus, mandatory scores and exhaustive attribute catalogs. A useful distinction must change a design decision.
+
+## Complete recipe format
+
+Each operational recipe or variant should answer these together:
+
+1. **Use and intent:** semantic job, suitable audience/context hypothesis and intended Visual Voice.
+2. **Composition:** hierarchy, shape, proportions, grouping and spacing behavior.
+3. **Treatment:** compatible type, drawing, edges, palette and finish, with their interactions explained.
+4. **Garment relationship:** how cloth color, visible footprint, placement and print process contribute; label unverified physical properties.
+5. **Essential versus flexible:** what must survive an adaptation and what can vary while preserving the effect.
+6. **Boundaries:** a neighboring treatment, failure conditions and a counterfactual change likely to shift the voice.
+7. **Evidence:** source images, actual application evidence, dependence/attribution limits and interpretation confidence.
+
+The complete source image preserves nuances that prose cannot. A neutral structural diagram may supplement it but cannot stand in for visual treatment or voice. New original artwork is a separate application step when authorized.
+
+## First trial and evaluation, specified before analysis
+
+Use a purposive set of **24 retained references** from the 220-image archive: coverage of the eight existing families, ambiguous boundaries and useful unassigned work. This means the first trial of 24, not the first 24 rows in the source index or a sales ranking. Freeze the chosen IDs before recording new interpretations. Sampling for diagnostic contrasts cannot estimate marketplace prevalence.
+
+Evaluate against the old family guidance using four practical questions:
+
+- **Discrimination:** does the method explain meaningful differences hidden by a shared broad label?
+- **Actionability:** does it specify a different, concrete choice of letterforms, marks, hierarchy, palette, spacing or garment relationship?
+- **Restraint:** can it retain useful shared relationships without creating one recipe per image?
+- **Transfer readiness:** can a designer form an original brief from it, and what still requires an actual application to test?
+
+Record explicit retain/refine/hold conclusions and counterexamples. Do not claim an A/B experiment, measured improvement, model superiority or proven design quality from this single-analyst reanalysis. A later original application and fresh feedback are stronger tests of transfer; source expansion follows only when it fills a named gap.
+
+## Integration and boundaries
+
+This document refines the [recipe bank](README.md), [Creative Director Methodology §9.1](../../company/Creative-Director-Methodology.md#91-design-language-recipes-and-judgment) and [T-shirt Design Playbook](../../company/Creative-Director-Tshirt-Design-Playbook.md). The [garment and placement workflow](Garment-and-Placement-Workflow.md) still governs execution. The [December 15 discussion](reviews/2026-12-15-Recipe-Specificity-and-Source-Expansion.md) preserves the rationale and later expansion plan.
+
+Preserve front-graphic admission, licensed/celebrity-dependent exclusions, source attribution and commercial-signal limits. A visible front does not verify a blank back. Embroidery, fabric appearance and distressed pixels do not establish a DTG outcome. Historical brand marks can be observed but are not proposed R012 print content. No new collection, product design, production release, purchase or merge is authorized by this methodology alone.
