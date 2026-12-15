@@ -9,12 +9,12 @@ December 15, 2026 · Partial review: LE BOOP set received; OVERTHINKER set pendi
 > L1 clearly has a different voice, which I think it's a pass for the test. I don't think it completely captures the voice of Overthinker, but I don't think it needs to. Did you intend to make it capture Overthinker's voice?
 > I'll give you my answers for the Overthinker set next.
 
-## Recorded judgments and open wording check
+## Recorded judgments and resolved wording check
 
 | Item | Founder judgment | Recording limit |
 |---|---|---|
 | Best LE BOOP voice match | L3 | Explicit selection; do not change it. |
-| Primitive and orderly relative to L2 | The sentence names L1 | Clarification requested because the preceding sentence selects L3. Do not silently substitute L3 or use this rationale as confirmed support for L3 until answered. |
+| Primitive and orderly relative to L2 | L3 — explicitly confirmed by the Founder | This is the confirmed reason L3 feels closer to LE BOOP. The original sentence naming L1 is preserved above, with its correction appended below. |
 | Clearly different voice | L1 | Founder considers the different-voice test a pass. This supports perceived variation in this example. |
 | Complete OVERTHINKER fidelity | L1 does not completely capture it | Partial alternate-target resemblance, not a complete target match. No numerical score or specific missing cue was supplied. |
 | OVERTHINKER host set | Not yet reviewed | Do not infer O1/O2/O3 judgments or reveal their assignments. |
@@ -30,4 +30,12 @@ Record the Founder's narrower question and the preregistered target-fidelity que
 - **Can the workflow produce a visibly different voice?** The Founder says L1 passes this check in the LE BOOP set.
 - **Does that different voice fully match the specific alternate reference requested?** The Founder reports only partial fidelity for L1. The protocol deliberately chose a particular alternate target so direction could be evaluated beyond difference alone.
 
-The second result does not erase the first. Neither establishes repeatability, a method winner or complete source capture. L3's best-match selection is retained independently. The unresolved comparison wording, remaining blind judgments and direct written-capture review remain pending. Original sealed prompts and pre-feedback assessment are unchanged.
+The second result does not erase the first. Neither establishes repeatability, a method winner or complete source capture. L3's best-match selection is retained independently. The comparison wording is now resolved. The remaining blind judgments and direct written-capture review remain pending. Original sealed prompts and pre-feedback assessment are unchanged.
+
+## Wording clarification confirmed
+
+The Founder subsequently clarified:
+
+> Yes, I meant L3 looks more primitive and orderly than L2—that’s what makes it feel closer to LE BOOP..
+
+Record the confirmed relationship as **L3 over L2 on the combined primitive/simple drawing and orderly presentation that evoke LE BOOP**. This supports the earlier L3 selection; it does not change the separate L1 different-voice judgment or disclose the remaining method assignments. OVERTHINKER-set feedback remains pending.

@@ -6,7 +6,7 @@ Six new designs test the same **PRICE: $2 / SENTIMENTAL VALUE: / PLEASE DON'T TE
 
 Each set contains one previous-method interpretation, one new-method interpretation of that set's reference, and one new-method interpretation deliberately targeting the other reference's voice. All three in a set share the garment, allowed palette, broad layout and generation budget. These controls do not guarantee identical generated geometry or equal ink coverage.
 
-[Partial Founder feedback](Founder-Feedback.md) selects L3 as the best LE BOOP match and finds L1 clearly different, with incomplete OVERTHINKER fidelity. At the Founder's request, L1's intended target is now confirmed as THE OVERTHINKER. Other assignments and the frozen operator assessment remain withheld. A wording clarification about the primitive/orderly comparison and the OVERTHINKER-set review are pending.
+[Partial Founder feedback](Founder-Feedback.md) selects L3 as the best LE BOOP match and finds L1 clearly different, with incomplete OVERTHINKER fidelity. At the Founder's request, L1's intended target is now confirmed as THE OVERTHINKER. Other assignments and the frozen operator assessment remain withheld. The Founder clarified that L3 is more primitive and orderly than L2, which makes L3 feel closer to LE BOOP. The OVERTHINKER-set review remains pending.
 
 ## References
 
