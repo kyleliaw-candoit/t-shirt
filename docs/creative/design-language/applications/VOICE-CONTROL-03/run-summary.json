@@ -1,6 +1,6 @@
 {
   "experiment": "VOICE-CONTROL-03",
-  "status": "partial Founder feedback received for LE BOOP; OVERTHINKER review pending",
+  "status": "both application sets reviewed; methods and exact original assessment disclosed",
   "protocol_commit": "3f500d0f335db74c90e5a5286ba2e560aa89133e",
   "references": 2,
   "conditions": 6,
@@ -79,8 +79,39 @@
   ],
   "common_width_in": 8.25,
   "other_width_inspected_in": 9.5,
-  "mapping": "L1 intended target R2 disclosed at Founder request after LE BOOP feedback; all remaining assignments withheld",
-  "initial_assessment": "frozen in sealed-evaluation.json",
+  "mapping": {
+    "L1": {
+      "method": "new",
+      "host_reference": "R1",
+      "voice_target": "R2"
+    },
+    "L2": {
+      "method": "previous",
+      "host_reference": "R1",
+      "voice_target": "R1"
+    },
+    "L3": {
+      "method": "new",
+      "host_reference": "R1",
+      "voice_target": "R1"
+    },
+    "O1": {
+      "method": "new",
+      "host_reference": "R2",
+      "voice_target": "R2"
+    },
+    "O2": {
+      "method": "previous",
+      "host_reference": "R2",
+      "voice_target": "R2"
+    },
+    "O3": {
+      "method": "new",
+      "host_reference": "R2",
+      "voice_target": "R1"
+    }
+  },
+  "initial_assessment": "exact original plaintext in disclosed-evaluation.json; sealed record unchanged",
   "production_status": "experimental previews only; production unverified",
   "preparation_cost": "not measured",
   "founder_feedback": {
@@ -88,8 +119,24 @@
     "different_voice": "L1; Founder considers visible voice change a pass",
     "alternate_target_fidelity": "L1 does not completely capture THE OVERTHINKER",
     "primitive_orderly_comparison": "confirmed: L3 looks more primitive and orderly than L2; this makes L3 feel closer to LE BOOP",
-    "OVERTHINKER_set": "pending",
+    "OVERTHINKER_set": {
+      "O1_vs_O2": "approximately equal; super-thin edge to O2 if forced",
+      "reason": "O1 feels too orderly and rigid compared with THE OVERTHINKER",
+      "O3": "clearly a nod to LE BOOP visual voice; no complete-fidelity rating supplied"
+    },
     "record": "Founder-Feedback.md",
-    "wording_clarification": "Founder explicitly corrected the original L1 reference to L3; original quote preserved."
-  }
+    "wording_clarification": "Founder explicitly corrected the original L1 reference to L3; original quote preserved.",
+    "variation_vs_target_match": "Founder accepted the distinction after L1 target disclosure"
+  },
+  "results": {
+    "LE_BOOP_method_comparison": "new preferred: L3 over L2",
+    "OVERTHINKER_method_comparison": "approximately equal; slight previous preference: O2 over O1",
+    "alternate_in_LE_BOOP_host": "L1 visibly different, partial OVERTHINKER fidelity",
+    "alternate_in_OVERTHINKER_host": "O3 recognizably evokes intended LE BOOP voice",
+    "general_method_superiority": "not established",
+    "repeatability": "untested",
+    "direct_capture_review": "incomplete before disclosure; later review would be qualitative, not blind",
+    "proposed_calibration": "Preserve the source-specific balance between ordered enclosure and organic drawing; a stronger degree of order can become rigidity."
+  },
+  "disclosure_sequence": "L1 target disclosed after LE BOOP feedback at Founder request; remaining assignments disclosed after OVERTHINKER feedback"
 }
