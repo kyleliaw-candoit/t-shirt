@@ -11,6 +11,8 @@ tracker: https://github.com/kyleliaw-candoit/t-shirt/issues/146
 
 ## Current recommendation and decisions
 
+**Main and Brand Manager agree: no alternative currently beats or ties Still a Find overall against the approved brand brief. A Fine Excuse comes closest.** This is our qualitative brand judgment, not consumer-test evidence or a legal-safety ranking.
+
 **A Fine Excuse is the leading familiar-word backup for the next comparison. Rummage Larks is a worthwhile pronunciation remedy to explore, with a newly verified LARK apparel concern. Once & Still remains an attractive tonal reserve, with unresolved exact-identity friction and related apparel marks. None is cleared or adopted.**
 
 Still a Find remains the champion under **Caution / incomplete**. Kyle's earlier preference for Still a Find over A Fine Excuse is preserved. This review does not determine that Still a Find must be abandoned.
@@ -26,6 +28,38 @@ The existing company is Taukay LLC. Preserve:
 - No brand name or logo on T-shirt artwork.
 - Existing Worth the Detour assets and registered stillafind.com.
 
+## Direct comparison against Still a Find
+
+Kyle's follow-up explicitly asks which alternatives are better than or equally good as Still a Find. **Both Main and Brand Manager rank Still a Find first on the current brief. A Fine Excuse is a close runner-up; none earns an overall tie or an upgrade recommendation.** Some alternatives match or exceed it on individual qualities, as distinguished below.
+
+We compared every candidate with the same approved line. The qualitative criteria were:
+
+- Contribution to overlooked character, discovery and the finder's judgment.
+- Ease of reading, saying, spelling and recalling.
+- Warmth and affectionate acquisition humor.
+- Fit for apparel celebrating the audience, rather than a store selling vintage inventory.
+- Ability to expand beyond the first antique/vintage niche.
+
+We considered current adoption friction separately, without treating unequal research depth as a legal-risk score. Still a Find has a 1,052-page Markify report; the alternatives have much smaller preliminary screens. More recorded issues for the heavily researched candidate do not establish that a lightly researched alternative is safer.
+
+| Candidate | Where it can match or outperform Still a Find | Where Still a Find is stronger | Joint overall brand verdict |
+|---|---|---|---|
+| **A Fine Excuse** | At least as approachable and playful; equally familiar and easy to say/spell. Strong expression of the reasons-to-bring-it-home joke, with broad expansion potential. | Directly affirms the object's enduring value and the finder's eye. A Fine Excuse emphasizes rationalizing a purchase and relies more on the line to identify the audience. | **Closest challenger; slightly behind overall.** Comparable voice quality, not an overall tie. Strongest fallback, not an upgrade. |
+| **Once & Still** | Comparable quiet warmth; arguably more poetic about a past life and continuing value. Familiar words and broad storytelling potential. | More directly expresses finding and recognizing value. Once & Still could suit a reflective journal or photography project, and needs the line to supply acquisition and humor. | **Behind overall; best quieter tonal alternative.** It might win under a different, more reflective storytelling brief. |
+| **Rummage Larks** | More explicit playful hunting/community cue; meaningfully improves on Rummalark pronunciation. | Broader than rummaging/bargain/thrift associations, with less ambiguity about birds, adventures or plural spelling. | **Behind overall; niche exploration.** |
+| **Rummalark** | More unusual and potentially memorable once learned. | Understandable without teaching; much easier hearing-to-spelling. The line cannot cure pronunciation friction. | **Behind overall; downgrade.** |
+| **Storied Rummage** | Stronger explicit history/story cue. | More naturally names an attitude shared by customers. Storied Rummage sounds more like a curated vintage inventory and is less playful. | **Behind overall; deprioritize.** |
+| **Once & Onward** | Clear continuation into a next chapter; more active than Once & Still. | Expresses why an object deserves that next chapter. Onward can suggest broad motivation or renewal without discovery or discernment. | **Behind overall; best new temporal variant, not a better brand.** |
+| **Old & Onward** | Direct old-things-continuing meaning. | Less age-coded, less category-limiting and more discovery-oriented. | **Behind overall; lower reserve.** |
+
+**Other brainstorms also fall short on the current brief:** Rummage Folk adds community but not the champion's value/discovery combination; Rummage Days sounds like an event; Then & Ours has warmth but awkward phrasing and a near-name apparel lead; Once More Around, Then & Treasured and Once & Anew emphasize circulation, sentiment or renewal more than the finder's discernment. The last three remain unscreened creative ideas. Rummage Inclined and A Worthy Tagalong are already Founder-deprioritized and are not reopened for this comparison.
+
+**Why the champion wins:** “find” communicates discovery and recognized value; “still” adds enduring character despite age or prior ownership. The line supplies the person and the acquisition joke. That division of work is unusually efficient for three familiar words. Main agrees with Brand Manager that this positioning precision currently outweighs A Fine Excuse's equally appealing humor.
+
+This conclusion is not based on merely repeating Kyle's earlier preference. It follows the current brief. Nor does existing domain ownership settle it: the acquired domain and preparation give a modest practical advantage, but sunk costs must not justify accepting an unacceptable legal risk. Conversely, a replacement with appealing wording and fewer documented hits is not automatically safer.
+
+**Decision implication:** keep pursuing the outstanding Still a Find name questions. Treat A Fine Excuse as the strongest fallback if material risk/cost findings or a changed brand preference justify switching. No name change is recommended solely on brand quality from this round.
+
 ## 1. Rummalark: fix the construction before spending on explanation
 
 Brand Manager's assessment: the intended **RUM-uh-lark** is learnable, but the visible word does not reliably reveal the intended split. First-time pronunciation, later recall and spelling from hearing are three separate costs. Familiarity with “a lark” as an enjoyable outing is also uneven. Main agrees that repeated correction would be a material cost for a small new brand.
@@ -39,7 +73,7 @@ A pronunciation note and consistent spoken introduction can help if Kyle remains
 | **Rummage Larks** — Kyle's suggestion | Clearly easier to say than Rummalark. Warm, playful outings and a community of treasure hunters. Could also suggest birds or the name of a club; plural recall may be inconsistent. Rummage can suggest bargain/thrift activity more than considered antiques. | Retain for exploration. No full-name result in the documented exact federal query; **LARK 97927995 is live/registered for apparel**. RUMMAGE commerce also exists. Pronunciation improves; legal risk has not been shown to improve. |
 | **Rummage Lark** — singular variant | More like one delightful outing; slightly more brand-like and less group-like than the plural. The plural is warmer for a community. Compare deliberately rather than choosing by spelling convenience alone. | Covered by the exact/combination federal queries. Singular versus plural is not a legal workaround for LARK. No domain/handle availability asserted. |
 | **Storied Rummage** — Kyle's suggestion | Easy to read and strongly connects objects with history. More literary and less mischievous than the approved line; sounds like a vintage shop more than an apparel brand for its customers. | **Deprioritize economically.** Today’s official check refreshed live STORYD 98612094 apparel and STORIED FOLK AND CO. 97637242 apparel retail. STORYD’s own site offers activewear. Adding Rummage does not establish sufficient distinction. |
-| **Rummage Folk** — Brand Manager idea | Easy to pronounce and warmly community-centered. | Reserve only. Existing Folk apparel commerce adds another material word-level question to Rummage; not a cleaner finalist. |
+| **Rummage Folk** — Brand Manager idea | Easy to pronounce and warmly community-centered. | Deprioritize in this round. Existing Folk apparel commerce adds another material word-level question to Rummage; not a cleaner finalist. |
 | **Rummage Days** — Brand Manager idea | Immediately readable, casual and friendly. | Lower creative priority: sounds like a sale/event series. Not given a federal or acquisition screen in this round. |
 
 If Rummalark or Rummage Larks remains a serious preference, use a short **proposed, not yet conducted** comprehension test: show the plain name briefly without a pronunciation guide; ask how the person would say it and what it suggests; later ask for recall; separately say the name and ask them to spell it. Test the name before the tagline, then add the tagline to see whether the intended audience becomes clear. Do not treat AI predictions as observed customer results. No participant outreach or paid test has been initiated.
@@ -85,12 +119,12 @@ Brand Manager produced six alternatives around past life, continued value and a 
 
 | New candidate | Meaning and fit | Current disposition |
 |---|---|---|
-| **Once & Onward** | Closest conceptual alternative: a past life followed by forward movement. Clear ordinary words and alliteration; more active than Once & Still. | Best creative comparison in this subgroup, **Caution**. No full-name result in F4/F8, but F7 found live ONWARD apparel registrations 88411125 and 76516356, ONWARD RESERVE 86842428 retail, and pending ON ONWARD 79363301. No claim of lower legal friction. |
+| **Once & Onward** | Closest conceptual alternative: a past life followed by forward movement. Clear ordinary words; more active than Once & Still. | Best creative comparison in this subgroup, **Caution**. No full-name result in F4/F8, but F7 found live ONWARD apparel registrations 88411125 and 76516356, ONWARD RESERVE 86842428 retail, and pending ON ONWARD 79363301. No claim of lower legal friction. |
 | **Old & Onward** | Directly expresses old things continuing into a new chapter. Easy to say and remember. | Lower reserve. Same ONWARD concerns; “old” narrows expansion and can suggest age rather than discovery. |
 | **Then & Ours** | An object had a then; now it belongs in our lives. Warm new-ownership meaning. | Deprioritize economically. [THEN OUR](https://thenour.kr/product/list.html?cate_no=65) is an observed Korean apparel store. Near wording and overlapping goods merit caution; U.S. rights/commerce are unverified. Also has ours/hours spelling ambiguity and less natural grammatical parallelism. |
-| **Once More Around** | Circulation, another outing and another chapter. | Unscreened creative reserve. Conversational but less compact; may sound like a song or an activity rather than a source brand. |
-| **Then & Treasured** | Past life plus present appreciation. | Unscreened creative reserve. Warm but more sentimental and keepsake-oriented than the approved mischievous line. |
-| **Once & Anew** | Prior life plus renewal. | Unscreened creative reserve. Readable, but more about transformation than the finder’s eye and acquisition. |
+| **Once More Around** | Circulation, another outing and another chapter. | Unscreened creative idea. Conversational but less compact; may sound like a song or an activity rather than a source brand. |
+| **Then & Treasured** | Past life plus present appreciation. | Unscreened creative idea. Warm but more sentimental and keepsake-oriented than the approved mischievous line. |
+| **Once & Anew** | Prior life plus renewal. | Unscreened creative idea. Readable, but more about transformation than the finder’s eye and acquisition. |
 
 Brand Manager additionally found [Onward Reserve](https://onwardreserve.com/) selling apparel and [Swissgear Onward](https://onward.swissgear.com/) describing another journey for returned bags. Main verified the Onward Reserve storefront and the official records above; the Swissgear observation is attributed to Brand Manager. These overlaps explain why a promising new phrase is not automatically a more economical legal route.
 
