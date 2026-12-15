@@ -121,7 +121,7 @@ The search-results URL does not retain a reproducible query; enter the exact exp
 | LARKY LARK — 90776994 | Live / registered | Class 025 shirts and other clothing; Hearts of Palm LLC |
 | LARK & RO — 86507120 | Live / registered | Class 025; card included bracketed clothing text, so remaining goods require detail review before relying on scope; Amazon Technologies, Inc. |
 | STORYD — 98612094 | Live / registered | Classes 025, 035, 040; clothing including T-shirts; Storyd, Inc. |
-| STORIED FOLK AND CO. — 97637242 | Live / registered | Class 035 online retail featuring women's/kids' apparel; STORIED FOLK & COMPANY, LLC |
+| STORIED FOLK AND CO. — 97637242 | Live / registered | Class 035 online retail featuring women's apparel; remaining card text was truncated; STORIED FOLK & COMPANY, LLC |
 | EXCUSE ME! — 88764878 | Live / registered | Class 025 sleep masks and tee shirts; Vickie Benson |
 | MAKE MOVES NOT EXCUSES — 88820577 | Live / registered | Classes 025/035; athletic apparel; M1 IP HOLDINGS, LLC |
 | NO EXCUSES JUST RESULTS — 78177195 | Live / registered | Class 025 shirts; Parisi Training Systems Inc. |
