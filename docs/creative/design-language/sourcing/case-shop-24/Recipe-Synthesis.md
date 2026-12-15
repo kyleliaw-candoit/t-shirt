@@ -71,3 +71,7 @@ Keep the three-part method. It accommodates these differences without a new mand
 Two execution reminders emerged: describe **how** texture or disruption is distributed, and distinguish an illustrated material effect from the physical printing process. These fit existing treatment and garment-dependency fields; they do not justify a new methodology version by themselves.
 
 The two selected applications use CS-R01 and CS-R04 on the same already-used CAR: WRONG concept. This is a practical transfer check. It does not compare v0.3 against the old method, isolate the model's contribution, establish repeatability or predict sales. Founder review of the captures and outputs is still pending.
+
+## Post-application observation
+
+The [frozen initial assessment](../../applications/CASE-SHOP-01/Initial-Assessment.md) finds A substantially aligned and B only partially aligned with their intended relationships. B shows why the mark operation should be explicit: thin horizontal extensions around a tidy contour are not equivalent to removing/displacing broad filled strips. The prior capture already named omission/displacement, so this is primarily an execution gap with an opportunity for a more concrete prompt. The two outputs remain unretouched and do not establish old/new superiority or reliability.

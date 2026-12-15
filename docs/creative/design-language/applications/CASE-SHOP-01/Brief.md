@@ -12,7 +12,7 @@ The image must make a tagged, oversized antique wardrobe and a much smaller car 
 
 ## A — Blunt cut-paper play
 
-Reference: [CS-001 source image](../../sourcing/case-shop-24/images/DLS-CS-001.jpg). Working direction CS-R01.
+Reference: [CS-001 source image](../../sourcing/case-shop-24/images/DLS-CS-001.png). Working direction CS-R01.
 
 Transfer broad flat masses, friendly irregular shapes, sparse interior detail and compatible chunky lettering. Keep the furniture identifiable through its curved pediment, two doors, feet and a visible tag. Use an intentionally small but recognizable hatchback, without logos. Aim for a cheerful, gently absurd mismatch; avoid turning the cabinet into a detailed antique engraving. An orderly reading path and open space must balance the handmade irregularity. Intended host: Comfort Colors 1717 Ivory.
 

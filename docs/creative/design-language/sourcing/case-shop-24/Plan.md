@@ -30,3 +30,7 @@ Work starts from the reviewed working-methodology head on a separate branch, `do
 4. A reviewable pull request with verified links and an honest account of evidence limits.
 
 Later selection or execution deviations will be appended below rather than rewriting this starting plan.
+
+## Execution completion
+
+Retained exactly 24 front-design references from 58 screened products across all six planned shops. Best-seller section/sort evidence was recorded for every retained source. The 220-record archive comparison found no confirmed complete-art duplicate; related cohorts and attribution limits remain explicit. Six provisional transfer briefs and eight boundary comparisons were documented. Two original CAR: WRONG applications were generated and assessed at both planned footprints. No corrective artwork rerolls were performed; one A call failed before generation because of a reference extension typo, then succeeded after the filename was corrected. The initial assessment remains separate from future Founder feedback.

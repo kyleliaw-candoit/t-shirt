@@ -1,5 +1,9 @@
 # Design-language recipe bank
 
+## Latest expansion — December 15, 2026
+
+The [case-study shop batch](sourcing/case-shop-24/README.md) adds 24 image-backed captures from six shops after screening 58 best-seller candidates. The working collection now contains 244 source-level references; creator independence is not established. [Two CAR: WRONG applications](applications/CASE-SHOP-01/README.md) and their frozen initial assessment are ready for Founder review. This work is in PR #168, stacked on the working-methodology PR #167. Historical records below retain their original scope.
+
 Owner: Creative Director · Working approach agreed by Founder on October 19, 2026 (America/Chicago) · Recipe candidates provisional
 
 ## Recipe refinement discussion — December 15, 2026
