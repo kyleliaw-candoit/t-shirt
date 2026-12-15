@@ -1,6 +1,6 @@
 {
   "experiment": "VOICE-CAPTURE-02",
-  "status": "capture and design review ready; blind Founder feedback pending",
+  "status": "blind feedback recorded; reference labels confirmed; methods and frozen assessment disclosed",
   "protocol_commit": "c92167d04021f4ac73dd1768ceff4f837497b2bf",
   "conditions": 4,
   "references": 2,
@@ -56,7 +56,41 @@
   "monetary_cost": "not exposed",
   "common_width_in": 8.25,
   "other_width_inspected_in": 9.5,
-  "method_and_target_mapping": "sealed until initial review",
-  "initial_assessment": "frozen in sealed-evaluation.json",
-  "production_status": "aesthetic experiment only; approved artwork unchanged"
+  "method_and_target_mapping": {
+    "A": {
+      "method": "archived",
+      "reference": "R1",
+      "capture": "C4"
+    },
+    "B": {
+      "method": "archived",
+      "reference": "R2",
+      "capture": "C3"
+    },
+    "C": {
+      "method": "revised",
+      "reference": "R1",
+      "capture": "C1"
+    },
+    "D": {
+      "method": "revised",
+      "reference": "R2",
+      "capture": "C2"
+    }
+  },
+  "initial_assessment": "exact original plaintext disclosed in disclosed-evaluation.json; sealed record unchanged",
+  "production_status": "aesthetic experiment only; approved artwork unchanged",
+  "founder_feedback": {
+    "voice_best_matches": {
+      "R1": "D",
+      "R2": "A"
+    },
+    "reference_labels_confirmed": true,
+    "voice_choice_reasons": "not yet supplied",
+    "personal_preference": "A or B for price-first setup; A over B for simpler graphics",
+    "personal_preference_role": "excluded from voice-capture methodology verdict",
+    "record": "Founder-Feedback.md"
+  },
+  "interpretation": "best matches cross assigned source targets; no demonstrated superiority; no absolute failure rating inferred from ranking alone",
+  "next_step": "clarify the visual cues behind the confirmed voice choices; no further generation authorized by this feedback"
 }

@@ -1,8 +1,8 @@
 # VOICE-CAPTURE-02 — anonymous reference-to-shirt review
 
-December 15, 2026 · Four designs ready · **Awaiting blind Founder feedback**
+December 15, 2026 · Four designs ready · **Blind feedback recorded; methods disclosed**
 
-This test uses a different recipe family, **framed illustrated artifact**, and the previously used **N-A price / sentimental-value concept**. Two source voices were captured and applied through both methods. Labels are freshly randomized and unrelated to the previous A/B comparison. Method identities and the Creative Director's initial assessment remain hidden.
+This test uses a different recipe family, **framed illustrated artifact**, and the previously used **N-A price / sentimental-value concept**. Two source voices were captured and applied through both methods. Labels are freshly randomized and unrelated to the previous A/B comparison. [Founder feedback and scope clarification](Founder-Feedback.md) are now recorded, and [method identities plus the unchanged initial assessment](Disclosure.md) are disclosed. The Founder confirmed D as the closest voice match to R1 and A to R2. These cross their assigned targets; no method advantage is established.
 
 ## Start with the references
 
@@ -22,7 +22,7 @@ Please assess these separately:
 
 1. **Voice match:** for each design, does it carry R1's character, R2's, both, or neither? What in the typography, drawing, border or spacing creates that impression? Do more than match the colors.
 2. **Coherence and meaning:** do the lettering and graphic belong together, and does the inexpensive-object / sentimental-value idea still come through?
-3. **Preference:** which execution within each perceived voice feels stronger or more wearable? A tie is valid. Flag any weakness before reading our assessment.
+3. **Historical preference question:** the initial review also asked which execution felt stronger or more wearable. The Founder clarified that personal preference should not decide this capture/application test. That feedback is retained separately; the method verdict concerns voice fidelity and preserved concept meaning.
 
 Transparent originals: [design-A-art.png](assets/design-A-art.png), [design-B-art.png](assets/design-B-art.png), [design-C-art.png](assets/design-C-art.png), [design-D-art.png](assets/design-D-art.png).
 
@@ -41,4 +41,4 @@ The garment previews are simulations. Transparent exteriors, native detail and e
 - [Run summary](run-summary.json), [sealed pre-generation inputs](sealed-inputs.json), [sealed pre-feedback assessment](sealed-evaluation.json)
 - [Evaluation rubric](../../Visual-Method-Evaluation-Rubric.md)
 
-After your initial feedback, disclose method/target assignments and the unchanged frozen assessment, then append the findings. A positive result must preserve voice, coherence and the new concept; familiar colors or copied ornamental motifs alone do not establish successful transfer.
+The first feedback, confirmed labels and [interpretation](Founder-Feedback.md) are appended. Method/target assignments and the original assessment are [disclosed](Disclosure.md) without changing the sealed records. A positive result must preserve the intended voice and concept meaning; personal preference, familiar colors or copied ornamental motifs alone do not establish successful transfer. The next useful step is to understand the visual cues behind the confirmed cross-target judgments before generating more designs.
