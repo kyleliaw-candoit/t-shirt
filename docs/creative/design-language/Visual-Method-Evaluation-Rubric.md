@@ -1,0 +1,40 @@
+# Visual methodology evaluation rubric
+
+Owner: Creative Director · Working rubric agreed by Founder · December 15, 2026
+
+## Decision being evaluated
+
+Does the revised method help produce better original shirts more reliably, with enough benefit to justify its effort? Richer descriptions, more labels and a preferred single image are insufficient to establish general superiority.
+
+The [24-source pilot](pilot-02-voice/README.md) assessed discrimination, actionability, restraint and transfer readiness. It supports a provisional improvement in art-direction specificity; it did not test finished-artwork improvement. The following rubric extends that assessment to controlled original applications.
+
+## Criteria and evidence
+
+| Criterion | Evidence of improvement | Evidence of weakness or uncertainty |
+|---|---|---|
+| **Discrimination** | Explains differences hidden by similar layouts and related voices across different layouts; the distinction changes a concrete design choice. | Generic adjectives, subject-only distinctions, or categories that do not change execution. |
+| **Actionability** | Specifies usable type, drawing, hierarchy, spacing, palette and garment decisions with fewer consequential gaps. | A designer must invent important relationships; longer prose adds little control. |
+| **Controllability** | Diagnoses a specific unwanted result; a targeted revision moves it toward the intended effect while preserving meaning and other constraints. | Revision drift, repeated broad regeneration, or improvement claimed without a revision attempt. Mark untested when there was no revision. |
+| **Finished-shirt quality** | Stronger typography, illustration, composition, garment integration and willingness to wear; intended visual character is visible in the shirt itself. | Recipe compliance without aesthetic resolution, unclear essential information, lost audience connection or poor shirt-scale readability. Evaluate humor, emotional appeal and desire to wear separately when relevant. |
+| **Transfer** | Useful relationships carry to new material/concepts while preserving originality, comprehension and relevant audience meaning. | Copying the source look mechanically, or one familiar concept treated as evidence of broad generalization. |
+| **Restraint and efficiency** | Useful distinctions and better results justify preparation, calls, revision effort and complexity. | Label proliferation, unnecessary process or substantially higher effort for a negligible benefit. Record actual effort; do not invent missing costs or times. |
+
+For every criterion use **revised better / approximately equal / previous better / insufficient evidence**, with a concrete observation supporting the judgment. A blind reviewer uses **A better / approximately equal / B better / insufficient evidence** until the mapping is revealed. Do not compute a composite score; explain tradeoffs and material weaknesses. A substantial loss of concept clarity cannot be hidden by stronger decoration.
+
+## Controlled comparison
+
+1. Freeze the two method versions, assignment and assessment procedure before generation. Give both the same audience, concept, exact copy, intended character, source access, garment constraints and generation budget. Apply relevant established craft guidance to both; do not deliberately weaken the baseline.
+2. Use the same available model/tool configuration in separate generation requests. Do not supply the other condition's output. Disclose unavailable controls such as hidden backend version or seed. If prompt preparation is not independently isolated, say so; do not claim a fully independent-agent experiment.
+3. Predeclare candidate selection, repair allowance and presentation rules. Preserve failed attempts and count them; do not silently select the best of a larger batch for one condition. Match garment, color, placement geometry and image presentation. Fix shared constraints deliberately rather than letting presentation quality decide the comparison.
+4. Randomize anonymous labels and keep the mapping, condition prompts and initial evaluation out of the blind review package. Preserve an immutable record for later disclosure. Avoid evaluative captions or explanations that prime the reviewer.
+5. Judge the images cold first: what they communicate, perceived character, attractiveness and desire to wear. Then assess fidelity to the common brief and the rubric. Keep Founder review distinct from customer evidence.
+6. Record observable effort: generation/repair counts, available elapsed timings and preparation limits. Missing usage/cost data remain unknown. Measure targeted revision control only when a revision is actually attempted.
+7. Append Founder feedback, then reveal the mapping and compare evidence. Preserve the initial judgments. Repeat on meaningfully different concepts before making a general method claim; one concept is a smoke test.
+
+## Adoption rule
+
+Continue using the revised method provisionally when it produces useful execution guidance. Claim an overall advantage only after repeated applications improve finished quality or control, preserve comprehension and audience fit, and earn the additional effort. A mixed or null result is useful evidence; record it without forcing a winner.
+
+## Current application
+
+[METHOD-COMPARISON-01](applications/METHOD-COMPARISON-01/Protocol.md) is the authorized one-concept blind smoke test. It holds concept and broad family selection fixed, so it tests execution guidance within that choice. It does not establish superiority across family selection, other concepts, physical printing or customer demand.

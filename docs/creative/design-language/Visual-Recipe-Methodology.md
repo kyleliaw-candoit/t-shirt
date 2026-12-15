@@ -84,3 +84,7 @@ Version 0.1 and the 24-source cohort were committed before new interpretation in
 4. Mark garment, placement and medium choices as flexible or effect-dependent; wide can be quiet and large can be friendly. Changing a source-dependent process requires a new application judgment.
 
 These clarifications are incorporated in the workflow above. They do not add a fourth analytical axis, a fixed voice taxonomy, scoring or an approval step. The same analyst authored the method and pilot; independent agreement and improvement in actual original artwork remain untested. Follow the pilot's bounded application recommendation before claiming transfer effectiveness.
+
+## Evaluation of original applications — December 15
+
+The Founder-approved [evaluation rubric](Visual-Method-Evaluation-Rubric.md) compares discrimination, actionability, controllability, finished-shirt quality, transfer, and restraint/efficiency. It requires matched inputs and budgets, anonymous presentation, preserved pre-feedback assessments and separate reporting of untested claims. The [first one-concept protocol](applications/METHOD-COMPARISON-01/Protocol.md) records the authorized blind smoke test; method mapping is withheld from the review materials.

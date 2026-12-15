@@ -6,6 +6,10 @@ Owner: Creative Director · Working approach agreed by Founder on October 19, 20
 
 Founder approved separating **composition**, **visual treatment** and **Visual Voice**, then recombining them in each complete recipe. The [working methodology v0.2](Visual-Recipe-Methodology.md) now includes clarifications from the [completed 24-design pilot](pilot-02-voice/README.md). [Six complete directions](pilot-02-voice/Recipe-Comparisons.md) and [all 24 visual analyses](pilot-02-voice/Source-Analysis.md) show the distinctions. The pre-pilot method and cohort remain preserved in Git history. The [discussion record](reviews/2026-12-15-Recipe-Specificity-and-Source-Expansion.md) preserves the earlier proposal and selective expansion plan. Existing families remain provisional; historical records and approved artwork are preserved.
 
+## Method evaluation and blind comparison — December 15
+
+Founder approved the [evaluation rubric](Visual-Method-Evaluation-Rubric.md) and an [original one-concept comparison](applications/METHOD-COMPARISON-01/Protocol.md). The review will use anonymous A/B labels with common inputs and budget. Detailed condition mapping and the initial assessment are withheld until the first review. This is a method experiment; existing approved product masters remain unchanged.
+
 ## Purpose and boundaries
 
 1. Create usable original T-shirt designs from audience material plus a creative concept.
