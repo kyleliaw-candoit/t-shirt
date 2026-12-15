@@ -9,7 +9,9 @@ tracker: https://github.com/kyleliaw-candoit/t-shirt/issues/146
 
 # R012 — backup names after Markify
 
-## Recommendation
+> **Later December 15 update:** Kyle has now deprioritized Rummage Inclined and A Worthy Tagalong. The [Founder-feedback follow-up](R012-Naming-Feedback-Review-20261215.md) supersedes this document's active-backup ranking, addresses Rummalark pronunciation, and evaluates Once & Still. The evidence and initial judgments below are retained as the first-round record.
+
+## Initial recommendation — superseded by the follow-up
 
 **Keep Still a Find as the current champion. Retain Rummalark and A Fine Excuse as the two serious backups for comparison, both Caution / incomplete.** A Worthy Tagalong is an unscreened reserve. The eight new proposals in this round did not produce a clear improvement over the champion; do not manufacture a third finalist.
 
