@@ -10,6 +10,8 @@ Founder approved separating **composition**, **visual treatment** and **Visual V
 
 Founder approved the [evaluation rubric](Visual-Method-Evaluation-Rubric.md). The [one-concept comparison](applications/METHOD-COMPARISON-01/README.md) completed its first blind review: the Founder slightly preferred A for composition and typography–illustration fit, while perceiving the same voice in both. [Disclosure](applications/METHOD-COMPARISON-01/Disclosure.md) identifies A as revised and B as archived; the frozen assessment remains intact. [Interpretation and proposed follow-up](applications/METHOD-COMPARISON-01/Founder-Feedback.md) explain why this narrowly constrained pair does not establish better voice control or general superiority. A four-image voice-control diagnostic is proposed, not run. Each completed condition used one generation with no repairs. Existing approved product masters remain unchanged.
 
+The subsequent [VOICE-CAPTURE-02 review](applications/VOICE-CAPTURE-02/README.md) now applies two retained DLF-006 source voices through both methods to the previously used N-A concept. Founder reduced the requested scope to four designs. Captures/prompts were committed before generation; all four first outputs were retained without repairs. [Anonymous capture descriptions](applications/VOICE-CAPTURE-02/Capture-Review.md), full references, shirt/detail boards and a sealed pre-feedback assessment are ready. Method identities remain hidden pending Founder review. This tests the image-supported capture/application workflow; it does not establish a text-only capture benefit or repeatability.
+
 ## Purpose and boundaries
 
 1. Create usable original T-shirt designs from audience material plus a creative concept.
