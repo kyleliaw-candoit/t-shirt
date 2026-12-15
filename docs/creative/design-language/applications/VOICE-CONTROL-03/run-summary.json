@@ -1,6 +1,6 @@
 {
   "experiment": "VOICE-CONTROL-03",
-  "status": "six first outputs ready; blind review pending",
+  "status": "partial Founder feedback received for LE BOOP; OVERTHINKER review pending",
   "protocol_commit": "3f500d0f335db74c90e5a5286ba2e560aa89133e",
   "references": 2,
   "conditions": 6,
@@ -79,8 +79,16 @@
   ],
   "common_width_in": 8.25,
   "other_width_inspected_in": 9.5,
-  "mapping": "sealed until blind feedback",
+  "mapping": "L1 intended target R2 disclosed at Founder request after LE BOOP feedback; all remaining assignments withheld",
   "initial_assessment": "frozen in sealed-evaluation.json",
   "production_status": "experimental previews only; production unverified",
-  "preparation_cost": "not measured"
+  "preparation_cost": "not measured",
+  "founder_feedback": {
+    "LE_BOOP_best_match": "L3",
+    "different_voice": "L1; Founder considers visible voice change a pass",
+    "alternate_target_fidelity": "L1 does not completely capture THE OVERTHINKER",
+    "primitive_orderly_comparison": "raw feedback names L1 relative to L2; clarification pending; do not silently substitute L3",
+    "OVERTHINKER_set": "pending",
+    "record": "Founder-Feedback.md"
+  }
 }
