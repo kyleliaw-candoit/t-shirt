@@ -1,6 +1,6 @@
 # VOICE-CAPTURE-02 — anonymous reference-to-shirt review
 
-December 15, 2026 · Four designs ready · **Blind feedback recorded; methods disclosed**
+December 15, 2026 · Four designs ready · **Methods disclosed; visual-cue feedback and diagnosis recorded**
 
 This test uses a different recipe family, **framed illustrated artifact**, and the previously used **N-A price / sentimental-value concept**. Two source voices were captured and applied through both methods. Labels are freshly randomized and unrelated to the previous A/B comparison. [Founder feedback and scope clarification](Founder-Feedback.md) are now recorded, and [method identities plus the unchanged initial assessment](Disclosure.md) are disclosed. The Founder confirmed D as the closest voice match to R1 and A to R2. These cross their assigned targets; no method advantage is established.
 
@@ -41,4 +41,4 @@ The garment previews are simulations. Transparent exteriors, native detail and e
 - [Run summary](run-summary.json), [sealed pre-generation inputs](sealed-inputs.json), [sealed pre-feedback assessment](sealed-evaluation.json)
 - [Evaluation rubric](../../Visual-Method-Evaluation-Rubric.md)
 
-The first feedback, confirmed labels and [interpretation](Founder-Feedback.md) are appended. Method/target assignments and the original assessment are [disclosed](Disclosure.md) without changing the sealed records. A positive result must preserve the intended voice and concept meaning; personal preference, familiar colors or copied ornamental motifs alone do not establish successful transfer. The next useful step is to understand the visual cues behind the confirmed cross-target judgments before generating more designs.
+The first feedback, confirmed labels and [follow-up visual cues](Founder-Feedback.md#follow-up-visual-cues-supplied-by-the-founder) are appended. Method/target assignments and the original assessment are [disclosed](Disclosure.md) without changing the sealed records. A positive result must preserve the intended voice and concept meaning; personal preference, familiar colors or copied ornamental motifs alone do not establish successful transfer. The [cue diagnosis](Cue-Diagnosis.md) identifies gaps in capturing simplicity and border containment, applying the specified flat treatment, and evaluating fidelity. It proposes source-specific corrections; no further generation has occurred and no method advantage is established.

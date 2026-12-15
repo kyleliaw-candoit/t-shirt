@@ -20,7 +20,7 @@ Because the selections crossed the intended source assignments, the operator che
 
 > Yes: D → light LE BOOP; A → dark OVERTHINKER
 
-Retain these judgments exactly. Do not silently reverse the source labels, reinterpret them as color matching, or treat the wearing-preference rationale as an explanation of the voice choices. Specific visual cues behind the voice choices have not yet been supplied.
+Retain these judgments exactly. Do not silently reverse the source labels, reinterpret them as color matching, or treat the wearing-preference rationale as an explanation of the voice choices. Specific visual cues were not supplied with this first feedback; the later explanation is appended below.
 
 ## Method disclosure and observed result
 
@@ -53,10 +53,22 @@ This clarification is appended after the blind feedback. The original protocol a
 
 The Founder's A/B price-first preference is preserved as a semantic-hierarchy observation for possible later design work. The A-over-B preference for simpler graphics is preserved as personal taste. Neither is scored as a voice-capture win. The broader business rubric can still assess finished-shirt desirability in other tasks; it does not override this experiment's narrower question.
 
-## Next useful diagnostic
+## Diagnostic requested after the first feedback
 
 Before generating more designs, ask which concrete qualities make D resemble light LE BOOP and A resemble dark OVERTHINKER: for example, lettering character, drawing behavior, restraint, formality, humor or their interaction. Use the Founder's explanation to compare the relevant frozen capture with its generated result.
 
 If the useful cue is absent or misstated in the capture, refine the capture. If it is clearly specified but missing from the output, investigate application or model adherence. If the judgments depend mainly on the new wording or subject, separate semantic delivery from visual character. A text-only handoff may later isolate capture utility, but is not automatically authorized or required by this result.
 
 No additional design generation, commercial-artwork revision, method promotion or merge is included in recording this feedback.
+
+## Follow-up: visual cues supplied by the Founder
+
+December 15, 2026 · Received after the reference-label confirmation and method disclosure
+
+> D feels closer to **LE BOOP** because C feels more visually busy than **LE BOOP**, which feels rudimentary but simple. D is also similar to **LE BOOP** than C because the decorative floral patterns are tucked neatly within the borders as a frame for the main visual, whereas Those patterns in C extend more freely into the main visual.
+>
+> A feels closer to **THE OVERTHINKER** than C because 1) the color contrast is strong, similar to **THE OVERTHINKER**, and 2) C deviates from **THE OVERTHINKER** for slightly too much shadow/texture effect.
+
+This explains the earlier selections through reference fidelity, independently of the separately recorded wearing preference. The explicit comparisons here are D versus C for R1 and A versus C for R2. Do not invent a complete ranking, a numerical margin, or an A-versus-B/D explanation from these comments. The original best-match selections remain D for R1 and A for R2.
+
+The [capture/application diagnosis](Cue-Diagnosis.md) compares these cues with the unchanged prompts and images. It identifies under-specified simplicity and border containment, a failure to follow the already specified flat treatment, and an evaluation error: the operator favored C's text/image hierarchy while underweighting its decoration and modeled rendering. The feedback helps locate weaknesses; it does not establish a method winner or prove the cause of a generation outcome.

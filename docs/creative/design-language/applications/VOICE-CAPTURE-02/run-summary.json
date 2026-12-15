@@ -1,6 +1,6 @@
 {
   "experiment": "VOICE-CAPTURE-02",
-  "status": "blind feedback recorded; reference labels confirmed; methods and frozen assessment disclosed",
+  "status": "methods and frozen assessment disclosed; follow-up visual cues and capture/application/evaluation diagnosis recorded",
   "protocol_commit": "c92167d04021f4ac73dd1768ceff4f837497b2bf",
   "conditions": 4,
   "references": 2,
@@ -86,11 +86,45 @@
       "R2": "A"
     },
     "reference_labels_confirmed": true,
-    "voice_choice_reasons": "not yet supplied",
+    "voice_choice_reasons": {
+      "received_after_method_disclosure": true,
+      "R1": {
+        "explicit_comparison": [
+          "D",
+          "C"
+        ],
+        "reasons": [
+          "D is simpler and less visually busy than C, closer to the rudimentary simplicity of LE BOOP.",
+          "D keeps floral decoration around the main image; C lets it extend more freely into the scene."
+        ]
+      },
+      "R2": {
+        "explicit_comparison": [
+          "A",
+          "C"
+        ],
+        "reasons": [
+          "A has stronger contrast, resembling THE OVERTHINKER.",
+          "C has slightly too much shadow/texture effect relative to THE OVERTHINKER."
+        ]
+      },
+      "limits": "Do not infer a complete ranking or reasons for A versus B/D from these comparisons."
+    },
     "personal_preference": "A or B for price-first setup; A over B for simpler graphics",
     "personal_preference_role": "excluded from voice-capture methodology verdict",
     "record": "Founder-Feedback.md"
   },
   "interpretation": "best matches cross assigned source targets; no demonstrated superiority; no absolute failure rating inferred from ranking alone",
-  "next_step": "clarify the visual cues behind the confirmed voice choices; no further generation authorized by this feedback"
+  "next_step": "If further application work is commissioned, predeclare a targeted C/R1 repair and fidelity checks; no further generation performed.",
+  "diagnosis": {
+    "capture_gaps": [
+      "R1 simplicity and relatively unmodeled drawing are under-specified in both captures.",
+      "Revised R1 does not explicitly preserve perimeter ornament containment."
+    ],
+    "application_gap": "C departs from its explicit calm flat muted fills instruction.",
+    "evaluation_gap": "The initial assessment recognized modeled rendering but underweighted it and intrusive ornament when preferring C for text/image hierarchy.",
+    "R2_contrast": "Already substantially present in both R2 captures; A-versus-C feedback does not isolate adherence by B or D.",
+    "record": "Cue-Diagnosis.md",
+    "status": "post-feedback diagnosis and proposed source-specific refinement; not a proven causal attribution or method improvement"
+  }
 }
