@@ -1,8 +1,8 @@
 # METHOD-COMPARISON-01 — blind design review
 
-December 15, 2026 · **Awaiting Founder feedback**
+December 15, 2026 · **First blind review completed**
 
-Please compare the two designs before opening the protocol or other process notes. A and B are anonymous experiment labels, unrelated to the existing approved T-E versions.
+The original anonymous comparison is preserved below. [Founder feedback](Founder-Feedback.md) records a slight preference for A, shared visual voice, and a critique of the test design. [Method and assessment disclosure](Disclosure.md) follows the completed first blind review. A and B are experiment labels, unrelated to the existing approved T-E versions.
 
 ![Design A and Design B](assets/blind-comparison.png)
 
@@ -23,7 +23,7 @@ Both conditions used the same available image-generation tool configuration, sou
 
 The rubric considers **discrimination, actionability, controllability, finished-shirt quality, transfer, and restraint/efficiency**. For finished-shirt quality, assess clarity, humor, emotional appeal and willingness to wear separately; do not collapse them into one score.
 
-The method mapping and the Creative Director's initial assessment are preserved in encrypted records, with the key saved separately. They will be disclosed after the first feedback. Neither a preferred single image nor a tie establishes which method works better in general. The backend model version and seed are not exposed by the tool; same configuration does not prove identical backend checkpoints.
+The method mapping and the Creative Director's initial assessment were withheld during the first review. They are now [disclosed](Disclosure.md); the original encrypted records remain unchanged. Neither a preferred single image nor a tie establishes which method works better in general. The backend model version and seed are not exposed by the tool; same configuration does not prove identical backend checkpoints.
 
 ## Evidence and continuation
 
@@ -34,4 +34,4 @@ The method mapping and the Creative Director's initial assessment are preserved 
 - [Reproducible layout script](build_review.py)
 - [Sealed input record](sealed-inputs.json) and [sealed initial assessment](sealed-evaluation.json)
 
-After feedback, append the response, reveal the method assignment and initial assessment, and compare the evidence without rewriting the original judgments. This experiment does not change approved masters or authorize a production release. Native image resolution, palette cleanup and physical printing remain separate production work.
+The first feedback and subsequent interpretation have been appended without rewriting the frozen assessment. The recommended four-image voice-control diagnostic is a proposal, not a new run. This experiment does not change approved masters or authorize a production release. Native image resolution, palette cleanup and physical printing remain separate production work.

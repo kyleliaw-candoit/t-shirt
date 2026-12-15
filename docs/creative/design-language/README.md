@@ -8,7 +8,7 @@ Founder approved separating **composition**, **visual treatment** and **Visual V
 
 ## Method evaluation and blind comparison — December 15
 
-Founder approved the [evaluation rubric](Visual-Method-Evaluation-Rubric.md). The [original one-concept comparison](applications/METHOD-COMPARISON-01/README.md) now shows anonymous A/B designs with common inputs, budget, garment and placement, and awaits blind Founder feedback. Each condition used one generation with no repairs. The protocol was frozen before generation; condition mapping and the frozen initial assessment remain withheld until the first review. This is a method experiment; existing approved product masters remain unchanged.
+Founder approved the [evaluation rubric](Visual-Method-Evaluation-Rubric.md). The [one-concept comparison](applications/METHOD-COMPARISON-01/README.md) completed its first blind review: the Founder slightly preferred A for composition and typography–illustration fit, while perceiving the same voice in both. [Disclosure](applications/METHOD-COMPARISON-01/Disclosure.md) identifies A as revised and B as archived; the frozen assessment remains intact. [Interpretation and proposed follow-up](applications/METHOD-COMPARISON-01/Founder-Feedback.md) explain why this narrowly constrained pair does not establish better voice control or general superiority. A four-image voice-control diagnostic is proposed, not run. Each completed condition used one generation with no repairs. Existing approved product masters remain unchanged.
 
 ## Purpose and boundaries
 
