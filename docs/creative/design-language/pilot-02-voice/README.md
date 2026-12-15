@@ -2,6 +2,8 @@
 
 Creative Director · December 15, 2026 (America/Chicago) · Frozen assessment before Founder feedback
 
+**Current navigation:** the analysis and recommendation below preserve the pilot checkpoint. Subsequent original applications and Founder reviews are complete; [working v0.3](../Visual-Recipe-Methodology.md) incorporates their lessons. The [review checkpoint](../reviews/2026-12-15-Methodology-Review.md) summarizes the current evidence. This does not revise the pilot's source analyses or initial judgments.
+
 **Recommendation: retain the three-part method and sharpen four operating rules.** Separating composition, visual treatment and Visual Voice makes several previously broad recipes more actionable. The pilot also exposes two misleading historical assignments. It does not establish that the method produces better original artwork, that a particular model is superior, or that any visual recipe increases sales.
 
 The authorized reanalysis is complete: **24 of 24 retained source images and their details inspected**, each with a new analysis. Six provisional directions show concrete execution differences within three broad families. Historical source records, family cards, classifications and approved artwork remain unchanged.
@@ -10,7 +12,7 @@ The authorized reanalysis is complete: **24 of 24 retained source images and the
 
 1. [Six complete recipe directions and close comparisons](Recipe-Comparisons.md): see how shared arrangements call for different type, drawing, palette and garment decisions.
 2. [All 24 analyses with visual sheets and full-source links](Source-Analysis.md): composition, treatment, interpreted voice, semantic contribution, adaptation guidance and limitations for every design.
-3. [Current working methodology, v0.2](../Visual-Recipe-Methodology.md): the agreed structure plus the pilot refinements below.
+3. [Current working methodology](../Visual-Recipe-Methodology.md): the agreed structure, the v0.2 pilot refinements below, and subsequent application calibration in working v0.3.
 
 Reproducibility: [frozen cohort](cohort.json), [structured analysis](analysis.json), [crop coordinates and image hashes](detail-manifest.json), and [validation](Validation.md). The method v0.1 and cohort were recorded before new interpretation in [commit dbd07ef](https://github.com/kyleliaw-candoit/t-shirt/commit/dbd07ef3bcb6bb7142f2370683f51945a1dc71cf). Initial-method text remains retrievable there; v0.2 is explicitly a subsequent refinement.
 
@@ -74,7 +76,7 @@ Venue count is not independent-creator count. Etsy seller identities differ acro
 
 All retained sources were captured in October; their commercial signals were not refreshed. Seller-controlled bestseller membership, Etsy badges and marketplace ordering are not comparable audited sales ranks. Fronts are visible; blank backs are unverified. Font identities, production dimensions, ink processes and physical print quality were not inferred from mockups. Embroidery is seller-listed where noted, not physically inspected. Color/texture, styling and captions can influence the interpreted voice. No new market scan, original product artwork or customer test was performed.
 
-## Next useful test and review focus
+## Original pilot recommendation and review focus
 
 **Recommendation:** use v0.2 in one authorized original application before reanalyzing the remaining archive or expanding shops. Hold audience, concept, wording and semantic image job constant; select two genuinely relevant directions and compare actual shirt results, recording the assessment before feedback. This should test whether the new distinctions help control execution and improve desirability. Choose the number of designs within the existing one-or-two-per-concept rule; do not force a mismatched direction merely to create a comparison.
 

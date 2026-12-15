@@ -2,7 +2,7 @@
 
 Owner: Creative Director · Founder discussion · America/Chicago
 
-**Current status:** Founder subsequently approved the three-part approach and authorized recording it, trying it on 24 retained designs, and evaluating needed adjustments. The [24-design pilot is complete](../pilot-02-voice/README.md), with six provisional directions and four clarifications incorporated into [method v0.2](../Visual-Recipe-Methodology.md). The Creative Director recommends keeping the three-part structure; Founder review of results remains pending. The earlier discussion below is preserved as history; its pause is superseded by this authorization. Merge, new artwork and broader collection remain separate.
+**Current status:** Founder approved the three-part approach and authorized the 24-design pilot and later original-application tests. The [pilot is complete](../pilot-02-voice/README.md); three application diagnostics and their Founder reviews are also complete. [Working v0.3](../Visual-Recipe-Methodology.md) incorporates the resulting calibration. Evidence is mixed and general superiority remains unproven. The [review checkpoint](2026-12-15-Methodology-Review.md) summarizes the current state. Earlier pauses and unstarted actions below are historical; broader source expansion remains unstarted and merge remains a separate action.
 
 **Earlier discussion status:** Founder endorsed recording the direction below. The proposed 24-design reanalysis pilot has not begun and is paused while we discuss how to capture visual personality and attitude. This record does not authorize a new artwork round, purchases, publication or a merge. Existing approved artwork, assessments and family records remain intact.
 
@@ -98,3 +98,9 @@ Implement the three dimensions as interacting analytical views and recombine the
 ## Pilot completion — December 15
 
 The [evaluation](../pilot-02-voice/README.md) records 24 new source analyses, six complete provisional directions, two proposed retrieval corrections and four method clarifications. The pre-pilot method/cohort were preserved in commit dbd07ef. The three-part structure remains; broader source expansion and original application artwork were not started. Existing approved designs and historical family/source records were preserved. The Founder also allowed model choice; this was not a model-comparison experiment.
+
+## Subsequent application review and working implementation
+
+The Founder subsequently authorized METHOD-COMPARISON-01, VOICE-CAPTURE-02 and VOICE-CONTROL-03. Their 2, 4 and 6 experimental outputs are preserved with protocols, initial assessments and feedback; they are not new approved assortment slots. [VOICE-CONTROL-03](../applications/VOICE-CONTROL-03/Founder-Feedback.md) favors the new method for LE BOOP and finds OVERTHINKER approximately tied, with a super-thin previous-method edge. Alternate voice transfer is uneven. Direct written-capture review and repeatability remain unresolved.
+
+Working v0.3 retains composition, treatment and voice. It turns the feedback into operating instructions: prioritize defining relationships, capture balancing qualities, check the actual output, distinguish variation from a requested target match, and separate deliberate steering from repair. The update follows the tests; it is not a retroactive version label for their frozen prompts. Broader archive reanalysis or new source collection should follow a named missing capability, not simply the existence of an updated method.

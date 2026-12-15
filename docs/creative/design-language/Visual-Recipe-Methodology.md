@@ -1,8 +1,8 @@
 # Visual recipe methodology: composition, treatment and voice
 
-Owner: Creative Director · Version 0.2 · December 15, 2026 (America/Chicago)
+Owner: Creative Director · Working version 0.3 · December 15, 2026 (America/Chicago)
 
-**Status:** Founder authorized this working approach and its first 24-design trial. The analysis and recipe interpretations are provisional. This is a refinement of the existing image-native workflow, not a new approval gate. Historical family cards and approved designs stay intact. The four v0.2 clarifications below are pilot-driven Creative Director recommendations, not yet Founder-reviewed.
+**Status:** Founder authorized the three-part approach, the 24-design pilot and subsequent application tests. Version 0.3 incorporates the resulting Founder feedback into the operating steps. It is a provisional working revision in PR #167; its complete revised procedure has not itself been tested for repeatability. Historical family cards, frozen captures and approved designs stay intact. This refines the existing image-native workflow without adding an approval gate.
 
 ## The agreed distinction
 
@@ -21,12 +21,12 @@ Keep the concept's mechanism, audience meaning and wording distinguishable from 
 ## Analyze images before naming variants
 
 1. **Recover the source.** Reuse retained full images and source records, preserving IDs, creator/seller information, image hashes, capture dates, commercial signals and known dependencies. View the full garment and useful details; identify folds, crops, props and missing views. Do not silently substitute a newer listing image.
-2. **Describe composition and treatment.** State the relationships that another designer would have to reproduce, not just the objects present. Separate observation, seller-listed facts, interpretation and a proposed adaptation. Estimate proportions only where useful; state the denominator and uncertainty. Do not invent physical print dimensions or font identities.
-3. **Interpret Visual Voice.** Use one concise phrase, identifying the dominant visual driver and a supporting or counteracting relationship. Separate visual delivery from the attitude supplied by the caption, depicted action or subject; allow a mixed reading when they conflict. Preserve uncertainty or plausible alternative readings.
+2. **Describe composition and treatment.** State the relationships that another designer would have to reproduce, not just the objects present. Prioritize the few relationships that distinguish this source from nearby examples. Be concrete about their behavior: for example, decoration contained in a perimeter band or local detail inside otherwise flat forms. Separate observation, seller-listed facts, interpretation and a proposed adaptation. Estimate proportions only where useful; state the denominator and uncertainty. Do not invent physical print dimensions or font identities.
+3. **Interpret Visual Voice.** Use one concise phrase, identifying the dominant visual driver and a supporting or counteracting relationship. State the balance and its limit: more order, detail, contrast or restraint can change the character rather than strengthen it. Separate visual delivery from the attitude supplied by the caption, depicted action or subject; allow a mixed reading when they conflict. Preserve uncertainty or plausible alternative readings.
 4. **Compare close and distant neighbors.** Include similar compositions with different voices, different compositions with related voices, and useful examples outside the existing families. State the art-direction choice each comparison changes. A contrast is useful even if it disproves a previous grouping.
-5. **Recombine into usable direction.** Write the essential combination of composition, treatment, intended voice and garment relationship. Include a permitted adaptation and a specific change likely to break or alter the effect. Preserve originality: transfer relationships, not distinctive captions, characters or artwork.
+5. **Recombine into usable direction.** Write the essential combination of composition, treatment, intended voice and garment relationship. Translate each defining relationship into an observable instruction and use that same relationship to inspect the eventual image. Include a permitted adaptation and a specific change likely to break or alter the effect. Preserve originality: transfer relationships, not distinctive captions, characters or artwork.
 6. **Decide the appropriate scope.** Retain a broad family as a retrieval aid. Add a finer variant only when it resolves a different selection or execution decision. Changed subject, wording or color alone is insufficient. Keep a single-source possibility provisional; leave examples unassigned where a new family would add no practical value. If a defining attribute is visibly absent, append a corrected retrieval recommendation rather than forcing a subtype. Preserve the old assessment.
-7. **Freeze the assessment.** Record the Creative Director's judgment before Founder feedback; append feedback and revisions separately. Internal interpretation and aesthetic approval do not establish customer demand, print fidelity or creator intent.
+7. **Inspect and freeze the assessment.** Compare the actual artwork and whole shirt with the source's defining relationships before judging the application successful. A prompt containing the correct words is insufficient. Record whether a weakness was missing/misleading in the capture, specified but unmet in the output, or a difference in reviewer interpretation; causal explanations may remain hypotheses. Save the judgment before Founder feedback and append later corrections. Internal interpretation and aesthetic approval do not establish customer demand, print fidelity or creator intent.
 
 ## Minimum useful source record
 
@@ -54,6 +54,30 @@ Each operational recipe or variant should answer these together:
 7. **Evidence:** source images, actual application evidence, dependence/attribution limits and interpretation confidence.
 
 The complete source image preserves nuances that prose cannot. A neutral structural diagram may supplement it but cannot stand in for visual treatment or voice. New original artwork is a separate application step when authorized.
+
+## Apply and evaluate the captured voice
+
+Choose the evidence needed for the question being asked:
+
+| Question | Relevant evidence |
+|---|---|
+| Is the capture accurate? | Its description identifies the source's distinctive visible relationships, including useful balancing qualities and failure conditions. |
+| Does an application preserve the intended voice? | The new image conveys those relationships with different content; the reviewer can name the cues. A familiar palette or border alone is insufficient. |
+| Can a direction produce a different voice? | A deliberate alternate direction creates a perceptible character change. Record this variation separately from the target match. |
+| Does that change reach the requested alternate voice? | The result recognizably expresses the declared alternate target. Merely looking different does not answer this stronger question. |
+
+Keep concept comprehension as a guardrail. For a voice-specific test, record personal wear preference separately. Repeated applications are required before calling the result reliable; a near-tie remains a near-tie. Corrective revision control is a separate claim and requires an actual repair attempt.
+
+Keep source images available to the designer in the ordinary image-native workflow. A text-only generation handoff can diagnose the usefulness of written capture, while direct image access tests the image-supported workflow. Declare which route was used and its limits; VOICE-CONTROL-03 does not establish that text-only generation is generally preferable. When comparing methods after feedback, give both the same updated source information and budget.
+
+The following calibration illustrates the existing fields rather than adding a universal attribute checklist:
+
+| Source | Relationship to preserve | Change likely to lose it |
+|---|---|---|
+| LE BOOP | Rudimentary/simple drawing with orderly, contained framing; detail may occur locally. | Realistic modeling or decoration spreading freely into the central scene. |
+| THE OVERTHINKER | Stark graphic contrast and a coherent enclosure alongside organic interior movement. | Regularizing every interval and decorative mark until the design feels rigid. This refinement is a post-feedback hypothesis, not a tested repair. |
+
+Apply the same reasoning to other sources using their own visible evidence. Do not make simple drawing, low texture, contained ornament or looseness universal requirements.
 
 ## First trial and evaluation, specified before analysis
 
@@ -83,7 +107,9 @@ Version 0.1 and the 24-source cohort were committed before new interpretation in
 3. Correct a misleading family association when its defining visual attribute is absent, without overwriting the earlier record.
 4. Mark garment, placement and medium choices as flexible or effect-dependent; wide can be quiet and large can be friendly. Changing a source-dependent process requires a new application judgment.
 
-These clarifications are incorporated in the workflow above. They do not add a fourth analytical axis, a fixed voice taxonomy, scoring or an approval step. The same analyst authored the method and pilot; independent agreement and improvement in actual original artwork remain untested. Follow the pilot's bounded application recommendation before claiming transfer effectiveness.
+These v0.2 clarifications were incorporated after the pilot without adding a fourth analytical axis, a fixed voice taxonomy, scoring or an approval step. At that checkpoint, independent agreement and actual original-artwork improvement remained untested. The subsequent applications and their limitations are recorded below.
+
+**Working v0.3, after application feedback:** the operating steps now prioritize defining relationships, specify balancing qualities and their limits, inspect actual outputs against those same cues, and distinguish variation from a match to the requested alternate voice. The broader rubric distinguishes deliberate steering from corrective repair. These changes operationalize lessons from the completed tests; none of the earlier frozen conditions is retroactively labeled v0.3. Further use remains provisional.
 
 ## Evaluation of original applications — December 15
 
