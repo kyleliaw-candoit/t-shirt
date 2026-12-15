@@ -45,7 +45,7 @@ Avoid repetitive questionnaires, fixed adjective menus, mandatory scores and exh
 
 ## Use v0.3 in ongoing best-seller scanning
 
-Continue source expansion with the same image-first analysis and commercial-evidence rules. The completed case-study-shop batch already added 24 references to the 220-reference archive, for 244 working source-level records; do not restart that batch.
+Continue source expansion with the same image-first analysis and commercial-evidence rules. The first case-study-shop batch added 24 references to the 220-reference archive, producing 244 working source records. The [second 24-reference batch](sourcing/bestsellers-24-02/README.md) now brings that working baseline to 268. Preserve both completed batches and compare future additions against all retained records; do not restart either scan.
 
 - Include best-selling T-shirts from the case-study shops alongside the existing marketplace/source routes. Preserve the actual observed bestseller label, collection placement or selected sort and capture date. Merchant ordering is evidence with limits, not audited sales or proof that a visual voice caused demand.
 - Inspect the source image and record composition, treatment and interpreted voice together, including the dominant relationship, its balancing quality and a concrete failure/change condition. Transfer the source's relationships rather than its distinctive artwork or caption.
