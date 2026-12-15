@@ -35,4 +35,10 @@ More scanning should fill a named selection gap. The current 244-reference worki
 
 ## Status
 
-This is an experimental operational refinement of v0.3, preserved for review. It does not change historical captures, approved artwork, the TRACE concept mechanism, or production status. Adoption and reliability remain open; no new version number is asserted.
+This is a provisional operational refinement of v0.3. The completed Founder-reviewed calibration below supports continued working use. It does not change historical captures, approved artwork, the TRACE concept mechanism or production status. Reliability across concept types remains open; no new version number is asserted.
+
+## First selection result — December 15, 2026
+
+The Founder accepts **both VOICE-SELECTION-01 choices as suitable for CAR: WRONG**, and finds them better suited than the prior Sauce Town and System Failure applications. The [feedback record](applications/VOICE-SELECTION-01/Founder-Feedback.md) confirms that the protocol, rationale and prompts were frozen before generation. This is a process-led selection success: 2 of 2 combinations accepted for one familiar concept, including the first recommendation. The Founder supplied no relative ranking, so ranking agreement remains unassessed.
+
+Preserve the earlier pair's successful voice-application result. It was an assigned-voice test, not a selection baseline. The useful next check is prospective application to a different concept; no forced winner or repair is needed for this pair.

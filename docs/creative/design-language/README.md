@@ -4,7 +4,7 @@
 
 The [case-study shop batch](sourcing/case-shop-24/README.md) adds 24 image-backed captures from six shops after screening 58 best-seller candidates. The working collection now contains 244 source-level references; creator independence is not established. [Founder review of two CAR: WRONG applications](applications/CASE-SHOP-01/Founder-Feedback.md) finds both voice applications good but their concept fit poor. The batch is in PR #168, stacked on the working-methodology PR #167. Historical records below retain their original scope.
 
-The next methodological step is [voice/recipe selection](Voice-Selection-Procedure.md), beginning with [CAR: WRONG calibration](applications/VOICE-SELECTION-01/README.md) and then prospective checks on different concepts. This is a provisional procedure, not demonstrated reliability or an approved new version.
+The [voice/recipe selection procedure](Voice-Selection-Procedure.md) has now passed its first [CAR: WRONG calibration](applications/VOICE-SELECTION-01/Founder-Feedback.md): the Founder finds both process-selected voices suitable and better fitting than the earlier pair. The earlier pair still passed its assigned-voice application test. Continue working v0.3 and check selection prospectively on different concepts; this one-concept success does not yet establish general reliability or require a new version.
 
 Owner: Creative Director · Working approach agreed by Founder on October 19, 2026 (America/Chicago) · Recipe candidates provisional
 
