@@ -75,3 +75,7 @@ The two selected applications use CS-R01 and CS-R04 on the same already-used CAR
 ## Post-application observation
 
 The [frozen initial assessment](../../applications/CASE-SHOP-01/Initial-Assessment.md) finds A substantially aligned and B only partially aligned with their intended relationships. B shows why the mark operation should be explicit: thin horizontal extensions around a tidy contour are not equivalent to removing/displacing broad filled strips. The prior capture already named omission/displacement, so this is primarily an execution gap with an opportunity for a more concrete prompt. The two outputs remain unretouched and do not establish old/new superiority or reliability.
+
+## Founder review after the initial assessment
+
+The Founder judged voice application good for both A and B, while judging the voices unsuitable for the creative concept. [Feedback](../../applications/CASE-SHOP-01/Founder-Feedback.md) is appended separately; the initial judgment is preserved. This distinguishes success at applying a requested voice from success at selecting an appropriate voice. The existing semantic/audience fit guidance has not yet demonstrated reliable selection among competing voice/recipe combinations.

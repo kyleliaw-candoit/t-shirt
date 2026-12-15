@@ -1,6 +1,6 @@
 # Case-study shop best-seller scan — 24 retained designs
 
-December 15, 2026 · Working methodology v0.3 · Initial captures complete; Founder review pending
+December 15, 2026 · Working methodology v0.3 · Captures complete; two application voices reviewed
 
 **Completed:** screened 58 designs across six case-study shops; retained and visually analyzed 24 distinct front-design references; compared them with the 220-record archive; developed six provisional transfer briefs and eight boundary comparisons; applied two directions to the previously used CAR: WRONG concept.
 
@@ -47,8 +47,8 @@ Retained images show the front artwork used for analysis. Missing back views do 
 
 ## Outcome and next decision
 
-Working v0.3 produced useful, differentiated briefs without requiring a new taxonomy or methodology version. The two applications show distinct voices on the same concept, but target fidelity is uneven: A is closer; B is a partial transfer. Those are the Creative Director's initial judgments, not yet Founder-confirmed.
+Working v0.3 produced useful, differentiated briefs without requiring a new taxonomy or methodology version. The Creative Director's initial assessment found distinct voices on the same concept, with A closer and B a partial transfer. These remain the initial judgments; later Founder feedback follows below.
 
 The practical refinement is to describe a mark's **operation** as well as its direction: for example, a horizontal break that removes or displaces a filled shape versus a horizontal line added to its edge. The [frozen application assessment](../../applications/CASE-SHOP-01/Initial-Assessment.md) records the distinction and separates capture from execution gaps. No old-method control, replication or sales test was conducted in this batch.
 
-Founder review can now focus on the image-backed captures and the two applications. Personal wear preference remains separate from target-voice fidelity. This work does not authorize product replacement, production, purchases or a storefront launch.
+**Later Founder feedback:** both A and B apply their respective voices well, but those voices are poor fits for the creative concept. The [feedback record](../../applications/CASE-SHOP-01/Founder-Feedback.md) preserves this judgment separately from the initial assessment and opens the question of reliable voice/recipe selection. Broader capture review remains pending. Personal wear preference remains separate from target-voice fidelity. This work does not authorize product replacement, production, purchases or a storefront launch.

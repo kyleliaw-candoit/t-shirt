@@ -1,6 +1,6 @@
 # CAR: WRONG — cut-paper and glitch applications
 
-December 15, 2026 · Two experimental artworks · Founder review pending
+December 15, 2026 · Two experimental artworks · Founder voice-application review complete
 
 The same previously approved creative concept is applied using two directions from the [case-study shop scan](../../sourcing/case-shop-24/README.md). The exact copy remains **WIDTH & HEIGHT: PERFECT. / CAR: WRONG.** These are experimental siblings, not replacements for approved artwork.
 
@@ -14,6 +14,8 @@ The same previously approved creative concept is applied using two directions fr
 | B — Directional glitch | GarageWorn, System Failure | Technical contrast and interrupted type transfer; the illustration is too tidy and relies too much on line extensions to fully match the source's fragmented masses. |
 
 Both were reviewed at 8.25 and 9.50 inches. The Creative Director provisionally prefers **9.50 inches** for these previews. [Compare both footprints](assets/initial-footprint-comparison.png). Placement is a simulation, not verified physical geometry or production approval.
+
+**Founder feedback:** application of the visual voice is good in both A and B, but the voices are poor fits for the creative concept. Suitability was outside this diagnostic's primary question. The [feedback record](Founder-Feedback.md) preserves that distinction and the question of whether the method can reliably select suitable voices. The initial assessments above remain the Creative Director's pre-feedback judgments.
 
 ## Review materials
 
