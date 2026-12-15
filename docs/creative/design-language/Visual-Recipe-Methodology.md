@@ -126,3 +126,7 @@ The proposed calibration stays within the existing driver-and-interaction rule: 
 The [24-reference source expansion](sourcing/case-shop-24/README.md) and [two first applications](applications/CASE-SHOP-01/Initial-Assessment.md) add a specificity reminder within the existing treatment analysis: describe a mark's **operation and distribution**, not only its name or direction. Removing or displacing horizontal portions of a filled shape produces a different result from adding thin horizontal lines to a contour. Also distinguish illustrated material effects from verified physical print processes.
 
 Keep the observed output check and capture-versus-execution distinction. This is a working v0.3 clarification, not a new required checklist or proof of general superiority; the source-specific captures and initial assessments remain frozen.
+
+## Selection calibration — provisional follow-up
+
+Founder review of the case-shop pair accepts both voice applications while finding their concept fit poor. The [provisional selection procedure](Voice-Selection-Procedure.md) makes the existing fit requirement comparative: state the concept's job, inspect a small shortlist of complete voice/recipe combinations, explain the choice and its failure condition, then freeze the forecast before generation and review. [VOICE-SELECTION-01](applications/VOICE-SELECTION-01/README.md) calibrates that procedure on a familiar concept. The working version remains v0.3; reliable selection and improvement over the previous workflow are unproven.
