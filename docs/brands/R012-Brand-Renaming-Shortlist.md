@@ -9,7 +9,17 @@ last_updated: 2026-12-15
 
 # R012 Brand Renaming Shortlist
 
-## December 15, 2026 — backup comparison after Markify
+## December 15, 2026 — Founder feedback and revised backup priorities
+
+**Founder decisions:** deprioritize **Rummage Inclined** and **A Worthy Tagalong**; neither remains an active reserve.
+
+Main and Brand Manager completed the [follow-up assessment](R012-Naming-Feedback-Review-20261215.md), including Rummalark pronunciation remedies, Kyle's Rummage Larks / Storied Rummage suggestions, A Fine Excuse crowding, Once & Still, and six similar-meaning alternatives.
+
+**Current specialist recommendations:** A Fine Excuse leads the familiar-word backup comparison; Rummage Larks remains an exploratory pronunciation improvement with a newly verified LARK apparel concern; Once & Still remains a tonal reserve with unresolved exact-identity friction and related apparel marks. Rummalark is downgraded for usability. Storied Rummage and the proposed Onward names do not offer a demonstrated reduction in clearance work.
+
+**Still a Find remains the champion, Caution / incomplete.** These recommendations do not reverse Kyle's earlier preference, select a replacement, or establish legal clearance. Approved positioning, line, no-branding-on-shirt-artwork rule and existing assets remain intact.
+
+## December 15, 2026 — initial backup comparison after Markify (superseded ranking)
 
 Still a Find remains the current champion, with Caution / incomplete name-risk status. Kyle authorized Brand Manager and Main to recover historical runners-up and brainstorm alternatives. The [completed joint review](R012-Backup-Name-Review-20261215.md) records eight new proposals, the October 22 shortlist recovered from open PR #143, fresh bounded federal/commercial checks and two registrar offers.
 
