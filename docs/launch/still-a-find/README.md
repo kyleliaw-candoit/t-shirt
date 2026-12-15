@@ -4,7 +4,7 @@
 
 Kyle explicitly deprioritized **Rummage Inclined** and **A Worthy Tagalong**. Main and Brand Manager completed the [follow-up assessment](../../brands/R012-Naming-Feedback-Review-20261215.md): Rummalark pronunciation remedies, Rummage Larks / Storied Rummage, A Fine Excuse crowding, Once & Still and six related alternatives. It supersedes the ranking in the [initial comparison](../../brands/R012-Backup-Name-Review-20261215.md), while preserving that evidence.
 
-**Still a Find remains champion, Caution / incomplete.** A Fine Excuse leads the familiar-word backup comparison; Rummage Larks is exploratory, with LARK apparel concerns; Once & Still is a tonal reserve requiring identity and full-mark review. No replacement is selected or legally cleared.
+**Still a Find remains champion, Caution / incomplete. Main and Brand Manager find no alternative better than or equal to it overall on the current brand brief; A Fine Excuse comes closest.** This is a brand judgment, not a legal-safety ranking. A Fine Excuse leads the familiar-word backup comparison; Rummage Larks is exploratory, with LARK apparel concerns; Once & Still is a tonal reserve requiring identity and full-mark review. No replacement is selected or legally cleared.
 
 This work does not pause the outstanding Still a Find work below. No new expense, domain acquisition, filing, public migration or scheduled monitoring was created. [Issue #146](https://github.com/kyleliaw-candoit/t-shirt/issues/146) remains the shared tracker.
 
