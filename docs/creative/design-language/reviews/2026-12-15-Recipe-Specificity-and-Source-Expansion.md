@@ -65,12 +65,24 @@ Preserve front-only admission requirements and existing exclusions for licensed 
 
 This work does not change R012 positioning or the maximum of one or two commercially viable executions per concept. It does not promote creative approval to production readiness, sample validation or market performance.
 
-## Open question raised after endorsement
+## Visual Voice — agreed term; recipe integration proposed
 
 Before the pilot, Founder asked how to capture the character or attitude conveyed by visual execution even when composition is similar. Examples were minimalist/modern linework, ornate/whimsical visuals and worn/faded/spilled textures associated with grit.
 
-The question is whether to represent this within recipes, as a separate dimension, or both. Terminology and the revised analysis format remain under discussion. Do not interpret the earlier endorsement as approval of a new schema or of any subsequent Creative Director recommendation.
+**Founder decision — December 15:** Use **Visual Voice** as the term for the character and attitude conveyed by a design's visual choices. Founder explicitly confirmed that this describes the intended distinction.
+
+The Creative Director's proposed analysis distinguishes:
+
+- **Composition:** arrangement, hierarchy, proportions, grouping and spacing.
+- **Visual treatment:** letterforms, line quality, illustration technique, ornament, color and texture.
+- **Visual Voice:** the resulting impression, such as restrained, playful, elegant, rebellious, tender or rugged.
+
+These dimensions interact. Composition contributes to voice, and a particular treatment does not guarantee a particular attitude: distress can suggest affectionate nostalgia or defiance depending on the surrounding choices.
+
+**Integration proposal, still under discussion:** Analyze Visual Voice separately and incorporate it into each complete recipe. Record the intended voice, the specific visible relationships that create it, and nearby examples or changes that would alter it. Compare similar compositions with different voices and different compositions with similar voices in the pilot. Create separate recipe variants when the distinction materially changes execution guidance. Freeze the Creative Director's interpretation before Founder feedback.
+
+The term is agreed; the revised recipe format remains a proposal.
 
 ## Next action
 
-Finish the discussion of visual character and reflect the agreed approach in the pilot brief before beginning the 24-design assignment. No new images or scans were produced for this record.
+Finish defining how Visual Voice enters the pilot brief before beginning the 24-design assignment. No new images or scans were produced for this record.
