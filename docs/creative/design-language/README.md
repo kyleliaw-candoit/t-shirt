@@ -2,6 +2,10 @@
 
 Owner: Creative Director · Working approach agreed by Founder on October 19, 2026 (America/Chicago) · Recipe candidates provisional
 
+## Recipe refinement discussion — December 15, 2026
+
+Founder endorsed [a bounded reanalysis and broader source plan](reviews/2026-12-15-Recipe-Specificity-and-Source-Expansion.md) to improve recipe specificity. The proposed 24-design pilot has not started; visual personality and attitude are being discussed before execution. Existing families remain provisional and their historical records are preserved.
+
 ## Purpose and boundaries
 
 1. Create usable original T-shirt designs from audience material plus a creative concept.
