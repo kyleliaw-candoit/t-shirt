@@ -1,0 +1,86 @@
+{
+  "experiment": "VOICE-CONTROL-03",
+  "status": "six first outputs ready; blind review pending",
+  "protocol_commit": "3f500d0f335db74c90e5a5286ba2e560aa89133e",
+  "references": 2,
+  "conditions": 6,
+  "concept": "N-A price / sentimental value",
+  "family": "DLF-006 framed illustrated artifact",
+  "tool": "built-in imagegen; six text-only generation requests; true transparency requested",
+  "reference_image_parameters": "omitted in every request",
+  "backend_model": "not exposed",
+  "seed": "not exposed",
+  "calls": {
+    "L1": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "L1",
+      "started_at": "2026-12-15T18:30:28.689Z",
+      "finished_at": "2026-12-15T18:31:29.888Z",
+      "elapsed_seconds": 61.199,
+      "attempt": 1
+    },
+    "L2": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "L2",
+      "started_at": "2026-12-15T18:30:28.689Z",
+      "finished_at": "2026-12-15T18:31:52.687Z",
+      "elapsed_seconds": 83.998,
+      "attempt": 1
+    },
+    "L3": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "L3",
+      "started_at": "2026-12-15T18:30:28.690Z",
+      "finished_at": "2026-12-15T18:32:36.742Z",
+      "elapsed_seconds": 128.052,
+      "attempt": 1
+    },
+    "O1": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "O1",
+      "started_at": "2026-12-15T18:30:28.690Z",
+      "finished_at": "2026-12-15T18:30:59.027Z",
+      "elapsed_seconds": 30.337,
+      "attempt": 1
+    },
+    "O2": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "O2",
+      "started_at": "2026-12-15T18:30:28.690Z",
+      "finished_at": "2026-12-15T18:33:06.697Z",
+      "elapsed_seconds": 158.007,
+      "attempt": 1
+    },
+    "O3": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "O3",
+      "started_at": "2026-12-15T18:30:28.690Z",
+      "finished_at": "2026-12-15T18:32:14.491Z",
+      "elapsed_seconds": 105.801,
+      "attempt": 1
+    }
+  },
+  "direction_word_budget": 300,
+  "actual_direction_words_range": [
+    218,
+    234
+  ],
+  "common_width_in": 8.25,
+  "other_width_inspected_in": 9.5,
+  "mapping": "sealed until blind feedback",
+  "initial_assessment": "frozen in sealed-evaluation.json",
+  "production_status": "experimental previews only; production unverified",
+  "preparation_cost": "not measured"
+}

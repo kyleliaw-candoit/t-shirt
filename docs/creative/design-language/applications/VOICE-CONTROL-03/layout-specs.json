@@ -1,0 +1,163 @@
+{
+  "experiment": "VOICE-CONTROL-03",
+  "status": "aesthetic simulation; physical garment geometry unverified",
+  "selected_common_width_in": 8.25,
+  "tested_widths_in": [
+    8.25,
+    9.5
+  ],
+  "selection_reason": "Both footprints inspected. All six preserve essential wording and object recognition at the shared 8.25-inch width; 9.5 inches adds coverage without resolving a necessary common defect. Retain 8.25 inches consistently.",
+  "geometry": {
+    "blank_pixels": [
+      602,
+      602
+    ],
+    "center_x_px": 303,
+    "print_origin_y_px": 97,
+    "pixels_per_nominal_inch": 17.8,
+    "top_from_print_origin_in": 2,
+    "canvas_in": [
+      12,
+      16
+    ]
+  },
+  "artwork": {
+    "L1": {
+      "native_pixels": [
+        1145,
+        1374
+      ],
+      "visible_bounds": [
+        56,
+        58,
+        1089,
+        1317
+      ],
+      "alpha_threshold": 16,
+      "transparent_fraction": 0.1642,
+      "opaque_fraction": 0.0006,
+      "sha256": "739d94c723f74d27763bb139ef545a6771c727235e22749fb2ddd00890dd3865",
+      "garment": "Ivory",
+      "visible_inches": [
+        8.25,
+        10.0549
+      ],
+      "effective_ppi": 125.2
+    },
+    "L2": {
+      "native_pixels": [
+        1145,
+        1374
+      ],
+      "visible_bounds": [
+        25,
+        30,
+        1118,
+        1346
+      ],
+      "alpha_threshold": 16,
+      "transparent_fraction": 0.2749,
+      "opaque_fraction": 0.0035,
+      "sha256": "385519d3f6fc0b9b2995af91fe27a0018363796a9563edbea358a84e76ff5f10",
+      "garment": "Ivory",
+      "visible_inches": [
+        8.25,
+        9.9332
+      ],
+      "effective_ppi": 132.5
+    },
+    "L3": {
+      "native_pixels": [
+        1145,
+        1374
+      ],
+      "visible_bounds": [
+        34,
+        35,
+        1112,
+        1339
+      ],
+      "alpha_threshold": 16,
+      "transparent_fraction": 0.3788,
+      "opaque_fraction": 0.0031,
+      "sha256": "bb0cd96662523404176f1a6f3960daabf308a6e461b0b91441a53ee1c2794222",
+      "garment": "Ivory",
+      "visible_inches": [
+        8.25,
+        9.9796
+      ],
+      "effective_ppi": 130.7
+    },
+    "O1": {
+      "native_pixels": [
+        1064,
+        1478
+      ],
+      "visible_bounds": [
+        46,
+        79,
+        1018,
+        1425
+      ],
+      "alpha_threshold": 16,
+      "transparent_fraction": 0.3541,
+      "opaque_fraction": 0.0117,
+      "sha256": "fd8f691e78b04e3a52df1c20d91df7e36ae70b193388a5b93f31638d7a24c0a4",
+      "garment": "Pepper",
+      "visible_inches": [
+        8.25,
+        11.4244
+      ],
+      "effective_ppi": 117.8
+    },
+    "O2": {
+      "native_pixels": [
+        1060,
+        1484
+      ],
+      "visible_bounds": [
+        42,
+        61,
+        1018,
+        1446
+      ],
+      "alpha_threshold": 16,
+      "transparent_fraction": 0.0711,
+      "opaque_fraction": 0.0033,
+      "sha256": "c0f3bf3d6422c80d7f35741f6ef5ba7dd4b7c07a7c04ce843e25e521bdb6f2e1",
+      "garment": "Pepper",
+      "visible_inches": [
+        8.25,
+        11.7072
+      ],
+      "effective_ppi": 118.3
+    },
+    "O3": {
+      "native_pixels": [
+        1073,
+        1466
+      ],
+      "visible_bounds": [
+        26,
+        35,
+        1047,
+        1432
+      ],
+      "alpha_threshold": 16,
+      "transparent_fraction": 0.2494,
+      "opaque_fraction": 0.0052,
+      "sha256": "f0ae4e11176b5ac97ea2591d309df2aa0a7f15872a52b0f4e775b70f372c5bd8",
+      "garment": "Pepper",
+      "visible_inches": [
+        8.25,
+        11.2882
+      ],
+      "effective_ppi": 123.8
+    }
+  },
+  "blank_sha256": {
+    "Ivory": "c6d918d6360e463bf188c5dde453d055997cd0b97d207ba51e5ddf1fc47a37d7",
+    "Pepper": "52894c0dce4d830f8caca56b5a0fb0985c626580b9c4443ccd40580de8bd77e0"
+  },
+  "renderer": "Inkscape SVG; original PNGs unchanged; alpha bounds at 16; no recoloring, retouching or raster edits"
+}
