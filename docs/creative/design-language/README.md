@@ -6,6 +6,8 @@ The [case-study shop batch](sourcing/case-shop-24/README.md) adds 24 image-backe
 
 The [voice/recipe selection procedure](Voice-Selection-Procedure.md) has now passed its first [CAR: WRONG calibration](applications/VOICE-SELECTION-01/Founder-Feedback.md): the Founder finds both process-selected voices suitable and better fitting than the earlier pair. The earlier pair still passed its assigned-voice application test. Continue working v0.3 and check selection prospectively on different concepts; this one-concept success does not yet establish general reliability or require a new version.
 
+**Ready for ongoing scanning:** use the [v0.3 scanning guidance](Visual-Recipe-Methodology.md#use-v03-in-ongoing-best-seller-scanning) for new bestseller references, including case-study-shop T-shirts. Add application-fit hypotheses and mismatch conditions to the image-backed captures, deduplicate against the 244-reference working collection, and test promising pairings during normal design work. The completed 24-reference case-shop scan is preserved; no additional scan has been launched by this documentation update.
+
 Owner: Creative Director · Working approach agreed by Founder on October 19, 2026 (America/Chicago) · Recipe candidates provisional
 
 ## Recipe refinement discussion — December 15, 2026

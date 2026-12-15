@@ -41,3 +41,7 @@ The dry direction was the pre-generation first choice by a small margin; heritag
 ## Next application
 
 Carry the procedure into a meaningfully different concept, preferably with a different emotional job and no previously approved voice pairing. Freeze its fit rationale before generation and assess suitability separately from voice execution again. The purpose is to check generalization while doing useful design work, not to require repeated calibration or a new permission gate for every concept. No additional artwork was generated in this feedback update.
+
+## Follow-up readiness question
+
+The Founder subsequently stated that they feel comfortable with v0.3, requested outstanding documentation updates, and asked whether it is ready for best-seller scanning. The Creative Director's answer is yes: use v0.3 as the working scan/selection method, include case-study-shop best sellers, and capture fit hypotheses as well as visual relationships. Continue calibration within normal design applications. This records readiness and documentation completion; no new scan or generation is claimed complete.
