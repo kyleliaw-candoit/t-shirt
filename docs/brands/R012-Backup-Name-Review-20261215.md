@@ -93,7 +93,7 @@ Direct [USPTO Trademark Search](https://tmsearch.uspto.gov/search/search-results
 | B2 | `CM:(rummal* OR rummel* OR rumal* OR rumel* OR (fine AND (excus* OR exkus* OR xcus*))) AND (IC:025 OR IC:035)` | **5 cards; all inspected.** No exact backup name. See records below. |
 | B3 | `CM:(rummag* OR (rum* AND lark*) OR (fine AND (excus* OR exkus* OR xcus*))) AND (IC:025 OR IC:035)` | **8 cards; all inspected.** No exact backup name. See records below. |
 
-B2 returned **ER <ELIAS RUMELIS>**, serial **87392248**, LIVE/REGISTERED, Class 025 clothing including shirts; **RUMALDO'S SERVICES 78619285**, DEAD/CANCELLED; **RK&K 87259249**, LIVE/REGISTERED unrelated project-management/other services; and **EIL BY ELIAS RUMELIS 90522084 / ELI BY ELIAS RUMELIS 90522098**, both DEAD/ABANDONED. RK&K illustrates that returned combined-field matches can be noisy rather than close visible wordmarks.
+B2 returned **ER &lt;ELIAS RUMELIS&gt;**, serial **87392248**, LIVE/REGISTERED, Class 025 clothing including shirts; **RUMALDO'S SERVICES 78619285**, DEAD/CANCELLED; **RK&K 87259249**, LIVE/REGISTERED unrelated project-management/other services; and **EIL BY ELIAS RUMELIS 90522084 / ELI BY ELIAS RUMELIS 90522098**, both DEAD/ABANDONED. RK&K illustrates that returned combined-field matches can be noisy rather than close visible wordmarks.
 
 B3 returned **ROCKS AND RUMMAGE 90811515**, LIVE/REGISTERED, online crystal/jewelry retail; **RUMMAGE 77282260**, DEAD/CANCELLED, clothing including T-shirts; **RUMMAGER 78663288**, DEAD/ABANDONED, including branded apparel; plus dead records **99098460** (long BEWARE THE MUSK-RAT wording), **77086259 RUMMAGE MONKEY**, **78078219 RUMMAGES**, **73472191 RUMMAGE RACCOON**, and **86793337 RUMMAGESALES.COM FIND YOUR HIDDENTREASURE HERE**.
 
