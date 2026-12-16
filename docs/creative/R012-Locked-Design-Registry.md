@@ -1,15 +1,36 @@
 ---
 title: R012 Locked Design Registry
 owner: Creative Director
-status: Working Draft — Founder Review
-last_updated: 2026-10-21
+status: Working record — Founder-approved design locks
+last_updated: 2026-12-16
 opportunity: R012 — Antiques Treasure Hunters
 brand: Worth the Detour
 ---
 
 # R012 — Locked Design Registry
 
-## Current approved versions — October 24, 2026
+## Latest approval — December 16, 2026
+
+### H — I didn't need it (R-A-SHORT)
+
+**LOCKED — Founder-approved design for merchandising / intended store assortment.** Stable record ID: `R012-V03-02-H`; review label: **H — Missed find**. The Founder says the design looks good and explicitly confirms that it preserves the reference's visual voice. [Founder approval and feedback](design-language/applications/R012-V03-02/Founder-Feedback.md).
+
+| Item | Locked reference / current status |
+| --- | --- |
+| Authoritative approved artwork | [H-spacing-v2.png](design-language/applications/R012-V03-02/assets/H-spacing-v2.png), the spacing-revised version reviewed alongside T-E B |
+| SHA-256 | `0f655ce6f6ad4fb50056295b377375552cfdb10aedb1be2a3d74733500c30794` |
+| Git blob SHA-1 | `b633452a4531c0e9c8e9a1e92c0472b21aabbc6b` |
+| Exact wording | `I DIDN'T NEED IT. / BEFORE SOMEONE ELSE BOUGHT IT.`; lamp tag: `SOLD` |
+| Presented garment/color | Comfort Colors 1717 / Ivory |
+| Presented layout | Visible 8.25 × 11.077 inches; left 1.875 / top 2 inches from the inherited 12 × 16-inch print-area origin; [specification](design-language/applications/R012-V03-02/layout-specs.json) |
+| Merchandising intent | Approved for the intended assortment; proceed from this locked creative reference when preparing it for sale |
+| Production status | Native effective resolution about 112.5 PPI; detail/alpha preparation, exact-file provider verification and physical print assessment remain outstanding; no live listing or order is established by this approval |
+
+Preserve the bold old-style serif setup and payoff, the locally hatched older table lamp with readable SOLD tag, navy/cream/rust palette, and the opened gaps between lamp and text. The approved file is **H-spacing-v2.png**; **H-initial.png** is an earlier attempt, not the approved version. Do not alter the locked file during work on S; preserve any necessary production derivative under a new version. The recorded inches describe the presented layout; photographed garment size and physical placement calibration remain unverified.
+
+[Approval manifest](design-language/applications/R012-V03-02/approved-designs.json) records the exact asset and approval scope. **S — Years attached remains pending Founder review and is not approved.** Frozen selection records and designer assessments remain unchanged. This is an additional approved intended-assortment design; previous approved designs retain their existing status.
+
+## Earlier approved-version snapshot — October 24, 2026
 
 This section supersedes historical placement/current-status prose below. Historical masters and fingerprints remain archival references. All five non-MVV designs are approved intended store assortment, not proof of live publication. [Session closeout, exact sample files and remaining work](R012-Creative-Session-Closeout-2026-10-24.md).
 

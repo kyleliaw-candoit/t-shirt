@@ -4,7 +4,7 @@
 
 PRs #169 → #168 → #167 were squash-merged through the stack into `main` at `1650da81497451b3d2b075f23af146a8f0858c21`, including the already-merged #170 batch. [Integration receipt](applications/R012-V03-02/Integration.md).
 
-[R012-V03-02](applications/R012-V03-02/README.md) applies v0.3 to two established concepts: humorous missed-find regret and sentimental attachment to a newly acquired bowl. Choices and exact prompts were committed before generation. Two initial artworks and one targeted lamp-spacing repair are retained; separate voice, fit and shirt-quality assessments await Founder feedback. These are review drafts, not approved products or production files. No additional source scan was needed.
+[R012-V03-02](applications/R012-V03-02/README.md) applies v0.3 to two established concepts: humorous missed-find regret and sentimental attachment to a newly acquired bowl. Choices and exact prompts were committed before generation. Two initial artworks and one targeted lamp-spacing repair are retained. On December 16, the Founder [approved H for merchandising and confirmed preservation of its reference's visual voice](applications/R012-V03-02/Founder-Feedback.md). H's exact spacing-revised file is locked in the [design registry](../R012-Locked-Design-Registry.md#h--i-didnt-need-it-r-a-short); S remains pending Founder review. Production preparation remains outstanding. No additional source scan was needed.
 
 ## Latest expansion — December 15, 2026
 
