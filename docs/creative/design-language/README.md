@@ -1,5 +1,9 @@
 # Design-language recipe bank
 
+## Archive upgrade resumed — December 16, 2026
+
+The first bounded archive upgrade, [ARCHIVE-24-01](reanalysis/ARCHIVE-24-01/README.md), is complete: **24 of the previously outstanding 196 references**, with 172 remaining and the earlier 24-source pilot still due for a v0.3 reconciliation overlay. [Findings](reanalysis/ARCHIVE-24-01/Findings.md) and [visual index](reanalysis/ARCHIVE-24-01/Visual-index.md) capture concrete quality judgments alongside composition, treatment, voice and application boundaries. [Progress ledger](reanalysis/Progress.json) lists all original IDs. The archive remains 268 and teaching 69; no separate 240–300-shirt new-source collection or original design generation began.
+
 ## Design judgment teaching checkpoint — December 16, 2026
 
 [TASTE-60-01](studies/TASTE-60-01/README.md) contains 60 teaching cases, roughly half from the Founder-approved design-led sources and half from identity brands, plus 12 deeper comparisons, a teaching catalog and two original concept applications. Its purpose is to improve design judgment before the later extraction phase. The Creative Director advances the new CAR: WRONG as a study candidate and rejects the new H in favor of the approved original; [assessment and shirt comparisons](studies/TASTE-60-01/Applications.md). The Founder [agrees with both comparative judgments](studies/TASTE-60-01/Founder-Feedback.md): the new CAR is visually stronger and the approved H is better than its new attempt. A final merchandising/version decision for CAR remains separate.
