@@ -1,0 +1,70 @@
+{
+  "status": "Aesthetic placement simulation; physical garment geometry unverified",
+  "geometry": {
+    "blank_pixels": [
+      602,
+      602
+    ],
+    "pixels_per_nominal_inch": 17.8,
+    "center_x_px": 303,
+    "print_origin_y_px": 97,
+    "top_from_print_origin_in": 2,
+    "canvas_in": [
+      12,
+      16
+    ]
+  },
+  "tested_widths_in": [
+    8.25,
+    9.5
+  ],
+  "artwork": {
+    "A": {
+      "native_pixels": [
+        1254,
+        1254
+      ],
+      "visible_bounds": [
+        41,
+        39,
+        1225,
+        1228
+      ],
+      "alpha_threshold": 16,
+      "fully_transparent_fraction": 0.507,
+      "alpha_at_least_240_fraction": 0.4162,
+      "sha256": "f3ac8729f0a57a649e3e9a3efe36aada6042890442451b42e8c6e55fd0b40bee",
+      "garment": "Ivory",
+      "at_9_50_inches": {
+        "height_in": 9.54,
+        "effective_ppi": 124.6
+      }
+    },
+    "B": {
+      "native_pixels": [
+        1254,
+        1254
+      ],
+      "visible_bounds": [
+        31,
+        82,
+        1215,
+        1196
+      ],
+      "alpha_threshold": 16,
+      "fully_transparent_fraction": 0.3861,
+      "alpha_at_least_240_fraction": 0.3132,
+      "sha256": "a8d583fe6dcd39c39d280495b64bd5f55008d62e055d5547e5fcabd2094bd47b",
+      "garment": "Pepper",
+      "at_9_50_inches": {
+        "height_in": 8.938,
+        "effective_ppi": 124.6
+      }
+    }
+  },
+  "blank_sha256": {
+    "Ivory": "c6d918d6360e463bf188c5dde453d055997cd0b97d207ba51e5ddf1fc47a37d7",
+    "Pepper": "52894c0dce4d830f8caca56b5a0fb0985c626580b9c4443ccd40580de8bd77e0"
+  },
+  "renderer": "Inkscape: original PNG bytes preserved, alpha bounds >=16, no recoloring or retouching"
+}

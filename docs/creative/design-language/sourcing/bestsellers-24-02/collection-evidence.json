@@ -1,0 +1,1982 @@
+[
+  {
+    "shop": "sauce",
+    "shop_name": "Sauce Town",
+    "requested_url": "https://saucetown.co/collections/best-sellers?sort_by=best-selling",
+    "final_url": "https://saucetown.co/collections/best-sellers?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:00.589562-06:00",
+    "html_sha256": "fed871cfdceedcbdd48641536b544838f6a30b26353b1b28911393db952a10cc",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "Your cart is empty"
+      },
+      {
+        "tag": "h3",
+        "text": "\n              Graphic Tees\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Graphic Tees\n\n            \n          "
+      },
+      {
+        "tag": "h2",
+        "text": "Your cart"
+      },
+      {
+        "tag": "h2",
+        "text": "Estimated total"
+      },
+      {
+        "tag": "h2",
+        "text": "\n                          Country/region\n                        "
+      },
+      {
+        "tag": "h1",
+        "text": "\n        Collection: Best Sellers"
+      },
+      {
+        "tag": "h2",
+        "text": "\n                Filter:\n              "
+      },
+      {
+        "tag": "h2",
+        "text": "\n                  Sort by:\n                "
+      },
+      {
+        "tag": "h2",
+        "text": "\n              1491 products\n\n            "
+      },
+      {
+        "tag": "h2",
+        "text": "Filter by Flavor\n"
+      },
+      {
+        "tag": "h2",
+        "text": "Filter\n"
+      },
+      {
+        "tag": "h2",
+        "text": "\n      1491 products\n\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  French 75\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                French 75\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Needs Salt\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Needs Salt\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Scusi: Longoland\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Scusi: Longoland\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Negroni\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Negroni\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Yes Chef\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Yes Chef\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Oyster Club\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Oyster Club\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Tomato Cluster\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Tomato Cluster\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Mortadella: Longoland\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Mortadella: Longoland\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Coffee Makers\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Coffee Makers\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  I like it Dirty\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                I like it Dirty\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Call me Old Fashioned\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Call me Old Fashioned\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Pistachios\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Pistachios\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Jar of Pickles\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Jar of Pickles\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Cocktails\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Cocktails\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Mezcal Bull\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Mezcal Bull\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                \n                  Olives Left Chest\n                \n              "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Olives Left Chest\n              \n            "
+      },
+      {
+        "tag": "h2",
+        "text": "GET ON THE LIST"
+      },
+      {
+        "tag": "h2",
+        "text": "\n              QUESTIONS\n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                      How long does it take to get my package?\n                    "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                      Can I cancel my order?\n                    "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                      What if something is wrong with my shirt?\n                    "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                      Can I return or exchange my shirt?\n                    "
+      },
+      {
+        "tag": "h3",
+        "text": "\n                      How should I wash my shirt?\n                    "
+      },
+      {
+        "tag": "h2",
+        "text": "\n                NEED HELP?\n              "
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling ",
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling "
+    ],
+    "screened_products": [
+      {
+        "handle": "french-75",
+        "title_hint": "French 75",
+        "url": "https://saucetown.co/products/french-75",
+        "page_link_position": 2,
+        "collection_position": 1
+      },
+      {
+        "handle": "needs-salt",
+        "title_hint": "Needs Salt",
+        "url": "https://saucetown.co/products/needs-salt",
+        "page_link_position": 3,
+        "collection_position": 2
+      },
+      {
+        "handle": "scusi-tomato",
+        "title_hint": "Scusi: Longoland",
+        "url": "https://saucetown.co/products/scusi-tomato",
+        "page_link_position": 4,
+        "collection_position": 3
+      },
+      {
+        "handle": "negroni",
+        "title_hint": "Negroni",
+        "url": "https://saucetown.co/products/negroni",
+        "page_link_position": 5,
+        "collection_position": 4
+      },
+      {
+        "handle": "yes-chef-cc1717",
+        "title_hint": "Yes Chef",
+        "url": "https://saucetown.co/products/yes-chef-cc1717",
+        "page_link_position": 6,
+        "collection_position": 5
+      },
+      {
+        "handle": "oyster-club",
+        "title_hint": "Oyster Club",
+        "url": "https://saucetown.co/products/oyster-club",
+        "page_link_position": 7,
+        "collection_position": 6
+      },
+      {
+        "handle": "tomato-cluster",
+        "title_hint": "Tomato Cluster",
+        "url": "https://saucetown.co/products/tomato-cluster",
+        "page_link_position": 8,
+        "collection_position": 7
+      },
+      {
+        "handle": "mortadella-longoland-t-shirt",
+        "title_hint": "Mortadella: Longoland",
+        "url": "https://saucetown.co/products/mortadella-longoland-t-shirt",
+        "page_link_position": 9,
+        "collection_position": 8
+      },
+      {
+        "handle": "coffee-makers",
+        "title_hint": "Coffee Makers",
+        "url": "https://saucetown.co/products/coffee-makers",
+        "page_link_position": 10,
+        "collection_position": 9
+      },
+      {
+        "handle": "i-like-it-dirty",
+        "title_hint": "I like it Dirty",
+        "url": "https://saucetown.co/products/i-like-it-dirty",
+        "page_link_position": 11,
+        "collection_position": 10
+      },
+      {
+        "handle": "call-me-old-fashioned",
+        "title_hint": "Call me Old Fashioned",
+        "url": "https://saucetown.co/products/call-me-old-fashioned",
+        "page_link_position": 12,
+        "collection_position": 11
+      },
+      {
+        "handle": "pistachios",
+        "title_hint": "Pistachios",
+        "url": "https://saucetown.co/products/pistachios",
+        "page_link_position": 13,
+        "collection_position": 12
+      },
+      {
+        "handle": "jar-of-pickles",
+        "title_hint": "Jar of Pickles",
+        "url": "https://saucetown.co/products/jar-of-pickles",
+        "page_link_position": 14,
+        "collection_position": 13
+      },
+      {
+        "handle": "cocktails",
+        "title_hint": "Cocktails",
+        "url": "https://saucetown.co/products/cocktails",
+        "page_link_position": 15,
+        "collection_position": 14
+      },
+      {
+        "handle": "mezcal-bull",
+        "title_hint": "Mezcal Bull",
+        "url": "https://saucetown.co/products/mezcal-bull",
+        "page_link_position": 16,
+        "collection_position": 15
+      },
+      {
+        "handle": "olives",
+        "title_hint": "Olives Left Chest",
+        "url": "https://saucetown.co/products/olives",
+        "page_link_position": 17,
+        "collection_position": 16
+      }
+    ],
+    "navigation_exclusions": [
+      "gift-card"
+    ],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "feral",
+    "shop_name": "Feral Scout",
+    "requested_url": "https://feralscout.com/collections/all?sort_by=best-selling",
+    "final_url": "https://feralscout.com/collections/all?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:00.321716-06:00",
+    "html_sha256": "6e1d5f02e0fd01b3a35d46eede3308b61f4445adceb25f6f3a71dc0e780e1690",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Products"
+      },
+      {
+        "tag": "h2",
+        "text": "\n              Filter\n\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "One Dam Project Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Silly Enough Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "No Worm Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Feeling Outsidey Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Cat Bite Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Off To Make Matters Worse Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "No Worries Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Hyperfocused Squirrel Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "I Might Be Laid Back Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Treat Dealer Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Fun Aunt Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "I Had A Thought Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "All Cats Are Pettable Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "I Want To Go Fishing Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "You Look Tired Tshirt"
+      },
+      {
+        "tag": "h3",
+        "text": "I Am Insane Possum Tshirt"
+      },
+      {
+        "tag": "h2",
+        "text": "Join The Pack"
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--21515069849814__main\" form=\"FacetFiltersForm--template--21515069849814__main-desktop\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--21515069849814__main\" form=\"FacetFiltersForm--template--21515069849814__main-horizontal-sorting\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--21515069849814__main\" form=\"FacetFiltersForm--template--21515069849814__main-overflow\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >"
+    ],
+    "screened_products": [
+      {
+        "handle": "dam-project",
+        "title_hint": "One Dam Project Tshirt",
+        "url": "https://feralscout.com/products/dam-project",
+        "page_link_position": 1,
+        "collection_position": 1
+      },
+      {
+        "handle": "silly",
+        "title_hint": "Silly Enough Tshirt",
+        "url": "https://feralscout.com/products/silly",
+        "page_link_position": 2,
+        "collection_position": 2
+      },
+      {
+        "handle": "noworm",
+        "title_hint": "No Worm Tshirt",
+        "url": "https://feralscout.com/products/noworm",
+        "page_link_position": 3,
+        "collection_position": 3
+      },
+      {
+        "handle": "outsidey",
+        "title_hint": "Feeling Outsidey Tshirt",
+        "url": "https://feralscout.com/products/outsidey",
+        "page_link_position": 4,
+        "collection_position": 4
+      },
+      {
+        "handle": "cat_bite",
+        "title_hint": "Cat Bite Tshirt",
+        "url": "https://feralscout.com/products/cat_bite",
+        "page_link_position": 5,
+        "collection_position": 5
+      },
+      {
+        "handle": "off-to-make-matters-worse-tshirt",
+        "title_hint": "Off To Make Matters Worse Tshirt",
+        "url": "https://feralscout.com/products/off-to-make-matters-worse-tshirt",
+        "page_link_position": 6,
+        "collection_position": 6
+      },
+      {
+        "handle": "no-worries",
+        "title_hint": "No Worries Tshirt",
+        "url": "https://feralscout.com/products/no-worries",
+        "page_link_position": 7,
+        "collection_position": 7
+      },
+      {
+        "handle": "hyperfocused",
+        "title_hint": "Hyperfocused Squirrel Tshirt",
+        "url": "https://feralscout.com/products/hyperfocused",
+        "page_link_position": 8,
+        "collection_position": 8
+      },
+      {
+        "handle": "laid-back",
+        "title_hint": "I Might Be Laid Back Tshirt",
+        "url": "https://feralscout.com/products/laid-back",
+        "page_link_position": 9,
+        "collection_position": 9
+      },
+      {
+        "handle": "treatdealer",
+        "title_hint": "Treat Dealer Tshirt",
+        "url": "https://feralscout.com/products/treatdealer",
+        "page_link_position": 10,
+        "collection_position": 10
+      },
+      {
+        "handle": "funaunt",
+        "title_hint": "Fun Aunt Tshirt",
+        "url": "https://feralscout.com/products/funaunt",
+        "page_link_position": 11,
+        "collection_position": 11
+      },
+      {
+        "handle": "thought",
+        "title_hint": "I Had A Thought Tshirt",
+        "url": "https://feralscout.com/products/thought",
+        "page_link_position": 12,
+        "collection_position": 12
+      },
+      {
+        "handle": "pettable",
+        "title_hint": "All Cats Are Pettable Tshirt",
+        "url": "https://feralscout.com/products/pettable",
+        "page_link_position": 13,
+        "collection_position": 13
+      },
+      {
+        "handle": "fishing",
+        "title_hint": "I Want To Go Fishing Tshirt",
+        "url": "https://feralscout.com/products/fishing",
+        "page_link_position": 14,
+        "collection_position": 14
+      },
+      {
+        "handle": "tired",
+        "title_hint": "You Look Tired Tshirt",
+        "url": "https://feralscout.com/products/tired",
+        "page_link_position": 15,
+        "collection_position": 15
+      },
+      {
+        "handle": "succeed",
+        "title_hint": "I Am Insane Possum Tshirt",
+        "url": "https://feralscout.com/products/succeed",
+        "page_link_position": 16,
+        "collection_position": 16
+      }
+    ],
+    "navigation_exclusions": [],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "rice",
+    "shop_name": "Rice Fed Humans",
+    "requested_url": "https://ricefedhumans.com/collections/t-shirts?sort_by=best-selling",
+    "final_url": "https://ricefedhumans.com/collections/t-shirts?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:02.257435-06:00",
+    "html_sha256": "ed8a234b9e376cbabad593d14cdf50d7689e6e84381da82abe62abfa26943149",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Premium Cotton T-Shirts"
+      },
+      {
+        "tag": "h3",
+        "text": "Active filters:"
+      },
+      {
+        "tag": "h2",
+        "text": "\n    Filter\n    \n            \n              0\n            \n            \n          \n  "
+      },
+      {
+        "tag": "h3",
+        "text": "Active filters:"
+      },
+      {
+        "tag": "h3",
+        "text": "My Wife Is Korean - Korean Husband T-shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Life Is Not Always Gwenchanah Korean Humor T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Ggeo Joh (Go Away) Korean Boundary T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Stay Salty Eat Kimchi T-shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "What The... Korean Humor T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "I Have a Korean Mom T-shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "아이씨 열받아 Rage Consumes Me Korean Cat T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Grumpy Ramyun Tiger T-Shirt | Korean Cup Noodle Graphic Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "Boop! Korean Tiger T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Korean Omma and Rice Paddle T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Ajumma Definition Funny Korean T-shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Cup Ramyun Korean Tiger T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "건들지마 Korean Minhwa Tiger T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "정신차려 (Snap out of it) Funny Korean T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "What The SS... Korean Humor T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "대박 Daebak (Wow) Korean T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Korean Ajumma With Slipper T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "SSB Minimal Text Korean Humor T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "I'm Not Yelling I'm Korean | Funny K-Culture T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "jinjja Korean Slang T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Tiger Heol T-shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "우리 꽃길만 걷자 – Good Days Ahead Minhwa Tiger T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Disinfecting Wounds Of My Soul Soju T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "아빠 (A-ppa) Definition K-Dad T-Shirt"
+      },
+      {
+        "tag": "h2",
+        "text": "FOLLOW US:"
+      },
+      {
+        "tag": "h2",
+        "text": "\n        Your cart is empty\n      "
+      },
+      {
+        "tag": "h2",
+        "text": "\n        Your cart is empty\n      "
+      },
+      {
+        "tag": "h2",
+        "text": "\n      Search\n    "
+      },
+      {
+        "tag": "h4",
+        "text": "\n      T-Shirt Sale!\n    "
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--23351897063680__main\" form=\"FacetFiltersForm--template--23351897063680__main-desktop\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--23351897063680__main\" form=\"FacetFiltersForm--template--23351897063680__main-overflow\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >"
+    ],
+    "screened_products": [
+      {
+        "handle": "my-wife-is-korean-korean-husband-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/my-wife-is-korean-korean-husband-t-shirt",
+        "page_link_position": 2,
+        "collection_position": 1
+      },
+      {
+        "handle": "life-is-not-always-gwenchanah-k-drama-humor-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/life-is-not-always-gwenchanah-k-drama-humor-t-shirt",
+        "page_link_position": 3,
+        "collection_position": 2
+      },
+      {
+        "handle": "%EA%BA%BC%EC%A0%B8-go-away-korean-boundary-t-shirt-1",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EA%BA%BC%EC%A0%B8-go-away-korean-boundary-t-shirt-1",
+        "page_link_position": 4,
+        "collection_position": 3
+      },
+      {
+        "handle": "stay-salty-eat-kimchi-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/stay-salty-eat-kimchi-t-shirt",
+        "page_link_position": 5,
+        "collection_position": 4
+      },
+      {
+        "handle": "what-the-shibal-korean-humor-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/what-the-shibal-korean-humor-t-shirt",
+        "page_link_position": 6,
+        "collection_position": 5
+      },
+      {
+        "handle": "i-have-a-korean-mom-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/i-have-a-korean-mom-t-shirt",
+        "page_link_position": 7,
+        "collection_position": 6
+      },
+      {
+        "handle": "%EC%95%84%EC%9D%B4%EC%94%A8-%EC%97%B4%EB%B0%9B%EC%95%84-rage-consumes-me-korean-cat-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EC%95%84%EC%9D%B4%EC%94%A8-%EC%97%B4%EB%B0%9B%EC%95%84-rage-consumes-me-korean-cat-t-shirt",
+        "page_link_position": 8,
+        "collection_position": 7
+      },
+      {
+        "handle": "grumpy-ramyun-tiger-t-shirt-korean-cup-noodle-graphic-tee",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/grumpy-ramyun-tiger-t-shirt-korean-cup-noodle-graphic-tee",
+        "page_link_position": 9,
+        "collection_position": 8
+      },
+      {
+        "handle": "boop-korean-tiger-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/boop-korean-tiger-t-shirt",
+        "page_link_position": 10,
+        "collection_position": 9
+      },
+      {
+        "handle": "korean-mum-and-rice-paddle-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/korean-mum-and-rice-paddle-t-shirt",
+        "page_link_position": 11,
+        "collection_position": 10
+      },
+      {
+        "handle": "ajumma-definition-funny-korean-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/ajumma-definition-funny-korean-t-shirt",
+        "page_link_position": 12,
+        "collection_position": 11
+      },
+      {
+        "handle": "cup-ramyun-korean-tiger-t-shirt-1",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/cup-ramyun-korean-tiger-t-shirt-1",
+        "page_link_position": 13,
+        "collection_position": 12
+      },
+      {
+        "handle": "%EA%B1%B4%EB%93%A4%EC%A7%80%EB%A7%88-korean-minhwa-tiger-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EA%B1%B4%EB%93%A4%EC%A7%80%EB%A7%88-korean-minhwa-tiger-t-shirt",
+        "page_link_position": 14,
+        "collection_position": 13
+      },
+      {
+        "handle": "%EC%A0%95%EC%8B%A0%EC%B0%A8%EB%A0%A4-snap-out-of-it-funny-korean-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EC%A0%95%EC%8B%A0%EC%B0%A8%EB%A0%A4-snap-out-of-it-funny-korean-t-shirt",
+        "page_link_position": 15,
+        "collection_position": 14
+      },
+      {
+        "handle": "what-the-%EC%94%A8%EB%B0%9C-korean-humor-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/what-the-%EC%94%A8%EB%B0%9C-korean-humor-t-shirt",
+        "page_link_position": 16,
+        "collection_position": 15
+      },
+      {
+        "handle": "%EB%8C%80%EB%B0%95-daebak-wow-korean-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EB%8C%80%EB%B0%95-daebak-wow-korean-t-shirt",
+        "page_link_position": 17,
+        "collection_position": 16
+      },
+      {
+        "handle": "%EC%A3%BD%EC%9D%84%EB%9E%98-you-wanna-die-korean-ajumma-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EC%A3%BD%EC%9D%84%EB%9E%98-you-wanna-die-korean-ajumma-t-shirt",
+        "page_link_position": 18,
+        "collection_position": 17
+      },
+      {
+        "handle": "%E3%85%86%E3%85%82-korean-humor-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%E3%85%86%E3%85%82-korean-humor-t-shirt",
+        "page_link_position": 19,
+        "collection_position": 18
+      },
+      {
+        "handle": "im-not-yelling-im-korean-funny-k-culture-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/im-not-yelling-im-korean-funny-k-culture-t-shirt",
+        "page_link_position": 20,
+        "collection_position": 19
+      },
+      {
+        "handle": "jinjja-korean-slang-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/jinjja-korean-slang-t-shirt",
+        "page_link_position": 21,
+        "collection_position": 20
+      },
+      {
+        "handle": "tiger-heol-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/tiger-heol-t-shirt",
+        "page_link_position": 22,
+        "collection_position": 21
+      },
+      {
+        "handle": "%EC%9A%B0%EB%A6%AC-%EA%BD%83%EA%B8%B8%EB%A7%8C-%EA%B1%B7%EC%9E%90-good-days-ahead-minhwa-tiger-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EC%9A%B0%EB%A6%AC-%EA%BD%83%EA%B8%B8%EB%A7%8C-%EA%B1%B7%EC%9E%90-good-days-ahead-minhwa-tiger-t-shirt",
+        "page_link_position": 23,
+        "collection_position": 22
+      },
+      {
+        "handle": "im-not-drinking-soju-funny-soju-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/im-not-drinking-soju-funny-soju-t-shirt",
+        "page_link_position": 24,
+        "collection_position": 23
+      },
+      {
+        "handle": "%EC%95%84%EB%B9%A0-a-ppa-definition-k-dad-t-shirt",
+        "title_hint": "",
+        "url": "https://ricefedhumans.com/products/%EC%95%84%EB%B9%A0-a-ppa-definition-k-dad-t-shirt",
+        "page_link_position": 25,
+        "collection_position": 24
+      }
+    ],
+    "navigation_exclusions": [
+      "rice-fed-humans-digital-gift-card"
+    ],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "modern",
+    "shop_name": "Modern Explorer",
+    "requested_url": "https://modernexplorer.shop/collections/all?sort_by=best-selling",
+    "final_url": "https://modernexplorer.shop/collections/all?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:01.342488-06:00",
+    "html_sha256": "6886b70f70383ee7bfba59eeced86ea40ca50be9f782c13cbce383da39b84175",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "\n              Filter\n\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "Salt Water Heals Everything Surf T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Vintage Salt Water Heals Everything Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "Ho Ho Aloha Christmas Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "'Salt Water Heals Everything' Vintage Surf Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "Saltwater Heals Everything Graphic Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "Longboard Blueprint Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "Moose On The Move T-Shirt"
+      },
+      {
+        "tag": "h3",
+        "text": "Coastal Companion Graphic Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "\"Salt Water Heals Everything\" Friends Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "'Take the Coastal Way' Sunset Beach Graphic"
+      },
+      {
+        "tag": "h3",
+        "text": "\"Shell Yeah\" Graphic Tee"
+      },
+      {
+        "tag": "h3",
+        "text": "On Shaka Vibes Graphic Tee"
+      },
+      {
+        "tag": "h2",
+        "text": "FOLLOW US:"
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<option value=\"best-selling\" selected > Best selling ",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--20097709244593__main\" form=\"FacetFiltersForm--template--20097709244593__main-desktop\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--20097709244593__main\" form=\"FacetFiltersForm--template--20097709244593__main-horizontal-sorting\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >",
+      "<input type=\"radio\" name=\"sort_by\" id=\"sort-option-best-selling-template--20097709244593__main\" form=\"FacetFiltersForm--template--20097709244593__main-overflow\" value=\"best-selling\" class=\"sorting-filter__input\" data-option-name=\"Best selling\" checked aria-hidden=\"true\" >"
+    ],
+    "screened_products": [
+      {
+        "handle": "copy-of-salt-water-heals-everything-surf-t-shirt",
+        "title_hint": "Salt Water Heals Everything Surf T-Shirt",
+        "url": "https://modernexplorer.shop/products/copy-of-salt-water-heals-everything-surf-t-shirt",
+        "page_link_position": 1,
+        "collection_position": 1
+      },
+      {
+        "handle": "vintage-salt-water-heals-everything-tee",
+        "title_hint": "Vintage Salt Water Heals Everything Tee",
+        "url": "https://modernexplorer.shop/products/vintage-salt-water-heals-everything-tee",
+        "page_link_position": 2,
+        "collection_position": 2
+      },
+      {
+        "handle": "ho-ho-aloha-christmas-tee",
+        "title_hint": "Ho Ho Aloha Christmas Tee",
+        "url": "https://modernexplorer.shop/products/ho-ho-aloha-christmas-tee",
+        "page_link_position": 3,
+        "collection_position": 3
+      },
+      {
+        "handle": "salt-water-heals-everything-vintage-surf-tee",
+        "title_hint": "'Salt Water Heals Everything' Vintage Surf Tee",
+        "url": "https://modernexplorer.shop/products/salt-water-heals-everything-vintage-surf-tee",
+        "page_link_position": 4,
+        "collection_position": 4
+      },
+      {
+        "handle": "copy-of-saltwater-heals-everything-graphic-tee",
+        "title_hint": "Saltwater Heals Everything Graphic Tee",
+        "url": "https://modernexplorer.shop/products/copy-of-saltwater-heals-everything-graphic-tee",
+        "page_link_position": 5,
+        "collection_position": 5
+      },
+      {
+        "handle": "longboard-blueprint-tee",
+        "title_hint": "Longboard Blueprint Tee",
+        "url": "https://modernexplorer.shop/products/longboard-blueprint-tee",
+        "page_link_position": 6,
+        "collection_position": 6
+      },
+      {
+        "handle": "moose-on-the-move-t-shirt",
+        "title_hint": "Moose On The Move T-Shirt",
+        "url": "https://modernexplorer.shop/products/moose-on-the-move-t-shirt",
+        "page_link_position": 7,
+        "collection_position": 7
+      },
+      {
+        "handle": "coastal-companion-graphic-tee",
+        "title_hint": "Coastal Companion Graphic Tee",
+        "url": "https://modernexplorer.shop/products/coastal-companion-graphic-tee",
+        "page_link_position": 8,
+        "collection_position": 8
+      },
+      {
+        "handle": "salt-water-heals-everything-friends-tee",
+        "title_hint": "\"Salt Water Heals Everything\" Friends Tee",
+        "url": "https://modernexplorer.shop/products/salt-water-heals-everything-friends-tee",
+        "page_link_position": 9,
+        "collection_position": 9
+      },
+      {
+        "handle": "tale-the-coastal-way-sunset-beach-graphic",
+        "title_hint": "'Take the Coastal Way' Sunset Beach Graphic",
+        "url": "https://modernexplorer.shop/products/tale-the-coastal-way-sunset-beach-graphic",
+        "page_link_position": 10,
+        "collection_position": 10
+      },
+      {
+        "handle": "shell-yeah-graphic-tee",
+        "title_hint": "\"Shell Yeah\" Graphic Tee",
+        "url": "https://modernexplorer.shop/products/shell-yeah-graphic-tee",
+        "page_link_position": 11,
+        "collection_position": 11
+      },
+      {
+        "handle": "on-shaka-vibes-graphic-tee",
+        "title_hint": "On Shaka Vibes Graphic Tee",
+        "url": "https://modernexplorer.shop/products/on-shaka-vibes-graphic-tee",
+        "page_link_position": 12,
+        "collection_position": 12
+      }
+    ],
+    "navigation_exclusions": [],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "sloth",
+    "shop_name": "Sloth Hiking Club",
+    "requested_url": "https://slothhikingclub.com/collections/frontpage?sort_by=best-selling",
+    "final_url": "https://slothhikingclub.com/collections/frontpage?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:00.537729-06:00",
+    "html_sha256": "8a5e76696f80af85d75887963961c44b810b4f16099a93a66ace53f1589f203f",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "Your cart is empty"
+      },
+      {
+        "tag": "h2",
+        "text": "Your cart"
+      },
+      {
+        "tag": "h1",
+        "text": "Bestsellers"
+      },
+      {
+        "tag": "h2",
+        "text": "Select size"
+      },
+      {
+        "tag": "h2",
+        "text": "Join the slow lane"
+      },
+      {
+        "tag": "h2",
+        "text": "Shop"
+      },
+      {
+        "tag": "h2",
+        "text": "Help"
+      },
+      {
+        "tag": "h2",
+        "text": "The Club"
+      }
+    ],
+    "sort_evidence": [
+      "<input type=\"radio\" name=\"sort_by\" value=\"best-selling\" checked onchange=\"this.form.submit()\">"
+    ],
+    "screened_products": [
+      {
+        "handle": "out-of-breath-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/out-of-breath-t-shirt",
+        "page_link_position": 2,
+        "collection_position": 1
+      },
+      {
+        "handle": "go-outside-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/go-outside-t-shirt",
+        "page_link_position": 3,
+        "collection_position": 2
+      },
+      {
+        "handle": "meese-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/meese-t-shirt",
+        "page_link_position": 4,
+        "collection_position": 3
+      },
+      {
+        "handle": "blowing-wishes-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/blowing-wishes-t-shirt",
+        "page_link_position": 5,
+        "collection_position": 4
+      },
+      {
+        "handle": "sunrise-pines-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/sunrise-pines-t-shirt",
+        "page_link_position": 6,
+        "collection_position": 5
+      },
+      {
+        "handle": "havent-been-everywhere-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/havent-been-everywhere-t-shirt",
+        "page_link_position": 7,
+        "collection_position": 6
+      },
+      {
+        "handle": "bad-knees-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/bad-knees-t-shirt",
+        "page_link_position": 8,
+        "collection_position": 7
+      },
+      {
+        "handle": "stump-of-life-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/stump-of-life-t-shirt",
+        "page_link_position": 9,
+        "collection_position": 8
+      },
+      {
+        "handle": "funky-peace-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/funky-peace-t-shirt",
+        "page_link_position": 10,
+        "collection_position": 9
+      },
+      {
+        "handle": "take-a-hike-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/take-a-hike-t-shirt",
+        "page_link_position": 11,
+        "collection_position": 10
+      },
+      {
+        "handle": "slow-hiking-society-snail-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/slow-hiking-society-snail-t-shirt",
+        "page_link_position": 12,
+        "collection_position": 11
+      },
+      {
+        "handle": "i-love-peeing-outside-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/i-love-peeing-outside-t-shirt",
+        "page_link_position": 13,
+        "collection_position": 12
+      },
+      {
+        "handle": "paths-in-life-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/paths-in-life-t-shirt",
+        "page_link_position": 14,
+        "collection_position": 13
+      },
+      {
+        "handle": "campfire-friends-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/campfire-friends-t-shirt",
+        "page_link_position": 15,
+        "collection_position": 14
+      },
+      {
+        "handle": "water-color-forest-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/water-color-forest-t-shirt",
+        "page_link_position": 16,
+        "collection_position": 15
+      },
+      {
+        "handle": "im-lichen-it-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/im-lichen-it-t-shirt",
+        "page_link_position": 17,
+        "collection_position": 16
+      },
+      {
+        "handle": "earth-laughs-in-flowers-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/earth-laughs-in-flowers-t-shirt",
+        "page_link_position": 18,
+        "collection_position": 17
+      },
+      {
+        "handle": "bear-reflection-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/bear-reflection-t-shirt",
+        "page_link_position": 19,
+        "collection_position": 18
+      },
+      {
+        "handle": "still-plays-outside-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/still-plays-outside-t-shirt",
+        "page_link_position": 20,
+        "collection_position": 19
+      },
+      {
+        "handle": "fox-spirit-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/fox-spirit-t-shirt",
+        "page_link_position": 21,
+        "collection_position": 20
+      },
+      {
+        "handle": "if-it-involves-hiking-and-dogs-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/if-it-involves-hiking-and-dogs-t-shirt",
+        "page_link_position": 22,
+        "collection_position": 21
+      },
+      {
+        "handle": "meowntains-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/meowntains-t-shirt",
+        "page_link_position": 23,
+        "collection_position": 22
+      },
+      {
+        "handle": "birds-flowers-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/birds-flowers-t-shirt",
+        "page_link_position": 24,
+        "collection_position": 23
+      },
+      {
+        "handle": "another-half-mile-or-so-t-shirt",
+        "title_hint": "",
+        "url": "https://slothhikingclub.com/products/another-half-mile-or-so-t-shirt",
+        "page_link_position": 25,
+        "collection_position": 24
+      }
+    ],
+    "navigation_exclusions": [
+      "sloth-hiking-club-gift-card"
+    ],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "claw",
+    "shop_name": "Claw & Paw",
+    "requested_url": "https://clawandpawco.com/collections/best-sellers?sort_by=best-selling",
+    "final_url": "https://clawandpawco.com/collections/best-sellers?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:00.892222-06:00",
+    "html_sha256": "f94b25835c2f43cfd02d6f37f7465eb474bd745ea93835dbbacd353d5d0fe5fa",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Most Loved"
+      },
+      {
+        "tag": "h2",
+        "text": "\r\n                  Filter and sort\r\n                "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Nine Lives, One Fiesta - Bright - Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Whispers & Roses Vintage Cat - Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Sunflower Cat - Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Petals & Attitude - Floral Dark Cat Silhouette Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Moonlit Poppy Cat - Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Fluff Around, Find Out – Soft and Sassy Cattitude Tee\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Quiet Moments - Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Mosaic Dreams - Premium Tee in Comfort Colors\r\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\r\n      Blooming Cat Love - Premium Tee in Comfort Colors\r\n    "
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\">Best selling",
+      "<option value=\"best-selling\" selected=\"selected\">Best selling"
+    ],
+    "screened_products": [
+      {
+        "handle": "nine-lives-one-fiesta-bright-premium-tee-in-comfort-colors",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/nine-lives-one-fiesta-bright-premium-tee-in-comfort-colors",
+        "page_link_position": 1,
+        "collection_position": 1
+      },
+      {
+        "handle": "whispers-roses-vintage-cat-tee-in-comfort-colors",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/whispers-roses-vintage-cat-tee-in-comfort-colors",
+        "page_link_position": 2,
+        "collection_position": 2
+      },
+      {
+        "handle": "sunflower-cat-comfort-colors-premium-tee",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/sunflower-cat-comfort-colors-premium-tee",
+        "page_link_position": 3,
+        "collection_position": 3
+      },
+      {
+        "handle": "petals-attitude-floral-cat-silhouette-tee",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/petals-attitude-floral-cat-silhouette-tee",
+        "page_link_position": 4,
+        "collection_position": 4
+      },
+      {
+        "handle": "moonlit-poppy-cat-tee",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/moonlit-poppy-cat-tee",
+        "page_link_position": 5,
+        "collection_position": 5
+      },
+      {
+        "handle": "fluff-around-and-find-out-sassy-cat-mom-t-shirt",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/fluff-around-and-find-out-sassy-cat-mom-t-shirt",
+        "page_link_position": 6,
+        "collection_position": 6
+      },
+      {
+        "handle": "quiet-moments-premium-tee-in-comfort-colors",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/quiet-moments-premium-tee-in-comfort-colors",
+        "page_link_position": 7,
+        "collection_position": 7
+      },
+      {
+        "handle": "mosaic-dreams-premium-cat-tee-in-comfort-colors",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/mosaic-dreams-premium-cat-tee-in-comfort-colors",
+        "page_link_position": 8,
+        "collection_position": 8
+      },
+      {
+        "handle": "blooming-cat-love-premium-tee-in-comfort-colors",
+        "title_hint": "",
+        "url": "https://clawandpawco.com/products/blooming-cat-love-premium-tee-in-comfort-colors",
+        "page_link_position": 9,
+        "collection_position": 9
+      }
+    ],
+    "navigation_exclusions": [],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "garden",
+    "shop_name": "Inspired Garden Life",
+    "requested_url": "https://inspiredgardenlife.com/collections/comfort-colors%C2%AE?sort_by=best-selling",
+    "final_url": "https://inspiredgardenlife.com/collections/comfort-colors%C2%AE?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:02.540810-06:00",
+    "html_sha256": "b49ee9dd3f6e76d56c6814522d498f3c393ecbd846eedebf872df6e4405a0f4d",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "Your cart is empty"
+      },
+      {
+        "tag": "h2",
+        "text": "Your cart"
+      },
+      {
+        "tag": "h2",
+        "text": "Estimated total"
+      },
+      {
+        "tag": "h2",
+        "text": "\n                          Country/region\n                        "
+      },
+      {
+        "tag": "h2",
+        "text": "Country/region"
+      },
+      {
+        "tag": "h1",
+        "text": "Comfort Colors®"
+      },
+      {
+        "tag": "h2",
+        "text": "\n                  Sort by:\n                "
+      },
+      {
+        "tag": "h2",
+        "text": "\n              464 products\n\n            "
+      },
+      {
+        "tag": "h2",
+        "text": "Sort\n"
+      },
+      {
+        "tag": "h2",
+        "text": ""
+      },
+      {
+        "tag": "h2",
+        "text": "\n      464 products\n\n    "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Too Many Tomatoes No Regrets\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Too Many Tomatoes No Regrets\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Excuse Me, Bird Feeder's Empty\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Excuse Me, Bird Feeder's Empty\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Too Many Tomatoes\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Too Many Tomatoes\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Know Your Tomatoes\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Know Your Tomatoes\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Awesome Sauce Batch 100\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Awesome Sauce Batch 100\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Tomato Lovers Digest 100\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Tomato Lovers Digest 100\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Tomato Cage Tree\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Tomato Cage Tree\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Quietly Cheering for Moss\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Quietly Cheering for Moss\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Listen to the Birds\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Listen to the Birds\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Tomato Season Way of Life\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Tomato Season Way of Life\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Life's Too Short Tomatoes\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Life's Too Short Tomatoes\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Cardinal Birds\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Cardinal Birds\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Chaos Gardener Botanical\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Chaos Gardener Botanical\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Awesome Sauce Episode 100\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Awesome Sauce Episode 100\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                TLC 100 Episodes\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            TLC 100 Episodes\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Good Tomato To All\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Good Tomato To All\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                I Love Playing in Dirt\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            I Love Playing in Dirt\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Moss Does Not Hurry\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Moss Does Not Hurry\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Freaking Tomatoes\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Freaking Tomatoes\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Quietly Plotting Tomato Harvest\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Quietly Plotting Tomato Harvest\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                TLC Girl 100th Show\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            TLC Girl 100th Show\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Lauren's Awesome Sauce\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Lauren's Awesome Sauce\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                The First Cathedral\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            The First Cathedral\n            \n          "
+      },
+      {
+        "tag": "h3",
+        "text": "\n              \n                Birds In A Row\n              \n            "
+      },
+      {
+        "tag": "h3",
+        "text": "\n            Birds In A Row\n            \n          "
+      },
+      {
+        "tag": "h2",
+        "text": "\n            Subscribe to our Newsletter\n          "
+      },
+      {
+        "tag": "h2",
+        "text": "Quick links"
+      },
+      {
+        "tag": "h2",
+        "text": "Country/region"
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling ",
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling "
+    ],
+    "screened_products": [
+      {
+        "handle": "too-many-tomatoes-no-regrets-comfort-colors-t-shirt-5485050",
+        "title_hint": "Too Many Tomatoes No Regrets",
+        "url": "https://inspiredgardenlife.com/products/too-many-tomatoes-no-regrets-comfort-colors-t-shirt-5485050",
+        "page_link_position": 2,
+        "collection_position": 1
+      },
+      {
+        "handle": "excuse-me-bird-feeders-empty-comfort-colors-t-shirt-5485108",
+        "title_hint": "Excuse Me, Bird Feeder's Empty",
+        "url": "https://inspiredgardenlife.com/products/excuse-me-bird-feeders-empty-comfort-colors-t-shirt-5485108",
+        "page_link_position": 3,
+        "collection_position": 2
+      },
+      {
+        "handle": "too-many-tomatoes-comfort-colors-t-shirt-5485027",
+        "title_hint": "Too Many Tomatoes",
+        "url": "https://inspiredgardenlife.com/products/too-many-tomatoes-comfort-colors-t-shirt-5485027",
+        "page_link_position": 4,
+        "collection_position": 3
+      },
+      {
+        "handle": "know-your-tomatoes-comfort-colors-t-shirt-5485055",
+        "title_hint": "Know Your Tomatoes",
+        "url": "https://inspiredgardenlife.com/products/know-your-tomatoes-comfort-colors-t-shirt-5485055",
+        "page_link_position": 5,
+        "collection_position": 4
+      },
+      {
+        "handle": "awesome-sauce-batch-100-comfort-colors-t-shirt-5623845",
+        "title_hint": "Awesome Sauce Batch 100",
+        "url": "https://inspiredgardenlife.com/products/awesome-sauce-batch-100-comfort-colors-t-shirt-5623845",
+        "page_link_position": 6,
+        "collection_position": 5
+      },
+      {
+        "handle": "tomato-lovers-digest-100-comfort-colors-t-shirt-5623849",
+        "title_hint": "Tomato Lovers Digest 100",
+        "url": "https://inspiredgardenlife.com/products/tomato-lovers-digest-100-comfort-colors-t-shirt-5623849",
+        "page_link_position": 7,
+        "collection_position": 6
+      },
+      {
+        "handle": "tomato-cage-christmas-tree-comfort-colors-t-shirt-5535731",
+        "title_hint": "Tomato Cage Tree",
+        "url": "https://inspiredgardenlife.com/products/tomato-cage-christmas-tree-comfort-colors-t-shirt-5535731",
+        "page_link_position": 8,
+        "collection_position": 7
+      },
+      {
+        "handle": "quietly-cheering-for-moss-comfort-colors-t-shirt-5485071",
+        "title_hint": "Quietly Cheering for Moss",
+        "url": "https://inspiredgardenlife.com/products/quietly-cheering-for-moss-comfort-colors-t-shirt-5485071",
+        "page_link_position": 9,
+        "collection_position": 8
+      },
+      {
+        "handle": "listen-to-the-birds-comfort-colors-t-shirt-5485063",
+        "title_hint": "Listen to the Birds",
+        "url": "https://inspiredgardenlife.com/products/listen-to-the-birds-comfort-colors-t-shirt-5485063",
+        "page_link_position": 10,
+        "collection_position": 9
+      },
+      {
+        "handle": "tomato-season-way-of-life-comfort-colors-t-shirt-5484985",
+        "title_hint": "Tomato Season Way of Life",
+        "url": "https://inspiredgardenlife.com/products/tomato-season-way-of-life-comfort-colors-t-shirt-5484985",
+        "page_link_position": 11,
+        "collection_position": 10
+      },
+      {
+        "handle": "lifes-too-short-tomatoes-comfort-colors-t-shirt-5485086",
+        "title_hint": "Life's Too Short Tomatoes",
+        "url": "https://inspiredgardenlife.com/products/lifes-too-short-tomatoes-comfort-colors-t-shirt-5485086",
+        "page_link_position": 12,
+        "collection_position": 11
+      },
+      {
+        "handle": "cardinal-birds-graphic-comfort-colors-t-shirt-5485083",
+        "title_hint": "Cardinal Birds",
+        "url": "https://inspiredgardenlife.com/products/cardinal-birds-graphic-comfort-colors-t-shirt-5485083",
+        "page_link_position": 13,
+        "collection_position": 12
+      },
+      {
+        "handle": "chaos-gardener-botanical-comfort-colors-t-shirt-5485049",
+        "title_hint": "Chaos Gardener Botanical",
+        "url": "https://inspiredgardenlife.com/products/chaos-gardener-botanical-comfort-colors-t-shirt-5485049",
+        "page_link_position": 14,
+        "collection_position": 13
+      },
+      {
+        "handle": "awesome-sauce-episode-100-comfort-colors-t-shirt-5623842",
+        "title_hint": "Awesome Sauce Episode 100",
+        "url": "https://inspiredgardenlife.com/products/awesome-sauce-episode-100-comfort-colors-t-shirt-5623842",
+        "page_link_position": 15,
+        "collection_position": 14
+      },
+      {
+        "handle": "tlc-100-episodes-comfort-colors-t-shirt-5623843",
+        "title_hint": "TLC 100 Episodes",
+        "url": "https://inspiredgardenlife.com/products/tlc-100-episodes-comfort-colors-t-shirt-5623843",
+        "page_link_position": 16,
+        "collection_position": 15
+      },
+      {
+        "handle": "good-tomato-to-all-comfort-colors-t-shirt-5594527",
+        "title_hint": "Good Tomato To All",
+        "url": "https://inspiredgardenlife.com/products/good-tomato-to-all-comfort-colors-t-shirt-5594527",
+        "page_link_position": 17,
+        "collection_position": 16
+      },
+      {
+        "handle": "i-love-playing-in-dirt-comfort-colors-t-shirt-5485098",
+        "title_hint": "I Love Playing in Dirt",
+        "url": "https://inspiredgardenlife.com/products/i-love-playing-in-dirt-comfort-colors-t-shirt-5485098",
+        "page_link_position": 18,
+        "collection_position": 17
+      },
+      {
+        "handle": "moss-does-not-hurry-comfort-colors-t-shirt-5485065",
+        "title_hint": "Moss Does Not Hurry",
+        "url": "https://inspiredgardenlife.com/products/moss-does-not-hurry-comfort-colors-t-shirt-5485065",
+        "page_link_position": 19,
+        "collection_position": 18
+      },
+      {
+        "handle": "freaking-tomatoes-comfort-colors-t-shirt-5485037",
+        "title_hint": "Freaking Tomatoes",
+        "url": "https://inspiredgardenlife.com/products/freaking-tomatoes-comfort-colors-t-shirt-5485037",
+        "page_link_position": 20,
+        "collection_position": 19
+      },
+      {
+        "handle": "quietly-plotting-tomato-harvest-comfort-colors-t-shirt-5485096",
+        "title_hint": "Quietly Plotting Tomato Harvest",
+        "url": "https://inspiredgardenlife.com/products/quietly-plotting-tomato-harvest-comfort-colors-t-shirt-5485096",
+        "page_link_position": 21,
+        "collection_position": 20
+      },
+      {
+        "handle": "tlc-girl-100th-show-comfort-colors-t-shirt-5623846",
+        "title_hint": "TLC Girl 100th Show",
+        "url": "https://inspiredgardenlife.com/products/tlc-girl-100th-show-comfort-colors-t-shirt-5623846",
+        "page_link_position": 22,
+        "collection_position": 21
+      },
+      {
+        "handle": "laurens-awesome-sauce-comfort-colors-t-shirt-5623848",
+        "title_hint": "Lauren's Awesome Sauce",
+        "url": "https://inspiredgardenlife.com/products/laurens-awesome-sauce-comfort-colors-t-shirt-5623848",
+        "page_link_position": 23,
+        "collection_position": 22
+      },
+      {
+        "handle": "the-first-cathedral-comfort-colors-t-shirt-5598143",
+        "title_hint": "The First Cathedral",
+        "url": "https://inspiredgardenlife.com/products/the-first-cathedral-comfort-colors-t-shirt-5598143",
+        "page_link_position": 24,
+        "collection_position": 23
+      },
+      {
+        "handle": "birds-in-a-row-comfort-colors-t-shirt-5595253",
+        "title_hint": "Birds In A Row",
+        "url": "https://inspiredgardenlife.com/products/birds-in-a-row-comfort-colors-t-shirt-5595253",
+        "page_link_position": 25,
+        "collection_position": 24
+      }
+    ],
+    "navigation_exclusions": [
+      "inspired-garden-life-e-gift-card"
+    ],
+    "other_section_exclusions": []
+  },
+  {
+    "shop": "birder",
+    "shop_name": "The Nerdy Birder",
+    "requested_url": "https://www.thenerdybirder.com/collections/t-shirts?sort_by=best-selling",
+    "final_url": "https://www.thenerdybirder.com/collections/t-shirts?sort_by=best-selling",
+    "observed_at": "2026-12-15T15:16:00.889697-06:00",
+    "html_sha256": "b8ea1dda8181bc730d4f235adb5fe76a467d72d19bca5965387b2b504e76d42a",
+    "headings": [
+      {
+        "tag": "h2",
+        "text": "Your cart is empty"
+      },
+      {
+        "tag": "h2",
+        "text": "Your cart"
+      },
+      {
+        "tag": "h3",
+        "text": "Subtotal"
+      },
+      {
+        "tag": "h1",
+        "text": "T-Shirts"
+      },
+      {
+        "tag": "h3",
+        "text": "Filter and sort\n"
+      },
+      {
+        "tag": "h2",
+        "text": "Trending Now"
+      }
+    ],
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\">Best selling",
+      "<option value=\"best-selling\" selected=\"selected\">Best selling",
+      "<input type=\"hidden\" name=\"sort_by\" id=\"SortBy\" value=\"best-selling\">"
+    ],
+    "screened_products": [
+      {
+        "handle": "heart-of-birds-unisex-softstyle-t-shirt-heart-design",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/heart-of-birds-unisex-softstyle-t-shirt-heart-design",
+        "page_link_position": 1,
+        "collection_position": 1
+      },
+      {
+        "handle": "texas-bird-heart-t-shirt-heart-shaped-collage-of-popular-texas-birds",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/texas-bird-heart-t-shirt-heart-shaped-collage-of-popular-texas-birds",
+        "page_link_position": 2,
+        "collection_position": 2
+      },
+      {
+        "handle": "peace-love-birds-unisex-softstyle-t-shirt-retro-vibe-tee-for-casual-wear",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/peace-love-birds-unisex-softstyle-t-shirt-retro-vibe-tee-for-casual-wear",
+        "page_link_position": 3,
+        "collection_position": 3
+      },
+      {
+        "handle": "easily-distracted-by-birds-t-shirt-unisex-softstyle-tee-for-bird-lovers",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-t-shirt-unisex-softstyle-tee-for-bird-lovers",
+        "page_link_position": 4,
+        "collection_position": 4
+      },
+      {
+        "handle": "easily-distracted-by-birds-sunset-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-sunset-t-shirt",
+        "page_link_position": 5,
+        "collection_position": 5
+      },
+      {
+        "handle": "the-nerdy-birder-hummingbird-in-bloom-artistic-nature-unisex-softstyle-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/the-nerdy-birder-hummingbird-in-bloom-artistic-nature-unisex-softstyle-t-shirt",
+        "page_link_position": 6,
+        "collection_position": 6
+      },
+      {
+        "handle": "bird-nerd-unisex-softstyle-t-shirt-fun-quirky-tee",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/bird-nerd-unisex-softstyle-t-shirt-fun-quirky-tee",
+        "page_link_position": 7,
+        "collection_position": 7
+      },
+      {
+        "handle": "id-rather-be-birding-unisex-softstyle-t-shirt-perfect-for-birdwatchers",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/id-rather-be-birding-unisex-softstyle-t-shirt-perfect-for-birdwatchers",
+        "page_link_position": 8,
+        "collection_position": 8
+      },
+      {
+        "handle": "easily-distracted-by-birds-long-sleeve-t-shirt-unisex-casual-tee-for-bird-lovers",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-long-sleeve-t-shirt-unisex-casual-tee-for-bird-lovers",
+        "page_link_position": 9,
+        "collection_position": 9
+      },
+      {
+        "handle": "birding-heals-the-mind-soul-unisex-softstyle-t-shirt-nature-lovers-gift",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/birding-heals-the-mind-soul-unisex-softstyle-t-shirt-nature-lovers-gift",
+        "page_link_position": 10,
+        "collection_position": 10
+      },
+      {
+        "handle": "easily-distracted-by-birds-texas-edition-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-texas-edition-t-shirt",
+        "page_link_position": 11,
+        "collection_position": 11
+      },
+      {
+        "handle": "hummingbird-rainbow-garment-dyed-long-sleeve-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/hummingbird-rainbow-garment-dyed-long-sleeve-t-shirt",
+        "page_link_position": 12,
+        "collection_position": 12
+      },
+      {
+        "handle": "the-nerdy-birder-modern-rainbow-hummingbird-unisex-softstyle-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/the-nerdy-birder-modern-rainbow-hummingbird-unisex-softstyle-t-shirt",
+        "page_link_position": 13,
+        "collection_position": 13
+      },
+      {
+        "handle": "easily-distracted-by-birds-retro-sunset-long-sleeve-tee",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-retro-sunset-long-sleeve-tee",
+        "page_link_position": 14,
+        "collection_position": 14
+      },
+      {
+        "handle": "hummingbird-floral-wreath-garment-dyed-long-sleeve-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/hummingbird-floral-wreath-garment-dyed-long-sleeve-t-shirt",
+        "page_link_position": 15,
+        "collection_position": 15
+      },
+      {
+        "handle": "the-nerdy-birder-eagles-soar-long-sleeve-t-shirt",
+        "title_hint": "",
+        "url": "https://www.thenerdybirder.com/products/the-nerdy-birder-eagles-soar-long-sleeve-t-shirt",
+        "page_link_position": 16,
+        "collection_position": 16
+      }
+    ],
+    "navigation_exclusions": [],
+    "other_section_exclusions": [
+      "the-nerdy-birder-bird-heart-natural-color-bird-heart-accessory-pouch",
+      "bird-lovers-heart-graphic-unisex-crewneck-sweatshirt",
+      "the-nerdy-birder-birder-hat-with-leather-patch-for-inspired-by-childhood-memories-of-playful-glamour-stylish-outdoor-cap-gift-for-bird-watching-enthusiasts-casual-fashion-accessory",
+      "bird-heart-insulated-travel-mug-40oz",
+      "soothing-coastal-canvas-gallery-wraps-featuring-majestic-heron-in-flight",
+      "peaceful-dove-long-sleeve-t-shirt"
+    ]
+  }
+]

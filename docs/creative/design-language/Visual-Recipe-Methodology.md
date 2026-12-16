@@ -4,6 +4,8 @@ Owner: Creative Director · Working version 0.3 · December 15, 2026 (America/Ch
 
 **Status:** Founder authorized the three-part approach, the 24-design pilot and subsequent application tests. Version 0.3 incorporates the resulting Founder feedback into the operating steps. It is a provisional working revision in PR #167; its complete revised procedure has not itself been tested for repeatability. Historical family cards, frozen captures and approved designs stay intact. This refines the existing image-native workflow without adding an approval gate.
 
+**Current operating readiness — December 15:** the Founder accepts both process-selected CAR: WRONG voices and expresses comfort with v0.3. The Creative Director considers v0.3 ready for ongoing best-seller scanning and ordinary concept/recipe selection. Further calibration can occur within normal applications; broad repeatability and customer appeal remain separate evidence questions. The current documentation spans PRs #167–169 and remains unmerged.
+
 ## The agreed distinction
 
 Analyze three interacting dimensions, then recombine them into a complete recipe:
@@ -40,6 +42,18 @@ Use a compact record containing:
 - Closest useful comparison and whether it changes family/variant guidance.
 
 Avoid repetitive questionnaires, fixed adjective menus, mandatory scores and exhaustive attribute catalogs. A useful distinction must change a design decision.
+
+## Use v0.3 in ongoing best-seller scanning
+
+Continue source expansion with the same image-first analysis and commercial-evidence rules. The first case-study-shop batch added 24 references to the 220-reference archive, producing 244 working source records. The [second 24-reference batch](sourcing/bestsellers-24-02/README.md) now brings that working baseline to 268. Preserve both completed batches and compare future additions against all retained records; do not restart either scan.
+
+- Include best-selling T-shirts from the case-study shops alongside the existing marketplace/source routes. Preserve the actual observed bestseller label, collection placement or selected sort and capture date. Merchant ordering is evidence with limits, not audited sales or proof that a visual voice caused demand.
+- Inspect the source image and record composition, treatment and interpreted voice together, including the dominant relationship, its balancing quality and a concrete failure/change condition. Transfer the source's relationships rather than its distinctive artwork or caption.
+- Add a concise **application-fit hypothesis**: what kind of concept job or emotional response the complete recipe could support, what visual/copy requirements it can carry, and when it could clash. Use those implications to inform later selection, not as evidence that an untested adaptation has succeeded. A useful source may be admitted even if it has no immediate R012 application.
+- Compare with the existing collection before adding a source or recipe variant. Deduplicate repeated artwork/variants, preserve creator/seller dependencies, and refine a recipe only when the distinction changes a real selection or execution decision. Avoid one recipe per source and do not equate source count with independent creators.
+- Preserve front-graphic eligibility and licensed/celebrity-dependent exclusions. Keep actual images, provenance, uncertainty and useful neighboring examples attached to the recipe. Apply the selection procedure when choosing a direction for an original concept; a commercially successful reference is not an automatic fit.
+
+The useful batch output is a set of image-backed recipe directions and their fit boundaries, not a larger adjective catalog. Review ambiguous cases and use later original applications to test the most consequential hypotheses. Further standalone voice tests are not a prerequisite to continuing scans, and scanning does not require generating an adaptation for every retained reference.
 
 ## Complete recipe format
 
@@ -120,3 +134,15 @@ The later [visual-cue diagnosis](applications/VOICE-CAPTURE-02/Cue-Diagnosis.md)
 The authorized [VOICE-CONTROL-03](applications/VOICE-CONTROL-03/README.md) tests text-only transfer and a deliberate alternate voice in three conditions per reference. Both methods received the same updated observations and directions were frozen before generation. [Founder feedback](applications/VOICE-CONTROL-03/Founder-Feedback.md) favors the new method for LE BOOP and finds an approximate tie for OVERTHINKER, with a super-thin previous-method edge. Alternate-target fidelity is uneven. Methods and the original assessment are disclosed; broad superiority and reliability are unproven.
 
 The proposed calibration stays within the existing driver-and-interaction rule: specify what balances a defining trait and where too much of it changes the voice. LE BOOP benefits from simple drawing with orderly contained ornament; OVERTHINKER's graphic contrast and enclosing frame coexist with organic interior movement, so imposing additional regularity can become rigidity. This source-specific diagnosis has not yet been tested through a revision and does not make looseness or simplicity a universal requirement.
+
+## Case-shop application note — December 15, 2026
+
+The [24-reference source expansion](sourcing/case-shop-24/README.md) and [two first applications](applications/CASE-SHOP-01/Initial-Assessment.md) add a specificity reminder within the existing treatment analysis: describe a mark's **operation and distribution**, not only its name or direction. Removing or displacing horizontal portions of a filled shape produces a different result from adding thin horizontal lines to a contour. Also distinguish illustrated material effects from verified physical print processes.
+
+Keep the observed output check and capture-versus-execution distinction. This is a working v0.3 clarification, not a new required checklist or proof of general superiority; the source-specific captures and initial assessments remain frozen.
+
+## Selection calibration — provisional follow-up
+
+Founder review of the case-shop pair accepts both voice applications while finding their concept fit poor. The [provisional selection procedure](Voice-Selection-Procedure.md) makes the existing fit requirement comparative: state the concept's job, inspect a small shortlist of complete voice/recipe combinations, explain the choice and its failure condition, then freeze the forecast before generation and review. [VOICE-SELECTION-01](applications/VOICE-SELECTION-01/README.md) calibrates that procedure on a familiar concept.
+
+The subsequent [Founder review](applications/VOICE-SELECTION-01/Founder-Feedback.md) accepts both selected combinations as suitable and better fits than the earlier assigned voices. The procedure was documented and applied before generation. Record this as a successful selection test for CAR: WRONG and retain the earlier test's pass for voice application. Continue working v0.3 with this positive calibration; reliability across different concepts and improvement over the previous selection workflow remain to be tested.
