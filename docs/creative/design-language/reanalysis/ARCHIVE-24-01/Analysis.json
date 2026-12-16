@@ -1,0 +1,981 @@
+{
+  "method": "working v0.3",
+  "date": "2026-12-16",
+  "assessment": "Creative Director interpretation, not independent expert or buyer validation",
+  "records": [
+    {
+      "id": "DLS-BEE-004",
+      "composition": "One large centered circular symbol supplies the entire first read. Its open interior leaves substantial rust cloth visible despite the broad footprint. The cream collar and sleeve bands repeat the symbol's light boundary; hair and the model's pose obscure its upper edge.",
+      "treatment": "Broad, slightly organic light strokes against warm rust; no shading, illustration scene or headline. Ringer trim is a structural color echo, not incidental styling. The warm photograph affects apparent colors, and the visible irregularity cannot all be separated from cloth distortion.",
+      "voice": "Relaxed, forthright and nostalgic: the oversized simple mark gives confidence, while warm contrast and coordinated trim soften it. Peace/affiliation comes from the recognized symbol, not from an independently verified meaning of cream ink.",
+      "quality_disposition": "Useful complete direction, conditional on garment",
+      "quality": "The symbol and trim make a coordinated garment with little explanatory clutter. Learn the repetition of stroke/color across artwork and clothing; do not attribute the whole appeal to the photograph's styling or assume a plain crewneck will produce the same result.",
+      "fit": "A self-sufficient emblem or compact object silhouette whose identity is recognizable without copy. Poor fit for a setup/payoff concept that needs a sentence or several contextual objects.",
+      "direction": "Build one open, broad-stroke emblem, leave its interior largely as cloth, and coordinate its light/dark role with a deliberate garment detail. Judge the whole shirt, not an isolated transparent icon.",
+      "flexible": "Symbol and warm palette can change; matched trim must be available or the crewneck adaptation needs a fresh aesthetic judgment. Do not reproduce this source symbol arrangement as a new proprietary design.",
+      "failure": "Filling the interior with busy detail changes the calm immediacy; removing the trim can leave a generic isolated icon. Enlarging a dense replacement symbol to this footprint would increase ink mass substantially.",
+      "neighbors": [
+        {
+          "id": "DLS-SLOTH-002",
+          "lesson": "A similarly familiar peace gesture becomes exuberant through dense saturated interior scenes. Shared subject is not shared visual voice."
+        },
+        {
+          "id": "DLS-LIG-014",
+          "lesson": "A bounded heart uses soft interior color/line detail rather than an open cloth interior; containment is shared, rendering and viewing distance are not."
+        }
+      ],
+      "retrieval": "Keep outside the eight historical families; retrieve as a single open emblem with garment-trim coordination. Do not force it into DLF-005 merely because the styling looks nostalgic.",
+      "tags": [
+        "single open emblem",
+        "trim echo",
+        "high garment dependence"
+      ],
+      "limits": "Lifestyle photograph partly obscures the mark. Fitted-ringer designation is historical seller evidence; exact color, stroke geometry and print dimensions are unverified. No worn production test was performed.",
+      "source": {
+        "id": "DLS-BEE-004",
+        "title": "Peace Sign Fitted Ringer for Women",
+        "image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-004-0.jpg",
+        "image_sha256": "4ef7ab4c8883b8675a8d4dce4b4a943978ca616137d18f142fb534ec26c3baeb",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-004.md",
+        "source_record_sha256": "1cc654a6c87114b1481382c3d7bdcb5e19388d09482234789c7c6d6d5e2e5327",
+        "product_url": "https://www.thebeeandthefox.com/products/peace-sign-t-shirt",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-BEE-006",
+      "composition": "Three close-fitting text lines form a wide shallow block. Extended strokes at the top and bottom tie uneven word lengths into one contour. There is no supporting illustration; the words must carry the complete statement.",
+      "treatment": "Rounded, slanted display letters with parallel fine outlines and long horizontal terminals; warm tan/orange against cream. The surrounding cloth and open letter counters keep the dense text block from becoming a solid panel.",
+      "voice": "Buoyant, self-assured nostalgia: rounded continuous letter shapes supply friendliness and motion, balanced by the orderly three-line unit and restrained warm contrast. Birthday pride and the joke depend on the words.",
+      "quality_disposition": "Useful complete direction with legibility limits",
+      "quality": "The extensions relate the lettering into a single designed unit instead of three unrelated lines. Fine outline channels and crowded word joins are less secure at a small footprint; the hair and pose prevent a precise assessment of the outermost letters. Learn coordinated letter construction, not decoration added after typesetting.",
+      "fit": "A short, conversational statement that can stay readable in two or three shaped lines. Avoid essential tiny qualifications, long explanations or concepts requiring a large separate object.",
+      "direction": "Fit rounded display lettering into a shallow rhythmic block, use a few connected horizontal extensions to reconcile line widths, and retain open counters and word gaps. Keep garment contrast warm but sufficient for the complete sentence.",
+      "flexible": "Wording, number of lines and warm hue may vary when line fitting is redone. Extensions must emerge from the new letter relationships rather than copying the source's swashes.",
+      "failure": "Adding outlines and swashes without protecting counters produces a decorative knot. Expanding only the longest line breaks the unified contour; pale ink on a similarly pale shirt can erase the fine channels.",
+      "neighbors": [
+        {
+          "id": "DLS-BEE-008",
+          "lesson": "Both use warm colors and stacked words, but this is connected, outlined display lettering; BEE-008 is a quieter unoutlined serif statement. They should not share one execution instruction."
+        },
+        {
+          "id": "DLS-ZZ-037",
+          "lesson": "The brush statement gets rhythm from stroke changes and baseline flow, not extended display terminals."
+        }
+      ],
+      "retrieval": "Retain DLF-005 core, specifying outlined rounded statement lettering rather than the generic word retro. Do not generalize this single seller's visual evidence into independent market support.",
+      "tags": [
+        "DLF-005",
+        "connected display lettering",
+        "warm outlined text"
+      ],
+      "limits": "Warm lifestyle lighting, hair and fabric stretch obscure some geometry. Screen-print and cotton claims are historical seller facts, not new process verification.",
+      "source": {
+        "id": "DLS-BEE-006",
+        "title": "It Took Me 40 Years to Look This Good | Unisex",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-006.jpg",
+        "image_sha256": "2540a6630c555e05d5fb361267ef9f8c496ef57effa3cdb25d697fa19d3517af",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-006.md",
+        "source_record_sha256": "6eac4617270218aa1e016f18b8eb0f0d335462afb8e9a08f6c60ff78d35d7996",
+        "product_url": "https://www.thebeeandthefox.com/products/it-took-me-40-years-to-look-this-good-unisex",
+        "historical_core": [
+          "DLF-005"
+        ],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-BEE-008",
+      "composition": "Three centered lines make a modest, widening text block. The short top line leads into two longer lines; there is no frame, icon or decorative underline. The knot and seated pose alter the apparent lower spacing.",
+      "treatment": "Pink high-contrast serif letters on rust, with broad rounded bowls, fine strokes and restrained spacing. The letterforms are not outlined or heavily swashed. Low-to-moderate warm contrast integrates the statement into the cloth.",
+      "voice": "Warm, composed and conversationally assured: soft warm contrast tempers the formal serif construction. The inclusive social stance comes from wording; the visual delivery is gentle rather than a loud protest declaration.",
+      "quality_disposition": "Useful complete direction, conditional on contrast",
+      "quality": "Large enough letters and simple grouping give the statement presence without adding unrelated symbols. The softness is purposeful, but fine serifs and the low contrast reduce distance reading. This is a useful quiet option, not evidence that low contrast is universally more tasteful.",
+      "fit": "A brief reflective or affirmative statement whose complete meaning is in the copy. Less suitable when a small visual must establish a particular collecting identity or when the punchline requires urgent, high-contrast emphasis.",
+      "direction": "Use a short centered serif statement with a compact number of lines and no decorative enclosure. Balance substantial letter size against a warm, restrained ink/cloth contrast; check actual shirt-scale readability before accepting softness.",
+      "flexible": "Hue and line lengths can vary. Preserve the composed pace and sufficient stroke separation; stronger contrast is possible but will change the emotional volume.",
+      "failure": "Adding heavy swashes to make it more retro changes its restrained character. Shrinking the fine letters while retaining the tonal palette can make the statement disappear.",
+      "neighbors": [
+        {
+          "id": "DLS-BEE-006",
+          "lesson": "Shared warm styling previously hid a material distinction: connected outlined display lettering versus a plain editorial serif block."
+        },
+        {
+          "id": "DLS-LIG-019",
+          "lesson": "Both are quiet text-only shirts, but the much smaller pale-on-black serif delivery is drier and more distant; voice is not determined by serif type alone."
+        }
+      ],
+      "retrieval": "Revise historical DLF-005 core to a boundary neighbor only. Retrieve primarily as a quiet serif statement; the visible source lacks the connected rounded/swashed display construction that defines that family's stronger anchors.",
+      "tags": [
+        "quiet serif statement",
+        "tonal warm contrast",
+        "DLF-005 boundary"
+      ],
+      "limits": "Hair, knot, seated pose and warm lighting limit exact relationships. Do not infer a cropped garment or actual buyer demographics from styling.",
+      "source": {
+        "id": "DLS-BEE-008",
+        "title": "The Future is Inclusive Shirt in Unisex",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-008.jpg",
+        "image_sha256": "d5ef1f25571d82b24a01d9d89331f347620d81e04f85430e8241d8b6e7e4dd63",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-008.md",
+        "source_record_sha256": "ea375e2f0e3a4822767a51573840dae11fdfbc74fa41b83b982045fa10f41c8b",
+        "product_url": "https://www.thebeeandthefox.com/products/the-future-is-inclusive-shirt",
+        "historical_core": [
+          "DLF-005"
+        ],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-ETSY-009",
+      "composition": "Large pink words run across the upper left and descend around a tall mantis, finishing across its lower body. The insect's angled legs and antennae connect the open spaces between word groups. This is an asymmetric torso-scale interlock with little spare interior space, not an isolated image beneath a headline.",
+      "treatment": "Heavy high-contrast serif lettering, acid-green anatomical drawing, black shadow regions and a pale speckled halo on washed charcoal. Wear is shared across type and illustration; pink repeats in small illustration accents. The drawing is sharp and tense rather than rounded cartoon decoration.",
+      "voice": "Brash, theatrical and mischievously menacing: large type and acid contrast are the dominant drivers; a controlled shared palette and connected silhouette keep the density coherent. The creature's action and the slogan add their own threat/irony beyond the rendering.",
+      "quality_disposition": "Useful complete direction for an assertive garment",
+      "quality": "The image uses the letter block's irregular negative spaces and the repeated pink links drawing to copy. It shows that a large dense print can have deliberate relationships. It is not a neutral recipe for everyday antique humor, and shrinking it would compromise fine drawing and the interlock.",
+      "fit": "A short assertive premise with one tall, angular object or figure and a compatible loud voice. Poor fit for tender nostalgia, long explanatory copy or a quiet compact chest treatment.",
+      "direction": "Let bold text and a tall angular figure share one asymmetric silhouette. Repeat one type color inside the drawing, keep key letter counters open, and place high-contrast detail selectively around the focal contour rather than uniformly everywhere.",
+      "flexible": "Subject and palette can change; the silhouette/copy arrangement must be rebuilt for the new object. Retain purposeful overlap without copying the source's characters, wording or specific composition.",
+      "failure": "Adding equal detail behind every word reduces readability. Replacing the angular figure with a flat wide object while preserving this layout leaves arbitrary gaps. Applying the same structure in a tiny print removes the intended force.",
+      "neighbors": [
+        {
+          "id": "DLS-ETSY-018",
+          "lesson": "Both place an animal beside text, but one interlocks large assertive masses while the other separates a delicate profile and long devotional column."
+        },
+        {
+          "id": "DLS-SLOTH-015",
+          "lesson": "The tree/text arrangement uses a shared baseline and a clear gutter, not aggressive overlap. Shape compatibility does not mandate one integration style."
+        }
+      ],
+      "retrieval": "Keep DLF-004 only as a structural comparison, not a matched-voice anchor. Its detailed ominous drawing and large serif tension differ from that family's friendly rounded interlock.",
+      "tags": [
+        "asymmetric type-image interlock",
+        "assertive contrast",
+        "DLF-004 structural boundary"
+      ],
+      "limits": "Promotional mockup and pose, not a measured oversize-print specification. Generation technique is unknown. Source concept and distinctive mantis art are not transferable assets.",
+      "source": {
+        "id": "DLS-ETSY-009",
+        "title": "Girls Will Be Girls Shirt, Witchy Feminist Tee, Goth Summer Graphic Tee, Praying Mantis Tee, Grunge Feminist Shirt, Vintage Summerween Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-009.jpg",
+        "image_sha256": "fad1593e24c3a22cdb7d98e4d9b0f11126276800307e5c741fe589650a4fadc7",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-009.md",
+        "source_record_sha256": "9d4eb5ab2f7e40285d38e08fbadf61ec3853f1cd062d0ebae59dbb5f6f077ad4",
+        "product_url": "https://www.etsy.com/listing/4524228568/girls-will-be-girls-shirt-witchy",
+        "historical_core": [],
+        "historical_boundary": [
+          "DLF-004"
+        ]
+      }
+    },
+    {
+      "id": "DLS-ETSY-018",
+      "composition": "A tall cat profile fills the left side of a vertical unit; a long narrow text column occupies the right. Similar overall heights relate the columns, while the face's empty interior remains cloth. The lower fur mass approaches the lower script lines more closely than the upper image/text gap.",
+      "treatment": "White fur strokes and whiskers against muted green; mostly open silhouette with a few dense light patches. Upright serif connectors alternate with more elaborate script words. Multiple text treatments create repeated emphasis rather than one dominant short claim.",
+      "voice": "Affectionate and devotional: selective fur detail and flowing script supply tenderness, while the upright column supplies order. The emotional praise is strongly dependent on the sentimental copy; the pale profile alone does not establish that full voice.",
+      "quality_disposition": "Relationship lesson; not a whole-design quality anchor",
+      "quality": "The profile makes economical use of a tall space and leaves the garment active. However, the many small line breaks and alternating emphases create a slow, comparatively undifferentiated reading task; the lower text/fur proximity adds competition. Learn shape pairing without importing the long-copy burden into H-like designs.",
+      "fit": "A tall silhouette paired with a genuinely necessary short text hierarchy. The source's long tribute may suit close viewing, but is a poor default for an immediate setup/reversal shirt.",
+      "direction": "Pair complementary vertical masses and preserve a clear image/text separation. Render only identifying contours where possible; assign a primary and secondary text role instead of emphasizing every emotionally important word.",
+      "flexible": "Object, color and letter style can vary. A shorter statement can preserve the shape relationship with fewer lines; this is an adaptation hypothesis, not a tested repair to the source.",
+      "failure": "Treating equal column heights as sufficient quality produces attractive geometry with weak phrase rhythm. Replacing the tall profile with a wide low object leaves a mismatched text tower.",
+      "neighbors": [
+        {
+          "id": "DLS-SLOTH-015",
+          "lesson": "Its tree column and larger final word demonstrate another tall-object/text solution but also retain a long reading burden."
+        },
+        {
+          "id": "DLS-ETSY-009",
+          "lesson": "Dense overlap is not necessary for integration; the source shows a separate silhouette can relate through height, ink and placement."
+        }
+      ],
+      "retrieval": "Remove DLF-004 as a preferred style match; keep it only as a distant illustration/text relationship comparison. Retrieve as a profile/text column with fine-line rendering, with an explicit long-copy weakness.",
+      "tags": [
+        "profile and text column",
+        "selective line drawing",
+        "long-copy caution"
+      ],
+      "limits": "White fine detail may not survive small prints; the source is a mockup. The new H's simpler hierarchy is a comparison lesson, not proof that every adjacent column composition succeeds.",
+      "source": {
+        "id": "DLS-ETSY-018",
+        "title": "Cat Lover Shirt: Feline Therapy Tee, Inspirational Cat Quote",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-018.jpg",
+        "image_sha256": "24c0b5a644bb210419665af73f719b4fedd0d45b8176dbd69d5cbc5084f609b9",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-018.md",
+        "source_record_sha256": "0baaea5e46c69bf041c5d16470e2efa59910746c708fe9f26a1393a2e6c0cd91",
+        "product_url": "https://www.etsy.com/listing/1871727014/cat-lover-shirt-feline-therapy-tee",
+        "historical_core": [],
+        "historical_boundary": [
+          "DLF-004"
+        ]
+      }
+    },
+    {
+      "id": "DLS-ETSY-045",
+      "composition": "Seven small costumed birds share a continuous organic branch. Repeated body sizes create a horizontal rhythm; different heights and hats interrupt mechanical sameness. Leaves extend above and below the branch so the group has an irregular, airy boundary. The apparent tilt follows a rotated folded-shirt presentation.",
+      "treatment": "Fine brown/gray contours, soft lightly shaded fills, muted orange/green accents and pale bodies on ivory. Dark costumes punctuate the otherwise light row. The garment supplies much of the visual lightness; external autumn props are not part of the print.",
+      "voice": "Gentle, companionable and storybook-like: a regular procession establishes calm while small costume variations add amusement. Halloween recognition comes from the depicted accessories; a different subject can keep the gentle delivery without keeping the seasonal meaning.",
+      "quality_disposition": "Useful complete direction with small-detail limits",
+      "quality": "The common branch makes the repeated figures feel like one designed scene rather than a strip of unrelated icons. Sparse leaves and alternating dark/light figures maintain rhythm. Tiny face and costume details should not carry an indispensable twist at normal viewing distance.",
+      "fit": "A small set of recognizable peers, stages or cherished objects that can share a support or environment. Poor fit for a single emphatic punchline or a story requiring precise tiny labels.",
+      "direction": "Arrange a limited row of related figures on one organic support, vary poses/heights without losing common scale, and use a small repeated accent palette. Leave cloth between and around elements; keep the row shallow relative to its width.",
+      "flexible": "The number, subjects and support can change with spacing rebalanced. A shelf of related vintage objects is a possible structure, but still needs an independent concept/identity check rather than automatic use as a decorative collage.",
+      "failure": "Removing the shared support makes the row look pasted together. Equalizing every pose makes it stiff; adding too many objects makes individual identities disappear.",
+      "neighbors": [
+        {
+          "id": "DLS-RB-037",
+          "lesson": "Both make repetition attractive, but the strict cassette grid creates collection/order while the organic support creates companionship and scene."
+        },
+        {
+          "id": "DLS-SNORG-006",
+          "lesson": "That specimen chart needs labels to deliver its humor; this row should work visually without reading."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as an organic procession. It is not DLF-002's solitary vignette or a framed artifact, and does not require a new family solely for birds.",
+      "tags": [
+        "organic procession",
+        "shared support",
+        "gentle selective detail"
+      ],
+      "limits": "Folded mockup prevents full on-body footprint assessment. Exact physical scale, ink process and back are unverified.",
+      "source": {
+        "id": "DLS-ETSY-045",
+        "title": "Halloween Bird Shirt, Birds on a Branch Tee, Cute Spooky Costume Birds, Bird Lover Gift, Comfort Colors\u00ae Fall Nature Lover Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-045.jpg",
+        "image_sha256": "30f8bc81a0268f5a8beb8cfad21cd491abcac3128fa66682c59d7246bc241fbb",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-045.md",
+        "source_record_sha256": "e15c0f2cd2315c674da164cc23c704db4a7826dfbc51c93d08a2019fd671fa7e",
+        "product_url": "https://www.etsy.com/listing/4571540954/halloween-bird-shirt-birds-on-a-branch",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-HISTOREE-002",
+      "composition": "A broad collegiate arch surrounds a small central ship; a straight bold team line sits beneath, followed by a reversed date in a rounded capsule. The open gaps produce an emblem without drawing a surrounding border.",
+      "treatment": "Clean white slab capitals and compact white ship linework on black. Large sturdy letters dominate the much finer illustration. There is little visible wear or decorative ornament; the date capsule repeats the lettering's firm geometry.",
+      "voice": "Forthright, organized and club-like. The familiar athletic lettering supplies institutional confidence, balanced by the small, neat ship. The dark historical joke comes from the combination of event and team wording; the visual treatment itself is conventionally earnest.",
+      "quality_disposition": "Useful complete direction for short institutional parody",
+      "quality": "The arch, broad lower line and small capsule form a clear descending hierarchy with ample cloth between parts. It is a competent, highly familiar structure rather than an unusually original typographic invention. Its clarity is transferable; historical notoriety is not proof of exceptional graphic craft.",
+      "fit": "A short invented club/event or mock institution with a recognizable small contextual object. Inappropriate when the object needs to show a complex interaction or when the voice should feel intimate and improvised.",
+      "direction": "Use one firm arch and a straight subordinate title, reserve a small central object for context, and contain optional metadata in one compact unit. Match sturdy letter construction across the headline and lower line; keep the illustration visibly secondary.",
+      "flexible": "Institution, object, date role and high-contrast palette can vary. Remove metadata if it serves no concept job rather than adding a meaningless vintage date.",
+      "failure": "Enlarging the object until it presses into the arch breaks the open rhythm. Multiple decorative lines or distressed fills can turn clean club authority into a different heritage voice.",
+      "neighbors": [
+        {
+          "id": "DLS-HISTOREE-003",
+          "lesson": "Both imitate an event shirt; the other uses a dense rectangular color field and worn block lettering, producing louder nostalgia rather than clean team authority."
+        },
+        {
+          "id": "DLS-HISTOREE-014",
+          "lesson": "Both organize historical information, but the tour list gives dense secondary detail a different job from a single date capsule."
+        }
+      ],
+      "retrieval": "Keep outside DLF-003 core; use a clean collegiate-emblem composition tag and compare with DLF-003 only when a selection question concerns illustration size or arch geometry. A shared arch is not a complete voice match.",
+      "tags": [
+        "clean collegiate emblem",
+        "small contextual object",
+        "short institutional copy"
+      ],
+      "limits": "Seller mockup, no measured print dimensions. Historical knowledge and humor are separate appeal factors. Source wording, ship drawing and exact arrangement are not licensed for reuse.",
+      "source": {
+        "id": "DLS-HISTOREE-002",
+        "title": "Titanic Swim Team T-Shirt",
+        "image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-HISTOREE-002-0.jpg",
+        "image_sha256": "2ed235cd6b1d10a8fc45e709d06d66d6b12de4233f1d7ff079a8f56ba46d9588",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-002.md",
+        "source_record_sha256": "e660c6d02de1662f92e775816d5278b842f80051aa26b4feaefc727d797fe7bb",
+        "product_url": "https://historeetees.com/products/titanic-swim-team-t-shirt",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-HISTOREE-003",
+      "composition": "A tall, rectangular event block stacks a striped volcanic scene, very large place name, event line and date. Narrow bars above and below close the panel. Garment-colored silhouettes cut through the bright upper bands, connecting scene and cloth despite the hard overall footprint.",
+      "treatment": "Warm orange/red fields against muted teal and pale yellow, rough condensed capitals, small stars and distributed worn speckling on olive. Flat silhouettes make the upper action readable before the small event details.",
+      "voice": "Boisterous, retro athletic spectacle: repeated stripes and emphatic block type dominate; muted secondary colors and wear temper the brightness. The joke is the historical event reimagined as sport, not an inherent meaning of distressed ink.",
+      "quality_disposition": "Useful complete direction with a dense-footprint boundary",
+      "quality": "The scene, place name and event hierarchy remain distinct inside the dense block, and cloth-colored cutouts prevent a completely opaque illustration slab. The large lower type and repeated bars leave little internal rest. Use deliberately for a bold event treatment, not as a default proof of superior wearability.",
+      "fit": "A concept that truly benefits from event-poster language and can be understood in a few prominent lines. Poor fit for quiet object appreciation or a delicate conversational reversal.",
+      "direction": "Combine one flat scene with a dominant event/place line and only necessary supporting information. Let the garment act as a shape color inside the scene. Reuse a limited bar rhythm above/below and distress without erasing essential counters or figures.",
+      "flexible": "Palette and scene can change if silhouette contrast remains; secondary dates/stars may be removed. Reassess visual density when the event copy is longer.",
+      "failure": "Adding more scene detail or equally heavy extra copy creates an undifferentiated rectangle. Switching cloth color without rechecking its role in the silhouettes can disconnect the scene from the rest of the panel.",
+      "neighbors": [
+        {
+          "id": "DLS-HISTOREE-002",
+          "lesson": "A clean team emblem can communicate the same institutional device with much less density; choose based on desired delivery, not concept category alone."
+        },
+        {
+          "id": "DLS-ZZ-002",
+          "lesson": "Both are hard rectangular fields, but only this one uses a semantic hierarchy and cloth-colored scene shapes; shared footprint does not imply shared design function."
+        }
+      ],
+      "retrieval": "Retain DLF-007 as a broad retrieval association, with a specific event-panel qualifier. It is not an interchangeable quiet outdoor landscape merely because it has horizontal color bands.",
+      "tags": [
+        "DLF-007 event-panel variant",
+        "cloth as silhouette color",
+        "dense hierarchy"
+      ],
+      "limits": "Apparent wear is visible; its physical production method is not established. Mockup scale and ink behavior require separate validation.",
+      "source": {
+        "id": "DLS-HISTOREE-003",
+        "title": "Pompeii \"Fun\" Run T-Shirt",
+        "image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-HISTOREE-003-0.jpg",
+        "image_sha256": "324ea97a6b9a1e32cd2d1b08ac43457f0c2fe0bf5f87218065b12fee4a62d89c",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-003.md",
+        "source_record_sha256": "438cbb5448aa509a73980789982764928bb54479553e381bfde6636177c5c00d",
+        "product_url": "https://historeetees.com/products/pompeii-fun-run-t-shirt",
+        "historical_core": [
+          "DLF-007"
+        ],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-HISTOREE-014",
+      "composition": "A long thin ship spans the top of a compact documentary block. A heavy ship-name line and narrower tour subtitle precede two aligned columns of small dates and places. The broad vessel shape and text width agree; the list's column gap prevents a single undifferentiated paragraph.",
+      "treatment": "One pale ink appearance on olive, fine engraved-looking vessel detail, weighty slab title, narrow upright subtitle and small serif list. The title is the strongest mass; the illustration and list reward closer viewing.",
+      "voice": "Matter-of-fact, archival and commemorative. Alignment and factual-looking small type create documentary order, balanced by the vessel's detailed contour. Tour-merch associations come from the heading/list convention and subject, not simply cream-on-olive color.",
+      "quality_disposition": "Relationship lesson for optional secondary information",
+      "quality": "The strong title makes the dense supporting information behave as a second read. The many tiny entries limit immediate comprehension; this is not a good template for putting an essential punchline into fine print. Learn information hierarchy, with a clear distinction between primary meaning and optional detail.",
+      "fit": "An inventory, itinerary or archival concept where a short title communicates identity and the list is genuinely an optional reward. Avoid when every listed term must be understood at a glance.",
+      "direction": "Align a shallow contextual object with a bold identity line, then organize optional factual detail into a compact regular grid. Keep the title decisively stronger than the list and maintain a visible column gutter.",
+      "flexible": "List length and object may vary; fewer entries can improve apparel readability. A tall object will not fit the shallow header role without rethinking the layout.",
+      "failure": "Making all text the same weight removes the entry point. Reducing the title to accommodate longer data makes the shirt look like a document excerpt rather than a clear apparel statement.",
+      "neighbors": [
+        {
+          "id": "DLS-SNORG-006",
+          "lesson": "Its labels are the joke and therefore cannot be treated as optional metadata; this source's tiny-data strategy must not be transferred blindly."
+        },
+        {
+          "id": "DLS-HISTOREE-002",
+          "lesson": "A single date capsule is enough when there is no genuine list-based concept; extra data is not automatically richer design."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a documentary title/list composition. Do not merge into DLF-002 just because its image is modest.",
+      "tags": [
+        "documentary title and list",
+        "optional second read",
+        "horizontal object"
+      ],
+      "limits": "The historical entries were not fact-checked in this visual reanalysis. Seller-listed garment facts remain dated source evidence. Fine print readability on a physical sample is unknown.",
+      "source": {
+        "id": "DLS-HISTOREE-014",
+        "title": "Enterprise Tour Of Duty T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-HISTOREE-014.jpg",
+        "image_sha256": "82805e890c83c8a11694bc19248fd7336b4cc8a8c03fd2c6608e8974142f191a",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-014.md",
+        "source_record_sha256": "6f0649d2cd10e2dd381e61d4ab5299d7821880a942271136b18e4727ed1fd649",
+        "product_url": "https://historeetees.com/products/enterprise-tour-of-duty-t-shirt",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-LIG-006",
+      "composition": "A lateral wolf crosses the lower center of an irregular woodland cluster. Tall narrow trees lead upward to a moon and stars. The wolf is larger than individual decorative parts, while the open black gaps separate its legs, trees and surrounding marks.",
+      "treatment": "Flat lavender, mint and teal shapes on dark cloth; repeated geometric cuts, dots and short line patterns inside the animal and trees. Firm edges and a restrained cool palette create decorative order without a frame or gradient scene.",
+      "voice": "Crisp, enchanted and gently playful: repeated cutout shapes make a crafted rhythm, while the asymmetrical animal and varied tree heights prevent mechanical stiffness. Night/winter associations depend partly on moon, trees and the cool colors.",
+      "quality_disposition": "Useful complete direction for patterned flat illustration",
+      "quality": "The motif is decorative without giving every small mark equal importance: the wolf, moon and large tree triangles remain clear. The cloth forms active dark channels inside the image. This is a strong lesson in selective internal pattern, not a reason to add decorative detail to all silhouettes.",
+      "fit": "One recognizable hero object with a few related companions, especially where geometric ornament can support a crafted or whimsical character. Weak fit for precise technical mechanisms or distressed archival realism.",
+      "direction": "Simplify the hero into a clear silhouette, repeat a small vocabulary of geometric cuts within it and its companions, and leave dark cloth channels between major parts. Use a few larger unpatterned areas to give the eye rest.",
+      "flexible": "Subjects and limited palette may vary; the dark/light relationship must be checked on the proposed garment. A differently proportioned hero requires redistribution of the companion shapes.",
+      "failure": "Uniform pattern density obscures recognition. Adding realistic shading or a continuous scenic background changes the flat, rhythmic voice and can eliminate the garment's role.",
+      "neighbors": [
+        {
+          "id": "DLS-LIG-014",
+          "lesson": "Both decorate a hero within a bounded cluster, but the heart's soft blended field and delicate lines create a much gentler, less crisp delivery."
+        },
+        {
+          "id": "DLS-SLOTH-002",
+          "lesson": "Both use flat colorful interior divisions; Sloth's many saturated scenes produce exuberance rather than this controlled cool rhythm."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as patterned flat illustration. Do not equate a woodland subject with DLF-007's faded landscape construction.",
+      "tags": [
+        "patterned flat illustration",
+        "dark cloth channels",
+        "hero plus vertical companions"
+      ],
+      "limits": "Source is a long-sleeve front view, not evidence about a short-sleeve blank. Tiny brand marks are source identifiers, not reusable design elements.",
+      "source": {
+        "id": "DLS-LIG-006",
+        "title": "Womens Winter Wolf Long Sleeve Crusher Tee",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-006.jpg",
+        "image_sha256": "55ec30b57fe68976a0bd071790dc37e9a4bdbbdca747919eec8f134f047111d3",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-006.md",
+        "source_record_sha256": "3c122abf180c34f3f8f45aa03e76b8aca92add52e98274f674b9d18365f05268",
+        "product_url": "https://lifeisgood.com/products/womens-winter-wolf-long-sleeve-crusher-tee",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-LIG-014",
+      "composition": "A heart supplies the outer silhouette, with a dragonfly centered across it and its body descending to the lower point. Interior sun, stars and swirls fill the shape. The dark wings are more visually solid than the surrounding delicate pattern.",
+      "treatment": "Soft lavender, cyan and pale-yellow blended fields behind purple line ornament and darker patterned wings on heather gray. The heart edge remains clear but contrast is gentle. A source brand phrase is embedded inside the decoration.",
+      "voice": "Tender, dreamy and decorative: blended color and the rounded container soften the presentation, while bilateral wings stabilize the busy interior. The heart and brand words supply additional affirmative sentiment; that meaning is not produced by linework alone.",
+      "quality_disposition": "Relationship lesson; detail and contrast need caution",
+      "quality": "The wings establish a primary shape within a busy container, but many fine marks compete and the pale field has limited separation from heather. Learn the outer-shape/inner-hero hierarchy and soft delivery; do not adopt the full detail density as a quality standard.",
+      "fit": "A decorative symbol or affectionate object interpretation where the large silhouette carries meaning and fine detail can remain optional. Poor fit for a precise joke that depends on tiny embedded wording.",
+      "direction": "Choose a simple outer container and one darker primary figure, then keep supporting pattern lower in visual weight. Preserve the soft color relationship without making the main shape blend into the actual offered fabric.",
+      "flexible": "The container, subject and pastel palette may vary. Source brand wording must not carry over; assess whether removing it changes the balance rather than leaving an accidental hole.",
+      "failure": "Equalizing dark line weight throughout the interior destroys the hero hierarchy. Applying this low-contrast palette to a visually busy garment can erase the container entirely.",
+      "neighbors": [
+        {
+          "id": "DLS-LIG-006",
+          "lesson": "Its crisp flat cuts stay distinct on black; pastel gradient ornament is not a recolor of the same voice."
+        },
+        {
+          "id": "DLS-BEE-004",
+          "lesson": "A symbol with an open cloth interior relies on broad strokes and trim, unlike this filled ornamental heart."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a soft ornamental container. DLF-006 may be a comparison for containment, but there is no title/footer artifact architecture here.",
+      "tags": [
+        "soft ornamental container",
+        "inner-hero hierarchy",
+        "tonal detail caution"
+      ],
+      "limits": "Heather and color effects are observed in the retained promotional image; actual inks and print feel are unverified. Fine details are visible close-up but do not all survive the whole-shirt thumbnail.",
+      "source": {
+        "id": "DLS-LIG-014",
+        "title": "Womens Dragonfly Heart Short Sleeve Crusher Vee",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-014.jpg",
+        "image_sha256": "8bea756fcc1088270c9bff3335bb6174b2713bdb36aed031d662c4c9230d0616",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-014.md",
+        "source_record_sha256": "cd5d39d4744b5625084a676b536593d8327a77ac68fb544afeae3b1bfbc949aa",
+        "product_url": "https://lifeisgood.com/products/womens-dragonfly-heart-short-sleeve-crusher-vee",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-LIG-019",
+      "composition": "Two short centered lines form a very shallow, modest chest statement. The second line is longer; both have similar weight and generous surrounding black cloth. There is no illustration, frame or isolated oversized keyword.",
+      "treatment": "Small pale serif lettering with slightly soft, substantial forms on black. Conventional sentence case and restrained spacing keep the voice conversational. The shirt is visually dominant; contrast is clear even though the type is small.",
+      "voice": "Dry, understated and self-possessed: small scale and even typographic emphasis deliver the line almost as an aside. The ironic claim comes from the words and audience knowledge, not from an intrinsically humorous font.",
+      "quality_disposition": "Useful complete direction for short self-contained copy",
+      "quality": "The deliberate restraint supports the deadpan delivery and avoids arbitrary illustration. Its craft is coherent but visually modest; it should not become the default for all concepts merely because it is tidy. The full statement has to remain legible at the offered print size.",
+      "fit": "A concise sentence with all identity and reversal information in the copy. Unsuitable for ideas where an object must establish the category or resolve ambiguity.",
+      "direction": "Set one self-contained thought in a few calm, readable serif lines with similar weight, leaving a broad field of cloth. Treat smallness as an expressive choice and verify the sentence at shirt scale.",
+      "flexible": "Palette and line count can vary within the quiet delivery. If the new copy is much longer, rewrite or select a different composition instead of continually shrinking it.",
+      "failure": "Adding a giant punchline word or decorative icon can remove the understated aside. Making the text so small that the sentence is inaccessible turns restraint into invisibility.",
+      "neighbors": [
+        {
+          "id": "DLS-BEE-008",
+          "lesson": "The larger warm serif block feels softer and more inviting; similar font category does not imply identical emotional volume."
+        },
+        {
+          "id": "DLS-ZZ-031",
+          "lesson": "Sparse stars and condensed capitals add a small decorative announcement, while this source relies on complete absence of ornament."
+        }
+      ],
+      "retrieval": "Keep only a delivery comparison to DLF-002, not a full vignette recipe match: no vignette is present. Retrieve as a quiet text-only statement.",
+      "tags": [
+        "quiet text-only statement",
+        "deadpan scale",
+        "DLF-002 delivery boundary"
+      ],
+      "limits": "Physical size and customer readability were not tested. The source brand's reputation and joke recognition may affect commercial performance independently of design.",
+      "source": {
+        "id": "DLS-LIG-019",
+        "title": "Womens Everyone Relax Art Degree Crusher Lite Shrunken Tee",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-019.jpg",
+        "image_sha256": "b732c4d39fcb7e4f07fd0a01399d8c4aa4e0c986f60153cb01c9fadfdd052c1a",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-019.md",
+        "source_record_sha256": "677ed3ea703e58091e639a19c9f8eb1f797c32259a9a74c66035a8834038e740",
+        "product_url": "https://lifeisgood.com/products/womens-everyone-relax-art-degree-crusher-lite-shrunken-tee",
+        "historical_core": [],
+        "historical_boundary": [
+          "DLF-002"
+        ]
+      }
+    },
+    {
+      "id": "DLS-RB-004",
+      "composition": "A shallow horizontal landscape and its reflection together suggest a guitar. The broad tree canopy forms the body on the left; the horizon narrows into a neck ending at the right. There is no text or rectangular background, and the small-height band leaves most of the shirt empty.",
+      "treatment": "White upper tree silhouettes and a darker gray reflection on black, with fine organic edges and a firm central horizontal axis. The cloth supplies the negative spaces and the separation around the composite shape.",
+      "voice": "Quiet, contemplative and quietly clever: the low-height silhouette invites a second look, while the balanced reflection stabilizes the irregular tree edges. Nature/music identity comes from the dual-read construction, not from the restrained palette alone.",
+      "quality_disposition": "Useful complete direction with a recognition constraint",
+      "quality": "Two meanings share one physical shape instead of appearing as separate clip-art objects. Its breadth does not create much visual heaviness because the height and fill are limited. The gray reflection is relatively faint, so a weaker garment/ink contrast could break the second reading.",
+      "fit": "A concept with two genuinely compatible silhouettes or a meaningful object/environment relationship. Poor fit when the fusion requires explaining the image, or when a narrative needs separate interacting objects.",
+      "direction": "Find a structural feature shared by two relevant subjects, build one readable silhouette around it, and keep the secondary detail subordinate. Use the garment as negative space; verify both readings at whole-shirt scale before adding text.",
+      "flexible": "Subject pair and ink roles may vary, but the new shape must be designed from its own contours. A tall object would need a different garment footprint, not a stretched version of this shallow band.",
+      "failure": "Adding detail that preserves the trees but loses the guitar removes the fusion. An overly faint reflected half can make the image look like an ordinary landscape strip.",
+      "neighbors": [
+        {
+          "id": "DLS-BEE-004",
+          "lesson": "Both are sparse symbols, but this one depends on a second visual reading while the peace emblem is immediate and gains cohesion from trim."
+        },
+        {
+          "id": "DLS-SLOTH-007",
+          "lesson": "Both leave cloth active around organic edges; one is a geometric visual fusion and the other a single figurative action."
+        }
+      ],
+      "retrieval": "Keep outside DLF-007 core. Retrieve as a fused silhouette with two readings, not a generic faded landscape; the silhouette relationship is its essential selection criterion.",
+      "tags": [
+        "fused silhouette",
+        "shallow broad footprint",
+        "dual-read recognition"
+      ],
+      "limits": "Retained source is a 600-pixel product image; small texture cannot establish drawing process or print fidelity. No new source image was substituted for this limitation.",
+      "source": {
+        "id": "DLS-RB-004",
+        "title": "Nature Guitar Classic T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-004.jpg",
+        "image_sha256": "3a13f22fc557be0bf97aa346714ba41c2aabd029baf9c276f5e8a3b3694e84b3",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-004.md",
+        "source_record_sha256": "111df88eda095e9158d83517eb44f9d92c2dafbfe46115fd705ea724e79fcc83",
+        "product_url": "https://www.redbubble.com/i/t-shirt/Nature-Guitar-by-maryedenoa/31044255/lrcw",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-RB-037",
+      "composition": "Fifteen cassette forms make a regular three-column, five-row grid. Similar sizes and consistent dark gutters produce a compact tall collection; no external title or frame is needed. Internal labels vary without changing the basic repeated rectangle.",
+      "treatment": "Detailed, photographic-looking cassette surfaces in muted cream, gray, blue, red and yellow against black. Local highlights and label colors distinguish objects; dark casing and background integrate them into the garment. The exact image-making technique is unknown.",
+      "voice": "Orderly, nostalgic and collector-like: repetition supplies a catalog rhythm, while varied worn-looking labels keep it personal rather than sterile. Music-era associations rely on recognizable cassette objects; a grid alone does not produce nostalgia.",
+      "quality_disposition": "Useful complete direction for a recognizable collection",
+      "quality": "The strict external rhythm contains substantial internal variety. The objects remain recognizable without reading their tiny labels, so close-up detail can be an optional reward. This is a useful example of density with an organizing rule, not permission to collect arbitrary miniature objects.",
+      "fit": "A set of related, recognizable artifacts where variety itself expresses collecting or shared experience. Poor fit for one twist, chronological action, or essential copy hidden on tiny labels.",
+      "direction": "Normalize related objects to a common visual scale and repeat them with consistent cloth gutters. Vary internal color/detail within a controlled range; ensure the category reads without decoding microtext.",
+      "flexible": "Object count and grid dimensions can vary to suit garment and object aspect ratio. Reduce count when identifying detail disappears; do not stretch different objects to identical dimensions.",
+      "failure": "Uneven gutters and uncontrolled object scale produce clutter. Adding labels whose wording is necessary creates a new readability burden absent from the visual-collection recipe.",
+      "neighbors": [
+        {
+          "id": "DLS-SNORG-006",
+          "lesson": "Its regular animal grid looks structurally similar, but names are essential to the humor. Label-dependent charts require a different scale decision."
+        },
+        {
+          "id": "DLS-ETSY-045",
+          "lesson": "A common organic support creates a gentle procession instead of a collector's catalog; choose the organizing rule to match the concept."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as an unlabeled visual collection grid. Do not classify it as a framed artifact merely because the overall outline is rectangular.",
+      "tags": [
+        "visual collection grid",
+        "optional microdetail",
+        "regular gutters"
+      ],
+      "limits": "The retained 600-pixel mockup does not support reliable transcription of label microtext or verification of all depicted branding. Transfer the grouping principle, not source cassette art or labels.",
+      "source": {
+        "id": "DLS-RB-037",
+        "title": "#Music Classic T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-037.jpg",
+        "image_sha256": "506f63cd6c8ee58bd2fe85d473f08145254c996c562fe4ed672dd6e521dcd689",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-037.md",
+        "source_record_sha256": "abba3db56e9b36a119dd28e5f49d41c1199d2e63ada5a3406b5fac4616e5026a",
+        "product_url": "https://www.redbubble.com/i/t-shirt/Music-by-ThinkyPain/13499730/lrcw.XYZ",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-RB-044",
+      "composition": "A seated angular drummer anchors the lower left of a tall, open instrument arrangement. Drums step up toward the right; thin stands and widely spaced cymbals extend above the figure. Unequal solid shapes and large white gaps create rhythm without a bounding panel.",
+      "treatment": "Black geometric outlines, thin straight supports, curved expressive features and a few filled wedges on white. The figure and instruments share a deliberately simplified drawing vocabulary; no text, color wash or generalized distress is added.",
+      "voice": "Jaunty, witty and rhythmically controlled: exaggerated instrument heights and angular poses create play, while sparse marks and a limited solid/line balance prevent chaos. Music is the subject; the lively delivery comes from the actual spatial rhythm.",
+      "quality_disposition": "Useful complete direction for open expressive illustration",
+      "quality": "The large footprint still feels light because the drawing distributes ink selectively and uses empty intervals as part of the rhythm. The stable seated figure anchors the floating equipment. Fine stands and small marks remain a reproduction concern; low ink does not mean a compact or automatically simple design.",
+      "fit": "A recognizable activity with a central actor/object and a few meaningful supporting elements. Less suited to a static object with no natural rhythmic extensions or to a concept requiring dense explanatory text.",
+      "direction": "Anchor an open illustration with one clear figure or object, distribute related elements in varied but balanced intervals, and mix thin construction lines with a few decisive solid shapes. Preserve identifying contours and let cloth separate the parts.",
+      "flexible": "Activity and supporting elements may vary; the arrangement must emerge from their forms. A short caption is possible only if it does not become an unrelated second block.",
+      "failure": "Filling the white gaps with shading destroys the light rhythm. Removing all thin marks may break the instrument relationships; adding unrelated objects makes the tall structure arbitrary.",
+      "neighbors": [
+        {
+          "id": "DLS-SNORG-001",
+          "lesson": "Both use line figures, but equal cells and matched labels produce schematic deadpan delivery, unlike this asymmetric expressive drawing."
+        },
+        {
+          "id": "DLS-LIG-006",
+          "lesson": "Both coordinate a hero with vertical companions; geometric flat pattern and line/solid caricature are distinct treatment choices."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as open rhythmic caricature. It is not DLF-002's quiet isolated vignette merely because the palette is minimal.",
+      "tags": [
+        "open rhythmic caricature",
+        "large footprint low ink",
+        "line-solid balance"
+      ],
+      "limits": "The 600-pixel source limits fine-mark inspection and does not establish a print process. This is an inferred visual voice, not an attribution of the creator's intention.",
+      "source": {
+        "id": "DLS-RB-044",
+        "title": "Play that beat Classic T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-044.jpg",
+        "image_sha256": "a6fc07f0f63d4d749e3088ee8d6b8a68c57511e3cfd7f08eed6641e55f4d6401",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-044.md",
+        "source_record_sha256": "641eb506bdf9b528645188a59c4bc3551f3727d79bead9d21595df6259e29436",
+        "product_url": "https://www.redbubble.com/i/t-shirt/Play-that-beat-by-tonyneal/23718392/lrcw.XYZ",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-SLOTH-002",
+      "composition": "A tall peace-hand silhouette contains several outdoor scenes. Two extended fingers create long upper columns; a winding road joins the middle and lower mass. The familiar outer shape organizes the crowded internal imagery without a separate frame or title.",
+      "treatment": "Flat saturated green, cyan, blue, pink and yellow shapes with dark contours on berry cloth. Internal mountains, water, trees and road have simplified forms. Small contrasting accents are distributed across the hand rather than placed in one isolated realistic picture.",
+      "voice": "Exuberant, free-spirited and exploratory: saturated color and multiple internal scenes give energy, while the single clear outer silhouette contains it. Peace/travel identity comes from depicted symbols and scenery as well as the treatment.",
+      "quality_disposition": "Useful complete direction with a density limit",
+      "quality": "The outer gesture reads before its many small scenes, and the curved road helps connect the lower regions. Some internal details are subordinate at shirt scale, which is acceptable only because the large gesture does not require reading them. Learn containment and repeated contour language, not indiscriminate bright-color collage.",
+      "fit": "A familiar large silhouette with naturally partitionable spaces and a coherent set of supporting themes. Poor fit for a single subtle punchline or unrelated objects chosen merely to increase audience coverage.",
+      "direction": "Establish a recognizable outer silhouette first; divide its interior into a limited number of related flat scenes linked by a path, contour or repeated color. Keep the garment edge clean and leave key negative spaces open.",
+      "flexible": "Symbol, related contents and palette can vary. Narrow regions cannot support the same detail as broad ones; reallocate content when the silhouette changes.",
+      "failure": "Equalizing all interior detail hides the outer symbol. Filling the crucial gap between extended fingers would damage recognition. More themes do not automatically produce broader authentic appeal.",
+      "neighbors": [
+        {
+          "id": "DLS-BEE-004",
+          "lesson": "A shared peace association supports completely different voices: open cream emblem with trim versus a saturated scene-filled silhouette."
+        },
+        {
+          "id": "DLS-LIG-006",
+          "lesson": "Its few cool patterned shapes create calmer decorative rhythm; this source uses many scene regions and stronger saturation."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a scene-filled silhouette, with the energetic multicolor voice recorded separately from the containment structure.",
+      "tags": [
+        "scene-filled silhouette",
+        "saturated flat scenes",
+        "outer-shape priority"
+      ],
+      "limits": "Flat-lay props are not part of the artwork. Tiny vehicles and scenic details should not be copied; inspect any future original adaptation for recognizable third-party identifiers. No such clearance is asserted here.",
+      "source": {
+        "id": "DLS-SLOTH-002",
+        "title": "Funky Peace T-shirt",
+        "image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-SLOTH-002-0.png",
+        "image_sha256": "240545d4902823c85314392f8644a45b4cb340a4c2fde46a1787f7c6719dcb96",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-002.md",
+        "source_record_sha256": "37fe13505d06eb1aa38f8e3e7d8708fb2daa6663fe40bef4140ea37844c0da2c",
+        "product_url": "https://slothhikingclub.com/products/funky-peace-t-shirt",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-SLOTH-007",
+      "composition": "A large profile occupies the left and middle of the chest, facing an open area containing a small dandelion and drifting seeds. The face, hand and flower make one action; the ragged lower contour dissolves into cloth. There is no caption or enclosing panel.",
+      "treatment": "Pale tan broken fur strokes on muted brown, with cloth forming most interior shadows. Detail is strongest at face, hand and flower; the outer fur remains irregular. The tonal palette gives a broad image relatively soft visual presence.",
+      "voice": "Gentle, wistful and quietly whimsical: low contrast and a small delicate action soften the otherwise imposing figure. The unexpected creature/action pairing supplies semantic humor; the rendering itself contributes intimacy and calm.",
+      "quality_disposition": "Useful complete direction, conditional on focal readability",
+      "quality": "The open space in the direction of the gaze gives the tiny action room to register, while selective broken marks avoid a heavy rectangular portrait. The flower and seed relationship is vulnerable to scale and contrast. Learn focal detail selection; do not equate soft contrast with successful recognition automatically.",
+      "fit": "One recognizable subject performing an emotionally meaningful small action, with space in the action's direction. Poor fit for a claim whose identity depends on a tiny tag or technical feature the tonal drawing cannot preserve.",
+      "direction": "Keep a clear profile/action relationship, reserve cloth around the small focal gesture, and concentrate detail on the few contours needed to recognize it. Let broken peripheral marks integrate the large form into the garment.",
+      "flexible": "Figure, action and tonal hue can change. The focal gesture must be redesigned for the new anatomy/object rather than transferring the same empty area mechanically.",
+      "failure": "Increasing contrast and adding a hard outer contour can turn softness into an assertive portrait. Weakening contrast further or shrinking the flower can erase the action and leave only a generic head.",
+      "neighbors": [
+        {
+          "id": "DLS-ETSY-018",
+          "lesson": "Both use selective profile marks; a long text column occupies the very space this design reserves for the small action."
+        },
+        {
+          "id": "DLS-RB-004",
+          "lesson": "Both use cloth and faint secondary shapes, but this is a single action rather than a dual-read silhouette."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a tonal action vignette. DLF-002 is a useful comparison for restraint, but this large image has no dry caption and should not inherit that recipe unchanged.",
+      "tags": [
+        "tonal action vignette",
+        "gaze-direction space",
+        "selective broken marks"
+      ],
+      "limits": "The seller calls the creature Bigfoot; no claim of an identifiable person. The photograph does not establish how the low-contrast action will survive a physical print.",
+      "source": {
+        "id": "DLS-SLOTH-007",
+        "title": "Blowing Wishes T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-007.jpg",
+        "image_sha256": "59d436db70e2eed50a3e3ea65a15e3a9607e86b4f400dc35d1bd48750d329021",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-007.md",
+        "source_record_sha256": "c6150eb3cda3968793a930e066aaf64d7ffd54552e103eb5f2ae30b51960cb0b",
+        "product_url": "https://slothhikingclub.com/products/blowing-wishes-t-shirt",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-SLOTH-015",
+      "composition": "Tall pine silhouettes form a left mass and a long narrow quote forms a right column. Birds occupy the upper opening between trees. The tree base and enlarged final word align across the bottom, making a broad unified unit with an uneven internal gutter.",
+      "treatment": "One light ink appearance on berry; simplified trees with irregular edges and casually drawn upright letters. Most text lines are similar in weight; the final word is larger and softer. White silhouette and text contrast strongly with cloth.",
+      "voice": "Companionable, outdoorsy and gently encouraging: informal letter shapes and irregular trees temper the organized columns. The advice and outdoor affiliation come from wording and subject; the spatial arrangement alone does not supply authenticity.",
+      "quality_disposition": "Relationship lesson; long-copy burden retained",
+      "quality": "The tall trees suit the vertical text column and the shared lower alignment ties the masses together. The many short lines and delayed larger final word make the sentence slow to traverse; a branch approaches the text around the middle. Learn shape fit and baseline grouping, not this amount of copy as a general ideal.",
+      "fit": "A tall object group plus a concise, clearly prioritized statement. Long reflections may tolerate a close read, but immediate humorous reversals benefit from fewer necessary words and clearer primary/secondary roles.",
+      "direction": "Pair a tall silhouette with text of compatible height, keep the narrowest image/text gaps intentional, and give the ending an appropriate role. Align a meaningful lower edge without forcing every line to equal width.",
+      "flexible": "The object and text can change, but the column height and gaps must be recomposed for their new shapes. A low wide object could instead become a band between copy groups.",
+      "failure": "Replacing tall trees with a shallow bowl while keeping the text tower creates imbalance. Merely enlarging the last word cannot rescue a difficult preceding sentence.",
+      "neighbors": [
+        {
+          "id": "DLS-ETSY-018",
+          "lesson": "Both tall-image/text pairings fit geometrically yet carry long reading tasks; shape fit and phrase hierarchy require separate judgments."
+        },
+        {
+          "id": "DLS-ETSY-009",
+          "lesson": "Its large interlocking words create more immediate force; a separate column and shared baseline provide a different integration route."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as an adjacent silhouette/text column. The trees do not make it a DLF-007 landscape panel, and handwriting alone does not make it an airy signature.",
+      "tags": [
+        "adjacent silhouette and text",
+        "shared lower alignment",
+        "long-copy caution"
+      ],
+      "limits": "Styled folds affect apparent spacing. New H's approved lamp/large-claim/small-reversal layout is a stronger hierarchy comparison, not evidence that this source's longer text is unreadable to every viewer.",
+      "source": {
+        "id": "DLS-SLOTH-015",
+        "title": "Paths In Life T-shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-015.jpg",
+        "image_sha256": "ecd54c3bc27d8ddaa792b7dd565f0763ead81ec6df61d87cb5ce932ad21c43f4",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-015.md",
+        "source_record_sha256": "67a8e36580c2c2ceac5f72897fdcfd7b844eb7cb97e9ba758979ed97e5412dcb",
+        "product_url": "https://slothhikingclub.com/products/paths-in-life-t-shirt",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-SNORG-001",
+      "composition": "Four action pictograms form a two-by-two arrangement, each with one word beneath it. Reading the cells left to right and top to bottom assembles the phrase. Equal cell roles and open gaps keep the different poses organized without enclosing boxes.",
+      "treatment": "Thin yellow outline figures and widely spaced upright capitals on royal blue. Similar stroke weight connects type and bodies; tiny impact dots and motion strokes are secondary accents rather than detailed scenes.",
+      "voice": "Dry, schematic and mischievously confrontational: regular arrangement and neutral lettering act like an instruction diagram, counterbalanced by kinetic poses. The hostility belongs to the actions and phrase context; geometric linework alone is not an aggressive voice.",
+      "quality_disposition": "Useful complete direction for concise pictogram sequences",
+      "quality": "The word-per-cell structure gives repetition a semantic job and connects type weight to drawing weight. It remains clear without a headline. The fine lines and action recognition need adequate size; adding many cells would weaken both phrase assembly and figure reading.",
+      "fit": "A short phrase or sequence whose parts can support parallel actions or interpretations. Unsuitable when the concept needs one emotionally rich object or a long sentence divided into arbitrary word cells.",
+      "direction": "Match a small number of equal pictogram cells to meaningful short copy units. Coordinate line weights, label spacing and inter-cell gaps; keep small motion detail subordinate to recognizable poses.",
+      "flexible": "Actions, wording and high-contrast color pairing can change. Cell count follows the concept; it is not a requirement to make every idea fit a two-by-two grid.",
+      "failure": "Labels detached from the figures break the phrase structure. Highly realistic drawing inside one cell destroys the consistent diagram delivery. More visual violence does not automatically improve a dry joke.",
+      "neighbors": [
+        {
+          "id": "DLS-SNORG-006",
+          "lesson": "Both use repeated figure/label units; one assembles a sentence, while the other offers independent joke names under specimens."
+        },
+        {
+          "id": "DLS-RB-044",
+          "lesson": "Thin figure drawing can be expressive and freeform instead of schematic. The grid, typography and repetition determine much of this source's voice."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a pictogram/word sequence. DLF-004's playful type/image interlock does not describe its equal cells or neutral lettering.",
+      "tags": [
+        "pictogram word sequence",
+        "matched line weight",
+        "schematic deadpan"
+      ],
+      "limits": "Source mockup; no exact physical size or line-thickness specification. Office-phrase recognition is separate from the diagram's execution quality.",
+      "source": {
+        "id": "DLS-SNORG-001",
+        "title": "Per My Last Email Men's Classic Tee",
+        "image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-SNORG-001-0.jpg",
+        "image_sha256": "d2bf83753669a0e015889456eaff26f170a11f7feecb76dad6835024e20c43cc",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-001.md",
+        "source_record_sha256": "b8fdc0502654c5ceeb56fe35a37f24e2348428922e20f82acc4f611fd5e4b134",
+        "product_url": "https://www.snorgtees.com/products/per-my-last-email-mens-classic-tee",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-SNORG-006",
+      "composition": "A compact header introduces a three-by-three animal grid. Each animal has its own short label bar. Different animal proportions are optically normalized within equal cells; alternating label colors create a secondary checkerboard rhythm.",
+      "treatment": "Black/white silhouettes and simplified internal patterns on gray, black upright label type on yellow or white strips, and a plain bold heading. Species recognition uses a few characteristic contours rather than shaded portraits.",
+      "voice": "Playful pseudo-authority: a tidy educational-chart structure promises order, while the colloquial labels undermine it. Clean silhouettes keep the delivery friendly and matter-of-fact rather than elaborate or chaotic.",
+      "quality_disposition": "Useful complete direction if labels remain readable",
+      "quality": "The regular grid contains varied animal shapes, and the colored bars make each name/object pairing unambiguous. Unlike decorative microdetail, these labels are the creative mechanism. A shirt thumbnail preserves the chart but may lose the joke, so label readability is an essential limit.",
+      "fit": "A small collection of recognizable items with short meaningful names, classifications or contrasts. Avoid a lengthy taxonomy or a concept that can be expressed more strongly through one hero object.",
+      "direction": "Use consistent cells, recognizable simplified objects and tightly associated short labels. Normalize visual mass rather than stretching shapes to one size; give labels enough contrast and area to carry the actual joke.",
+      "flexible": "Count, objects and accent colors may vary. Reduce the number of entries if readability requires it, while preserving the collection's conceptual point.",
+      "failure": "Treating the words as optional microcopy makes the concept fail even when the grid looks attractive. Giving each icon a different drawing technique replaces intentional variety with incoherence.",
+      "neighbors": [
+        {
+          "id": "DLS-RB-037",
+          "lesson": "Cassette labels are optional texture; these labels are essential meaning. Similar geometry requires different minimum readable detail."
+        },
+        {
+          "id": "DLS-HISTOREE-014",
+          "lesson": "That documentary list can reward close viewing after a strong title; the specimen chart must deliver individual names to complete the joke."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a labeled specimen chart, distinct from a visual collection grid. No new family is needed merely for different animal categories.",
+      "tags": [
+        "labeled specimen chart",
+        "essential label readability",
+        "normalized visual mass"
+      ],
+      "limits": "All labels are legible in the retained close view, but no physical shirt-distance test was performed. The source's novelty wording and animal artwork are not reusable assets.",
+      "source": {
+        "id": "DLS-SNORG-006",
+        "title": "Animals Of The World Men's Classic Tee",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SNORG-006.jpg",
+        "image_sha256": "586f17cfccd3016bb812dc629deb4cf6d48204e2d51e4f2824f04e8a7f17f1bb",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-006.md",
+        "source_record_sha256": "eb747f764b864a51337f152460a882818a32fb02d78e17012649d665068391fa",
+        "product_url": "https://www.snorgtees.com/products/animals-of-the-world-mens-classic-tee",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-SNORG-017",
+      "composition": "A thin baseball-field outline provides the entire structure. Pale filled bases and a pitcher's marker anchor the shape; short yellow labels occupy meaningful positions and arcs. There is no separate headline or rectangular background.",
+      "treatment": "Fine cyan lines, simple filled geometric markers and small yellow sans-serif text on navy. The open field is mostly cloth. Upright and rotated labels follow positions rather than creating a conventional text block.",
+      "voice": "Restrained, technical and dry: economical geometry creates a plausible field diagram, while the unusual labels supply the humorous disruption. The inherited comedy reference is a semantic dependency; neither fine linework nor two colors alone reproduces the joke.",
+      "quality_disposition": "Relationship lesson with a readability and reference boundary",
+      "quality": "The field gives every label a reason to be where it is, and the filled bases make a thin drawing easier to recognize. Crowded left-side labels and small words slow reading. Learn meaningful spatial placement; do not use this reference-dependent label set or treat all tiny text as successfully resolved.",
+      "fit": "An original map, schematic or position-based concept where placement itself carries meaning. Weak fit for a phrase that could be placed anywhere, or an idea that needs detailed storytelling.",
+      "direction": "Choose a familiar schematic with a small number of meaning-bearing locations. Use sparse lines plus a few solid anchors, give labels clear local space, and preserve enough contrast for the reading task.",
+      "flexible": "Diagram type and short original labels can vary when their spatial relationship remains meaningful. Layout may need simplification before reducing print scale.",
+      "failure": "Adding labels to every empty area destroys the airy technical character. Moving words arbitrarily for symmetry can break the meaning. Fine-line geometry does not compensate for an incomprehensible reference.",
+      "neighbors": [
+        {
+          "id": "DLS-SNORG-001",
+          "lesson": "Its words follow a regular reading grid; these words are attached to semantic coordinates. Both are schematic but cannot share one composition recipe."
+        },
+        {
+          "id": "DLS-HISTOREE-014",
+          "lesson": "Both use factual-looking details; the diagram encodes relationships spatially instead of listing them beneath a title."
+        }
+      ],
+      "retrieval": "Keep outside the eight families; retrieve as a semantic diagram. Preserve the source record's cultural-reference caveat; the reanalysis does not upgrade originality or licensing status.",
+      "tags": [
+        "semantic diagram",
+        "solid anchors with fine lines",
+        "reference-dependent meaning"
+      ],
+      "limits": "Historical source record notes a comedy-routine reference. No rights assessment or reproduction permission is implied. Physical line and label survival remain unverified.",
+      "source": {
+        "id": "DLS-SNORG-017",
+        "title": "Baseball Positions Men's Classic Tee",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SNORG-017.jpg",
+        "image_sha256": "0d6a95a9612ff4ed90043cbb57c7a1bb02eb5b9298644eb0852852d7621149ce",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-017.md",
+        "source_record_sha256": "56ce3da04544f6af2c68ffabaa82b6e2f72d59cfb9bc36c37d22b5f119fce131",
+        "product_url": "https://www.snorgtees.com/products/baseball-positions-mens-classic-tee",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-ZZ-002",
+      "composition": "A tall rectangular panel fills much of the central torso. Repeated black waves occupy the upper/right area; a red angular field crosses it and a yellow wedge cuts across the lower middle. All movement is contained within the hard rectangular footprint.",
+      "treatment": "Fine regular black waves and large flat coral/red/yellow planes on white. Sharp diagonals contrast with the soft repeated line rhythm. No text, subject or garment-linked trim repeats the graphic language outside the panel.",
+      "voice": "Brisk, graphic and deliberately decorative: angular color interruption creates energy against the mechanically repeated waves. There is no separate narrative or buyer identity supplied by the visible design.",
+      "quality_disposition": "Counterexample for apparel integration, with a useful graphic lesson",
+      "quality": "The pattern/solid and curve/diagonal contrasts are intentional, but the unchanged rectangular panel reads largely as an abstract print placed on a shirt. It offers less garment-specific integration than the open-silhouette examples in this batch. Retain the contrast lesson without presenting it as an elite apparel benchmark; a rectangular print is not inherently a failure in every context.",
+      "fit": "A deliberately bold decorative panel for an audience that wants abstract graphic apparel. It is not by itself a solution for a concept needing antique-hunter identity or a semantic reveal.",
+      "direction": "If using an abstract panel, assign different jobs to repeated texture and one or two large shapes, control the color field, and explicitly judge its outer edge and footprint on the garment. A more integrated silhouette would be a new design hypothesis, not a proven improvement to this source.",
+      "flexible": "Pattern frequency, color and panel proportions can change, with optical interference and shirt-scale balance rechecked.",
+      "failure": "Fine repeated lines may merge or produce unstable visual patterns at reduced size. More colors or shapes remove the simple hierarchy; copying an art rectangle without checking the shirt merely repeats the source's limitation.",
+      "neighbors": [
+        {
+          "id": "DLS-HISTOREE-003",
+          "lesson": "Both use a rectangular field, but the event panel assigns scene/type roles and uses cloth-colored cutouts; their apparel and semantic relationships differ."
+        },
+        {
+          "id": "DLS-RB-044",
+          "lesson": "An equally substantial height can feel much lighter through open edges and deliberate cloth gaps."
+        }
+      ],
+      "retrieval": "Remain outside the eight families; tag as an abstract-panel contrast study and an apparel-integration caution. Do not manufacture a new recommended recipe solely to absorb this outlier.",
+      "tags": [
+        "abstract panel",
+        "pattern-solid contrast",
+        "apparel integration caution"
+      ],
+      "limits": "Only a 494-pixel styled mockup is retained. Fine wave quality and print behavior cannot be certified. The maker is unresolved in the original source record.",
+      "source": {
+        "id": "DLS-ZZ-002",
+        "title": "80s Pop art pattern men's T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-002.jpg",
+        "image_sha256": "d5c721781d32b1c0966310db2ad914dde0c149d9e816cfe3f36f22dba81c726c",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-002.md",
+        "source_record_sha256": "eab0c7e31018bdc56008d4c277dec469c79156ad12e1b8a23ea7d5f2d9c7008b",
+        "product_url": "https://www.zazzle.com/80s_pop_art_pattern_mens_t_shirt-235552364705058676",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-ZZ-031",
+      "composition": "Two short centered words sit in a modest vertical block. Small stars cluster above-left and below-right, suggesting a loose diagonal around the text. Broad unprinted cloth remains around the shallow chest area; the tucked garment affects apparent proportions.",
+      "treatment": "Narrow upright black serif capitals, regular line spacing and simple solid star shapes on heather gray. The contrast is clear; there is no illustration, unusual letter fitting or complex texture.",
+      "voice": "Lightly playful and matter-of-fact: regular capitals create a tidy announcement, while scattered stars soften the rigidity. Witch/seasonal identity comes mostly from the words and stars, not from a distinctive lettering voice.",
+      "quality_disposition": "Ordinary execution; retain as a counterexample to automatic praise",
+      "quality": "The two-word statement is readable and the stars stay subordinate, but the decorative grouping is conventional and does not reveal a particularly strong custom relationship. This commercially sourced example should not be elevated to a quality anchor just because it is clean. Learn restraint without equating tidiness with distinction.",
+      "fit": "A very short label with self-contained meaning. Limited value for an original concept needing visual storytelling, specific object identity or more than a routine phrase treatment.",
+      "direction": "When borrowing the restraint, keep the copy readable and decorative marks genuinely subordinate. Demand a concept-specific relationship before adding generic stars or calling the result a distinctive voice.",
+      "flexible": "Words and a small contextually meaningful accent can change. Removing the stars is a plausible option, but has not been rendered or proven better here.",
+      "failure": "Adding more ornaments cannot supply missing originality. A large or heavy surrounding decoration can overwhelm the modest text while leaving the basic composition conventional.",
+      "neighbors": [
+        {
+          "id": "DLS-LIG-019",
+          "lesson": "The unadorned tiny sentence uses restraint for a precise deadpan delivery; this label adds generic decorative play. Similar simplicity does not guarantee equal purpose."
+        },
+        {
+          "id": "DLS-BEE-006",
+          "lesson": "Connected custom-looking letter relationships supply a stronger structural personality than decoration appended around a routine block."
+        }
+      ],
+      "retrieval": "Keep outside the eight core families. Narrow capitals alone are not enough for DLF-001's emphatic condensed declaration; retain as a restrained-label comparison rather than an anchor.",
+      "tags": [
+        "restrained decorative label",
+        "ordinary execution",
+        "not a quality anchor"
+      ],
+      "limits": "494-pixel styled promotional image; clothing outside the shirt and pose affect the fashion impression. Creator attribution, physical print size and font identity remain unresolved.",
+      "source": {
+        "id": "DLS-ZZ-031",
+        "title": "Basic Witch Funny Modern Gray Womens Halloween T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-031.jpg",
+        "image_sha256": "4699d032b5979e60a01728635349e353db1dbd69fff58c4a16e17ba9e7aad059",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-031.md",
+        "source_record_sha256": "70221d10003219d2b506117cca284e0a0fc9e677611f9f6f72d7d93d07bed471",
+        "product_url": "https://www.zazzle.com/basic_witch_funny_modern_gray_womens_halloween_t_shirt-235484139940038295",
+        "historical_core": [],
+        "historical_boundary": []
+      }
+    },
+    {
+      "id": "DLS-ZZ-037",
+      "composition": "A centered four-line statement forms a compact rounded paragraph. Similar line weights and widths give a steady overall mass; there is no strongly isolated headline or graphic. The final shorter line closes the block above ample cloth.",
+      "treatment": "Dark brush-calligraphy lettering on white, with slanted thick/thin strokes, connected forms and uneven baselines. No enclosure or accent color. The knot and hanging-shirt presentation add softness outside the artwork.",
+      "voice": "Personal, flowing and gently assured: brush movement and the compact paragraph resemble a handwritten declaration. The wording is forceful, but the visual delivery is comparatively soft; capture that tension rather than automatically labeling the image fierce.",
+      "quality_disposition": "Relationship lesson for brush-paragraph rhythm",
+      "quality": "The varied strokes create an organic rhythm without separate illustration. Similar emphasis across four lines gives little immediate hierarchy, and the phrase depends on reading the whole paragraph. It is useful as a personal statement treatment, not a universally strong match for defiant copy.",
+      "fit": "A brief intimate, reflective or conversational statement with manageable length. Poor fit when urgency, technical authority or an instantly dominant punchline is essential.",
+      "direction": "Fit a short statement into a few fluid lines, keep joins and word spacing legible, and let brush rhythm carry personality. Judge whether the soft delivery supports the actual semantic stance instead of assuming expressive lettering suits any emotional copy.",
+      "flexible": "Wording, alignment and ink contrast can vary. Line breaks should follow the new phrase's rhythm; do not preserve four lines simply because the source uses four.",
+      "failure": "Tighter joins or a smaller footprint make a gray scribble. Increasing flourishes may obscure the words without making the statement more forceful. Mechanical centering alone does not settle phrase rhythm.",
+      "neighbors": [
+        {
+          "id": "DLS-BEE-006",
+          "lesson": "Both are expressive text blocks, but rounded outlined display construction is more sign-like and buoyant than this personal brush paragraph."
+        },
+        {
+          "id": "DLS-BEE-008",
+          "lesson": "Its upright high-contrast serif produces composed editorial softness; the brush source produces personal movement. Softness can come from different relationships."
+        }
+      ],
+      "retrieval": "Revise DLF-008 core to a boundary/brush-paragraph neighbor: the four-line moderate-height statement is materially different from a shallow airy signature. Retain handwriting as a retrieval attribute, not sufficient family membership.",
+      "tags": [
+        "brush paragraph",
+        "semantic-visual tension",
+        "DLF-008 boundary"
+      ],
+      "limits": "494-pixel source limits detailed stroke inspection. Source words are not new original copy; garment knot and surrounding clothing do not establish a production silhouette.",
+      "source": {
+        "id": "DLS-ZZ-037",
+        "title": "Fearless Woman Quote in Modern Script Typography T-Shirt",
+        "image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-037.jpg",
+        "image_sha256": "a31d124d601a07bcba4b08c1e2e15d6beeb08814234c11b968a1d345c1bdc1c5",
+        "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-037.md",
+        "source_record_sha256": "8408fae31ebadc8fc29470338b5fbe78beb5000a11c923a4e9f1825f88b0e1f7",
+        "product_url": "https://www.zazzle.com/fearless_woman_quote_in_modern_script_typography_t_shirt-235411312973027294",
+        "historical_core": [
+          "DLF-008"
+        ],
+        "historical_boundary": []
+      }
+    }
+  ]
+}
