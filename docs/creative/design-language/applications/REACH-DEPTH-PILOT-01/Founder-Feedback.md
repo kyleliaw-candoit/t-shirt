@@ -32,3 +32,9 @@ The assistant's error was advancing the best member of a set despite a failed ab
 
 The frozen pre-feedback assessment and all artwork remain historical evidence. H's merchandising approval and CAR: WRONG's approved master remain unchanged. The nostalgia material itself and the broader audience are not rejected by this concept-level decision.
 
+
+## Official adoption — December 16, 2026
+
+After reviewing the proposed must-pass identity gate and stopping rule, the Founder instructed: “Good. Make this updated methodology official.”
+
+The updated audience-breadth/authenticity/wearer-claim procedure, category-representation distinction, explicit identity gate and bounded-iteration shelving rule are adopted in [Creative Director Methodology v0.8](../../../../company/Creative-Director-Methodology.md). [Adoption.md](Adoption.md) records the affected guidance and scope. Earlier provisional descriptions above are historical. S remains shelved, CAR unchanged and H approved; adoption does not imply measured reliability or customer demand.

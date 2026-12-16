@@ -6,6 +6,12 @@ Owner: Creative Director · Working version 0.3 · December 15, 2026 (America/Ch
 
 **Current operating readiness — December 15:** the Founder accepts both process-selected CAR: WRONG voices and expresses comfort with v0.3. The Creative Director considers v0.3 ready for ongoing best-seller scanning and ordinary concept/recipe selection. Further calibration can occur within normal applications; broad repeatability and customer appeal remain separate evidence questions. PRs #169, #168 and #167 are now integrated into main, including the #170 source expansion. The [integration receipt](applications/R012-V03-02/Integration.md) records exact commits. [R012-V03-02](applications/R012-V03-02/README.md) continues calibration within ordinary design work; it does not imply Founder approval or a methodology-version change.
 
+## Official product-advancement requirements — December 16, 2026
+
+Original applications must follow [Creative Director Methodology v0.8](../../company/Creative-Director-Methodology.md#identity-communication). Assess the intended audience/assortment role and implied wearer claim; distinguish category representation from buyer-identity communication. Authenticity depth, credible breadth and unaided identity communication each require a pass. Check proposed copy/essential imagery before generation and the whole shirt afterward. Rank only passing candidates, and apply the bounded-iteration shelving rule when no candidate qualifies.
+
+The [S/CAR pilot](applications/REACH-DEPTH-PILOT-01/Adoption.md) led to this official adoption. S's acceptable visual execution did not rescue weak buyer-identity communication; the Founder shelved the concept. H remains approved and CAR unchanged. A voice-only test can still pass its declared fidelity question without establishing product eligibility. This adds no new visual recipe version: composition, treatment and voice remain working v0.3.
+
 ## The agreed distinction
 
 Analyze three interacting dimensions, then recombine them into a complete recipe:

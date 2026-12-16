@@ -49,3 +49,7 @@ The Founder reviewed the rendered designs and selection reasoning. They accept t
 **Current status: S / N-F is SHELVED, including the single-bowl, nesting-set and sewing-machine variants.** No S version advances to production or merchandising, and no further variants are queued. S1 remains the historical best-of-set choice, not an approved advancing design. H's approval is unchanged.
 
 The [pilot feedback](../REACH-DEPTH-PILOT-01/Founder-Feedback.md) and [proposed identity gate](../REACH-DEPTH-PILOT-01/Proposed-Identity-Gate.md) capture the correction. The official methodology and frozen internal assessments remain unchanged.
+
+## Methodology adoption — December 16
+
+The Founder subsequently instructed making the updated methodology official. [Adoption.md](../REACH-DEPTH-PILOT-01/Adoption.md) links the canonical Creative Director Methodology v0.8 and aligned operating guidance. Earlier provisional descriptions above remain historical. This adoption does not reopen S or change H's approval.

@@ -1,6 +1,6 @@
-# Proposed identity-communication gate and stopping rule
+# Identity-communication gate and stopping rule — adopted proposal
 
-December 16, 2026 (America/Chicago) · Pilot refinement for discussion; not an adopted change to official methodology. The Founder's decision to shelve S is effective now.
+December 16, 2026 (America/Chicago) · **Founder-adopted.** This file preserves the discussed proposal; current operating requirements live in [Creative Director Methodology v0.8](../../../../company/Creative-Director-Methodology.md#identity-communication). [Adoption record](Adoption.md). S remains shelved.
 
 ## Why this is needed
 

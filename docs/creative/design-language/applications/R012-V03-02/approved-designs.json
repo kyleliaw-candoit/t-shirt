@@ -8,7 +8,7 @@
       "review_label": "H",
       "concept_id": "R-A-SHORT",
       "name": "I didn't need it / Missed find",
-      "status": "LOCKED \u2014 Founder-approved design for merchandising",
+      "status": "LOCKED — Founder-approved design for merchandising",
       "approval_scope": [
         "creative/aesthetic reference",
         "intended merchandising assortment"
@@ -71,10 +71,10 @@
       "concept_id": "N-F",
       "name": "Years attached",
       "artwork": "assets/S-initial.png",
-      "status": "SHELVED \u2014 Founder stopped the creative concept after pilot review",
+      "status": "SHELVED — Founder stopped the creative concept after pilot review",
       "artwork_role": "Historical single-bowl baseline",
       "current_pilot": "../REACH-DEPTH-PILOT-01/README.md",
-      "methodology_status": "Provisional pilot; not officially adopted",
+      "methodology_status": "Updated procedure officially adopted as Creative Director Methodology v0.8; S remains shelved",
       "decision_date": "2026-12-16",
       "failed_criterion": "Combined graphics and copy communicate vintage-goods/antiques/flea-market buyer identity too weakly",
       "founder_assessment": {

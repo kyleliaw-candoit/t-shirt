@@ -1,6 +1,6 @@
 # Visual methodology — review checkpoint
 
-**Later status:** PR #167 and the remaining #168/#169 stack are now merged into main; [receipt](../applications/R012-V03-02/Integration.md). The original checkpoint below is preserved as historical review evidence. The [two-concept application](../applications/R012-V03-02/README.md) is a separate review package awaiting Founder feedback.
+**Later status:** PR #167 and the remaining #168/#169 stack are now merged into main; [receipt](../applications/R012-V03-02/Integration.md). The original checkpoint below is preserved as historical review evidence. The [two-concept application](../applications/R012-V03-02/README.md) has received Founder feedback: H is approved for merchandising, while S is shelved after its object/identity pilot. On December 16 the Founder adopted the [audience and identity-gate update](../applications/REACH-DEPTH-PILOT-01/Adoption.md) as Creative Director Methodology v0.8. Visual recipe v0.3 remains unchanged.
 
 December 15, 2026 · PR #167 · Working v0.3 ready for documentation review
 

@@ -1,8 +1,8 @@
 # Two-concept audience identification pilot
 
-December 16, 2026 (America/Chicago) · **S SHELVED by Founder: weak buyer-identity communication. CAR: WRONG retained. Procedure remains provisional.** Official methodology is unchanged.
+December 16, 2026 (America/Chicago) · **S SHELVED by Founder: weak buyer-identity communication. CAR: WRONG retained. Updated procedure officially adopted as Creative Director Methodology v0.8.** [Adoption.md](Adoption.md) records the Founder's authorization and canonical guidance.
 
-**Latest feedback:** after reviewing the designs and selection reasoning, the Founder accepts the authenticity-depth and audience-breadth rationale but rejects S because the complete design conveys vintage-goods/antiques/flea-market buyer identity too weakly. Stop this creative concept and all S variants; do not generate more. The earlier category-representation insight still stands, but is insufficient for advancement. [Founder-Feedback.md](Founder-Feedback.md) preserves both checkpoints; [Proposed-Identity-Gate.md](Proposed-Identity-Gate.md) proposes explicit enforcement and a stopping rule.
+**Latest feedback:** after reviewing the designs and selection reasoning, the Founder accepts the authenticity-depth and audience-breadth rationale but rejects S because the complete design conveys vintage-goods/antiques/flea-market buyer identity too weakly. Stop this creative concept and all S variants; do not generate more. The earlier category-representation insight still stands, but is insufficient for advancement. [Founder-Feedback.md](Founder-Feedback.md) preserves both checkpoints; [Proposed-Identity-Gate.md](Proposed-Identity-Gate.md) preserves the proposal subsequently adopted in the [official methodology](../../../../company/Creative-Director-Methodology.md#identity-communication).
 
 The trial applies the proposed research → shared experience → implied wearer claim → targeted revision process to Design S and the previously approved CAR: WRONG Heritage design. The comparator was chosen because the Founder already identified it as a successful balance. This is a diagnostic application, not a blind or independent validation of method superiority.
 
@@ -36,11 +36,11 @@ CAR's exact approved master, footprint and position remain unchanged. The new bo
 3. **Keep-unchanged is a useful result.** CAR did not need generic imagery or less specific copy.
 4. **Best in the set is not sufficient.** S1 was relatively stronger yet failed an essential criterion. Enforce identity communication separately and allow zero advancing designs. After a bounded trial, shelve a concept whose best version still fails rather than continuing visual substitutions.
 
-The pilot exposed incomplete enforcement of the existing identity-connection requirement. It supports refining the provisional procedure, not declaring it validated. Two purposively chosen cases and no shopper sample do not establish reliability, causal improvement over the prior method, or sales potential.
+The pilot exposed incomplete enforcement of the existing identity-connection requirement. The Founder adopted the corrected procedure on December 16. Official operating status does not mean empirical validation. Two purposively chosen cases and no shopper sample do not establish reliability, causal improvement over the prior method, or sales potential.
 
 ## Review and continuation
 
-S is removed from the active creative and merchandising queue. Discuss the proposed identity gate and stop rule before adopting a methodology change; no additional S generation is part of that discussion. Preserve the original assessment as the judgment that this feedback corrects. Founder acceptance of audience breadth is a creative assessment, not measured market size.
+S is removed from the active creative and merchandising queue. Use the adopted audience/identity gate and stopping rule on future authorized concepts; no additional S generation is authorized. Preserve the original assessment as the judgment that this feedback corrects. Founder acceptance of audience breadth is a creative assessment, not measured market size.
 
 Use [Assessment.md](Assessment.md) for both concept evaluations and paper alternatives; [Evidence.md](Evidence.md) for source facts and limits; [Pilot-Brief.md](Pilot-Brief.md) for the pre-generation scope. Exact built-in prompts are in [generation-prompts.json](generation-prompts.json). [asset-manifest.json](asset-manifest.json) records source hashes and layout; [validation-results.json](validation-results.json) records checks.
 

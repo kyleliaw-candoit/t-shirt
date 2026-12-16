@@ -1,10 +1,10 @@
 ---
 title: Creative Director Methodology
 owner: Creative Director
-status: Proposed
-version: 0.7
-last_updated: 2026-12-15
-reviewed_by: Founder pending
+status: Approved working methodology
+version: 0.8
+last_updated: 2026-12-16
+reviewed_by: Founder
 ---
 
 # Creative Director Methodology
@@ -299,22 +299,37 @@ Every concept should answer:
 
 > **Why would this specific person want to wear this rather than merely agree with it?**
 
-## 7.1 Provisional Working Process — Every Identity Group
+<a id="71-provisional-working-process--every-identity-group"></a>
+
+## 7.1 Working Process — Every Identity Group
 
 After the recognizability ranking, use one workflow with two generation routes:
 
-> **Material analysis → recipe-based and free exploration → clarity and audience-connection check → separate appeal judgments → benchmark comparison.**
+> **Material analysis → recipe-based and free exploration → audience breadth, authenticity and identity gates → separate appeal judgments → select only passing candidates or shelve.**
 
-This is the working default for every intended identity group or target audience, not a guarantee of quality. It follows the Founder's October 19, 2026 review of the [R012 three-approach comparison](../creative/R012-Process-Comparison-Results-2026-10-19.md). That small, shared-author exercise produced material-dependent results; it did not establish a universally superior method. No recurring three-way experiment or fixed concept quota is required.
+This is the approved working default for every intended identity group or target audience, not a guarantee of quality. The December 16, 2026 adoption adds §7.2 and the explicit advancement and stopping rules in §10; the [adoption record](../creative/design-language/applications/REACH-DEPTH-PILOT-01/Adoption.md) preserves authorization and calibration. It follows the Founder's October 19, 2026 review of the [R012 three-approach comparison](../creative/R012-Process-Comparison-Results-2026-10-19.md). That small, shared-author exercise produced material-dependent results; it did not establish a universally superior method. No recurring three-way experiment or fixed concept quota is required.
 
 1. **Analyze the selected material before writing.** Record its source ID, specific experience or fact, intended audience, and recognition prerequisite. Identify useful expectations, contradictions, changes in decisions or feelings, or emotional significance. Preserve the details that make it distinctive. Distinguish source facts from interpretation and invented staging; do not turn a sequence into an unsupported causal claim. A warm observation need not be forced into a contradiction.
 2. **Explore two routes.** Deliberately try several fitting TRACE recipes and also develop ideas freely from the material without requiring a recipe match. Record which route produced a candidate. For recipe applications, name the recipe and verify its essential conditions; for free drafting, do not retrofit a recipe to justify the result. Recipe frequency informs exploration but does not override fit or quality. Stop when there is enough meaningful variety to select strong work, not after an arbitrary volume target.
 3. **Check clarity and audience connection before crediting cleverness.** Evaluate only the proposed copy and essential visual, without the research summary or an explanation of the joke. Ask: Can a new viewer understand the situation? **Is the connection to the intended identity group or target audience apparent from the copy and visual, without our explanation?** Does the surprise or emotional payoff survive without knowing the source story? The connection may come through recognizable behavior, objects, setting, language or shared experience; it need not explicitly name the group. Do not supply missing context on the concept's behalf or assume that an internal visual label makes that context visible.
 4. **Judge outcomes separately.** Evaluate humor, emotional appeal, and desire to wear the shirt as separate dimensions. Recognition is necessary context, not proof of any of these outcomes. State the intended response: a strong warm concept need not be funny, while a humor-led concept must do more than feel familiar or clever. Do not combine these judgments into a mechanical score.
-5. **Compare against the strongest existing concepts.** Use a benchmark with the same intended response, not a warmth score as a humor benchmark. Advance stronger candidates, rewrite promising but unclear executions, and hold or drop weak ones. A material group may produce no winner. Strong material does not rescue weak execution, and artwork should not conceal a weak premise.
+5. **Compare passing candidates against the strongest existing concepts.** Apply §7.2 and §10 before choosing a winner. Use a benchmark with the same intended response, not a warmth score as a humor benchmark. The strongest variant can still fail the advancement standard. Rank only candidates that clear the essential criteria; zero advancing designs is valid. Any further repair must meet §10.1's bounded-iteration rule. Strong material does not rescue weak execution, and artwork should not conceal a weak premise.
 6. **Calibrate judgment through review.** Record the Creative Director's assessment before Founder feedback when comparing judgment. Preserve original wording, ratings, reasons and first impressions; record revisions separately. Discuss whether differences concern comprehension, audience relevance, surprise, tone, emotional appeal, wearability, or use of the rating scale. Neither rater is assumed correct, and Founder preference is not customer validation. Carry useful lessons into subsequent selection and test whether they improve it.
 
 Keep the record concise: source and recognizable material, audience, specific tension or emotional significance, route/recipe if used, copy and essential visual, clarity concerns, separate appeal judgments, and benchmark disposition. Use the existing Founder checkpoints rather than introducing a new mandatory approval layer.
+
+## 7.2 Audience breadth, authenticity and the wearer claim
+
+Maximize credible reach within the approved audience while preserving a specific reason to identify and wear. A deliberately narrower assortment role can be valid; do not weaken the parent identity or redefine the audience to excuse a failed design.
+
+1. **Separate episode, shared experience and staging.** Record what the source actually reports, the transferable behavior or emotional truth, and the invented copy/visual details. An anecdote establishes plausibility, not prevalence. Use the existing material ranking and targeted independent corroboration when a decision needs it; multiple comments on one page are not independent sampling channels.
+2. **Name the intended audience and assortment role.** Identify the parent identity, relevant subgroup, settings and recognition prerequisites. Distinguish understanding someone else's story from identifying with it. Credible breadth is a creative research judgment with stated confidence, not a fabricated market-size percentage or proof of purchase demand.
+3. **Vary where specificity sits before generating artwork.** On paper, consider an object as an example, a shared behavior/scene, or copy carrying the insight with a supporting object. Preserve the revealing detail—the contradiction, ritual, mistake or emotional surprise. Remove incidental restrictions only when doing so strengthens identification without making the idea generic. These are options, not a mandatory number of variants.
+4. **Write the implied wearer claim.** Complete “Wearing this suggests that I…” and examine what history, interests or experience it asks the buyer to claim. Determine whether the object functions as an example, an identity symbol or a particular biography. Exact ownership of the pictured object, and a literal match to an expressive number, are not automatic prerequisites.
+5. **Check category representation and the complete expression.** An object may credibly represent a broader category: bowls can stand for nostalgic household goods. That does not by itself establish vintage-finder identity. The graphics and copy together must still pass §10's unaided identity gate. A familiar object, a true source story and a vintage visual voice are separate from successful buyer-identity communication.
+6. **Revise the weakest criterion deliberately.** Broaden a restrictive carrier, clarify an essential cue or deepen generic wording only where a concrete diagnosis supports the change. Recheck the whole shirt after execution. Do not force a broad flagship role on every product, add a cluttered collage merely to cover more objects, or continue substitutions after a concept has been shelved.
+
+Keep authenticity depth, plausible audience breadth, identity communication, intended response and desire to wear as separate judgments. A strong score in one cannot compensate for a failed essential criterion. Use existing review checkpoints; this creates no additional routine Founder approval layer.
 
 ---
 
@@ -411,13 +426,35 @@ Ask:
 
 Before recommending designs for MVV, evaluate them using qualitative judgment rather than a mechanical composite score.
 
-A design should normally clear all of these gates:
+A design may advance only after clearing the essential criteria appropriate to its intended response and stage. **Authenticity depth, credible audience breadth and identity communication each require a pass; none can compensate for failure in another.** Rank only eligible candidates. The best of a set is not automatically good enough, and zero advancing designs is a valid result.
 
 ## Recognition
 
-Would the intended customer understand why this is about them rather than merely about the category?
+Can the intended customer understand the situation and plausibly recognize its underlying experience or interest? Keep ease of comprehension separate from evidence of familiarity. Evaluate only the copy and essential visual, then recheck on the complete rendered shirt.
 
-Apply §7.1's clarity check to the copy and visual alone: is the situation understandable, and is the connection to the intended identity group or target audience apparent without our explanation? Recheck on the actual rendered shirt; an informative written visual direction is not proof that the resulting image communicates it.
+## Audience Breadth
+
+Is there a credible audience for this specific expression within its intended assortment role? Apply §7.2 and the existing source-based recognizability ranking. State the relevant subgroup, recognition prerequisites, evidence and uncertainty. A narrower role can pass; an unbounded generic audience or an unsupported claim of large demand cannot substitute for this judgment.
+
+## Identity Communication
+
+> **Without our explanation, do the graphics and copy clearly express the intended buyer's identity?**
+
+Apply this must-pass gate before generation to the proposed copy/essential visual, and after generation to the actual shirt at its intended viewing scale:
+
+- **Unaided reading:** what kind of person would a member of the intended audience think this shirt represents?
+- **Visible evidence:** which wording, object, action or relationship establishes the intended identity, and did that cue survive execution legibly?
+- **Alternative reading:** does the design principally communicate an adjacent identity or generic sentiment while leaving the intended connection weak?
+
+Overlap with adjacent audiences is acceptable; the failure is insufficient positive evidence of the intended identity. The research story, product description, brand name and our explanation cannot supply missing context. Literal category labels or standard icons are not required. A vintage-looking treatment alone does not establish a vintage shopper's identity.
+
+| Gate result | Disposition |
+|---|---|
+| **Pass** | The intended identity is apparent through meaningful cues in the complete shirt; eligible only if the other essential criteria also pass. |
+| **Weak / uncertain** | Do not advance. A targeted repair may be considered under §10.1 if a specific change credibly resolves the uncertainty. |
+| **Fail** | Reject the execution. If the strongest plausible version still fails after the planned small comparison, shelve the creative concept. |
+
+Attractive graphics, faithful voice application, authenticity and breadth do not offset a failed identity gate. Successful voice application can still be recorded separately in a diagnostic whose declared question is voice fidelity.
 
 ## Intended Response
 
@@ -433,7 +470,7 @@ Does the concept contain meaning beyond generic category merchandise?
 
 ## Authenticity
 
-Does it respect the identity's language, boundaries, and behavioral truth?
+Does it respect the identity's language, boundaries, and behavioral truth, and preserve enough specific meaning to avoid a generic category slogan? Source authenticity and wearer identification are separate: a true anecdote can still make an unsuitable or overly particular shirt claim.
 
 ## Brand Integrity
 
@@ -448,6 +485,16 @@ Can it plausibly become a real POD product without destroying the concept?
 If it materially outperforms or underperforms another concept, would the difference teach us something useful?
 
 Reject concepts that are merely competent but interchangeable.
+
+## 10.1 Bounded iteration and shelving
+
+Set a small, purposeful comparison scope before generation, tied to the decision being resolved. Before any additional generation, name the failed criterion, the specific repair and why it could work. A further targeted repair can be justified by a credible hypothesis within the available effort; another object, style or voice merely being available is insufficient.
+
+**When the strongest available execution still fails an essential criterion after the planned small comparison, and remaining ideas amount to visual substitutions without a credible solution, shelve the creative concept.** Remove it from the active design, production-preparation and merchandising queue. Preserve its variants, the failed criterion, the original assessment and subsequent feedback. An explicit Founder stop instruction takes precedence; do not automatically reopen it.
+
+Name the level being stopped. Shelving one concept does not reject its research material, creative territory or audience. Record **SHELVED — creative concept**, the reason and scope, rather than disguising it as another pending visual revision.
+
+**December 16 calibration:** the Founder accepted Design S's authenticity-depth/breadth rationale and visual quality, but found its complete expression too weak at conveying vintage-goods/antiques/flea-market identity. The strongest nesting-set variant therefore did not advance; S/N-F and all S variants were shelved. Approved CAR: WRONG was retained unchanged. [Pilot feedback and preserved initial judgment](../creative/design-language/applications/REACH-DEPTH-PILOT-01/Founder-Feedback.md).
 
 ---
 
@@ -545,7 +592,7 @@ Use the MVV decision vocabulary:
 - **Hold** — plausible but not the best current use of resources,
 - **Retire** — stop investing in the specifically named Design / Execution or Creative Territory hypothesis.
 
-Retirement must name the level being retired.
+Retirement must name the level being retired. For a pre-MVV creative concept that fails the advancement criteria after bounded exploration, use the shelving record in §10.1. Do not portray a creative-screening stop as a customer-market result.
 
 Do not say “the niche failed” when the evidence only supports “this execution failed.”
 
@@ -608,7 +655,7 @@ If recurring execution exposes a problem, document the problem first and then ad
 
 # 17. Methodology Evolution
 
-Version 0.1 is intentionally minimal.
+The methodology began with a deliberately minimal v0.1. **Version 0.8 was approved by the Founder on December 16, 2026** after the S/CAR pilot and identity-gate correction. It adopts the audience-breadth/authenticity/wearer-claim procedure, category-representation distinction, explicit identity gate and bounded-iteration stopping rule. [Adoption record](../creative/design-language/applications/REACH-DEPTH-PILOT-01/Adoption.md). This changes operating requirements, not the evidentiary claim: repeatability and market outcomes remain unproven. The separate visual recipe methodology remains v0.3.
 
 The company should improve this methodology through actual Creative Director execution and market evidence rather than attempting to perfect it in advance.
 
