@@ -1,8 +1,8 @@
-# Founder feedback — H approved; S object-selection pilot
+# Founder feedback — H approved; S shelved
 
 December 16, 2026 (America/Chicago) · R012-V03-02
 
-**Current continuation:** H's approval below remains unchanged. Subsequent S feedback and the authorized two-concept pilot are appended at the end; the original H approval checkpoint is preserved as history.
+**Current continuation:** H's approval below remains unchanged. The Founder subsequently shelved S at concept level after the object-selection pilot, because the complete design communicates the intended buyer identity too weakly. All preceding checkpoints below remain historical; the final section governs current S status.
 
 ## Founder decision
 
@@ -41,3 +41,11 @@ The Founder accepted bowls if research supports the choice, requested a nesting 
 The [two-concept pilot](../REACH-DEPTH-PILOT-01/README.md) applies that procedure to S and the approved CAR: WRONG Heritage round05 v2. Two replacement illustrations were generated; the same original caption/rule was retained. The assistant, applying Creative Director and Brand Manager lenses, selects **S1 nesting bowls** for S's household-nostalgia role and retains CAR unchanged. These are delegated creative judgments; no new Founder responses to the generated variants, customer-demand evidence or general method validation are invented.
 
 S-initial.png remains the historical baseline. The selected pilot revision is [S1-artwork.png](../REACH-DEPTH-PILOT-01/assets/S1-artwork.png); see the [shirt comparison](../REACH-DEPTH-PILOT-01/assets/S-shirt-comparison.png). The sewing-machine candidate remains available as a more targeted alternative. Official methodology is unchanged, and the pilot's results remain for discussion. H remains approved for merchandising; production preparation remains separate.
+
+## Final pilot review — S shelved
+
+The Founder reviewed the rendered designs and selection reasoning. They accept the authenticity-depth and audience-breadth rationale, and explicitly say the visual design is not bad, but find S too weak at establishing vintage-goods/antiques/flea-market buyer identity. They direct shelving this creative concept rather than further visual iteration.
+
+**Current status: S / N-F is SHELVED, including the single-bowl, nesting-set and sewing-machine variants.** No S version advances to production or merchandising, and no further variants are queued. S1 remains the historical best-of-set choice, not an approved advancing design. H's approval is unchanged.
+
+The [pilot feedback](../REACH-DEPTH-PILOT-01/Founder-Feedback.md) and [proposed identity gate](../REACH-DEPTH-PILOT-01/Proposed-Identity-Gate.md) capture the correction. The official methodology and frozen internal assessments remain unchanged.

@@ -64,17 +64,28 @@
       "preservation_rule": "Keep this exact approved aesthetic reference unchanged; retain production derivatives as separate versions."
     }
   ],
-  "pending_review": [
+  "pending_review": [],
+  "shelved_designs": [
     {
       "review_label": "S",
       "concept_id": "N-F",
       "name": "Years attached",
       "artwork": "assets/S-initial.png",
-      "status": "Original visual execution endorsed; nesting-set pilot selected under delegated creative judgment; no new Founder artwork review inferred",
+      "status": "SHELVED \u2014 Founder stopped the creative concept after pilot review",
       "artwork_role": "Historical single-bowl baseline",
       "current_pilot": "../REACH-DEPTH-PILOT-01/README.md",
-      "selected_pilot_revision": "../REACH-DEPTH-PILOT-01/assets/S1-artwork.png",
-      "methodology_status": "Provisional pilot; not officially adopted"
+      "methodology_status": "Provisional pilot; not officially adopted",
+      "decision_date": "2026-12-16",
+      "failed_criterion": "Combined graphics and copy communicate vintage-goods/antiques/flea-market buyer identity too weakly",
+      "founder_assessment": {
+        "authenticity_depth": "pass",
+        "audience_breadth": "pass in creative assessment; not measured market size",
+        "visual_execution": "not the reason for shelving",
+        "identity_communication": "fail"
+      },
+      "stop_scope": "Concept N-F and all S0/S1/S2 variants; no further generation, production preparation or merchandising work",
+      "decision_record": "../REACH-DEPTH-PILOT-01/Founder-Feedback.md",
+      "historical_best_variant": "../REACH-DEPTH-PILOT-01/assets/S1-artwork.png"
     }
   ]
 }

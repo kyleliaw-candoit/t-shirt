@@ -1,8 +1,8 @@
 # Two-concept audience identification pilot
 
-December 16, 2026 (America/Chicago) · **Provisional procedure; completed internal pilot; Founder accepts the category-representation rationale for bowls.** Official methodology is unchanged.
+December 16, 2026 (America/Chicago) · **S SHELVED by Founder: weak buyer-identity communication. CAR: WRONG retained. Procedure remains provisional.** Official methodology is unchanged.
 
-**Latest feedback:** the Founder agrees that bowls can represent nostalgic household-goods shoppers, rather than requiring identification as a bowl-set shopper, and says vintage bowls can pass the balance check from that perspective. [Founder-Feedback.md](Founder-Feedback.md) records the scope of that endorsement separately from the pre-feedback assessment.
+**Latest feedback:** after reviewing the designs and selection reasoning, the Founder accepts the authenticity-depth and audience-breadth rationale but rejects S because the complete design conveys vintage-goods/antiques/flea-market buyer identity too weakly. Stop this creative concept and all S variants; do not generate more. The earlier category-representation insight still stands, but is insufficient for advancement. [Founder-Feedback.md](Founder-Feedback.md) preserves both checkpoints; [Proposed-Identity-Gate.md](Proposed-Identity-Gate.md) proposes explicit enforcement and a stopping rule.
 
 The trial applies the proposed research → shared experience → implied wearer claim → targeted revision process to Design S and the previously approved CAR: WRONG Heritage design. The comparator was chosen because the Founder already identified it as a successful balance. This is a diagnostic application, not a blind or independent validation of method superiority.
 
@@ -10,10 +10,10 @@ The trial applies the proposed research → shared experience → implied wearer
 
 | Concept | Creative Director decision | Brand Manager assessment |
 |---|---|---|
-| **S — new acquisition, old attachment** | Select **S1, nesting bowls**, as the revised direction from this object comparison. Keep the original copy for this pilot. Preserve S0 as the baseline and S2 as a viable targeted alternative. | Position it for nostalgic household-goods finders. A sewing machine makes vintage recognition easier but introduces a stronger sewing-specific identity. No evidence establishes which has the larger buying audience. |
+| **S — new acquisition, old attachment** | **SHELVED at concept level.** S1 was the strongest internal variant, but no S version advances. All artwork is historical evidence. | Founder accepts the depth/breadth reasoning but finds the intended vintage/antiques/flea-market buyer identity too weak. A narrower household-nostalgia role cannot substitute for that missing connection. |
 | **CAR: WRONG — approved Heritage round05 v2** | **Keep unchanged.** The object/car relationship already makes the behavior concrete; proposed broadening loses useful information. | A cabinet acts as an example of a transport problem across bulky purchases. This can reach several shopping settings, but it is not universal to all vintage hunters. |
 
-These are creative/brand judgments by one assistant applying both lenses, not independent reviewer or shopper responses. The Founder delegated the object-selection judgment. S1 is the selected pilot revision; that selection does not invent Founder review of the new artwork or certify production readiness. H's approval and CAR's approved master remain intact.
+The frozen internal assessment applied both Creative Director and Brand Manager lenses through one assistant, not independent reviewers. The Founder's subsequent review supersedes the recommendation to advance S1. It does not criticize the visual quality or reject the underlying audience. H's approval and CAR's approved master remain intact.
 
 ## Design S
 
@@ -33,13 +33,14 @@ CAR's exact approved master, footprint and position remain unchanged. The new bo
 
 1. **Inspect what specificity asks the wearer to claim.** An object can be an example, an identity symbol, or a particular personal-history claim. Do not automatically require ownership of the pictured object or a literal match to an expressive number.
 2. **Name the intended portion of the audience.** A specific, emotionally convincing product can serve a narrower assortment role. Broadening must preserve the reason someone would wear it.
-3. **Keep-unchanged is a useful result.** CAR did not need generic imagery or less specific copy. S benefited from a more concrete household cue, but that does not establish greater market reach.
+3. **Keep-unchanged is a useful result.** CAR did not need generic imagery or less specific copy.
+4. **Best in the set is not sufficient.** S1 was relatively stronger yet failed an essential criterion. Enforce identity communication separately and allow zero advancing designs. After a bounded trial, shelve a concept whose best version still fails rather than continuing visual substitutions.
 
-This supports the procedure's usefulness as an internal diagnostic. Two purposively chosen cases, known prior feedback, and no shopper sample cannot establish reliability, causal improvement over the prior method, or sales potential. Leave the procedure provisional until the Founder reviews the result.
+The pilot exposed incomplete enforcement of the existing identity-connection requirement. It supports refining the provisional procedure, not declaring it validated. Two purposively chosen cases and no shopper sample do not establish reliability, causal improvement over the prior method, or sales potential.
 
 ## Review and continuation
 
-The most useful calibration is whether S1 reads as a shared household-memory experience or a very particular owner's story. Also assess whether the distinction between S's narrower nostalgia role and CAR's broader transport role is useful for our assortment decisions. Personal preference is relevant to this concept-identification review, but it is not evidence of population demand or a new voice-fidelity test.
+S is removed from the active creative and merchandising queue. Discuss the proposed identity gate and stop rule before adopting a methodology change; no additional S generation is part of that discussion. Preserve the original assessment as the judgment that this feedback corrects. Founder acceptance of audience breadth is a creative assessment, not measured market size.
 
 Use [Assessment.md](Assessment.md) for both concept evaluations and paper alternatives; [Evidence.md](Evidence.md) for source facts and limits; [Pilot-Brief.md](Pilot-Brief.md) for the pre-generation scope. Exact built-in prompts are in [generation-prompts.json](generation-prompts.json). [asset-manifest.json](asset-manifest.json) records source hashes and layout; [validation-results.json](validation-results.json) records checks.
 
