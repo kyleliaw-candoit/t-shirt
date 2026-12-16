@@ -4,6 +4,10 @@ Creative Director · October 20, 2026 · Analysis of the collection merged in PR
 
 The 220 retained images have been visually compared. This pass proposes **eight fuzzy families**, preserves their boundary examples, and tests two contrasting families on **CAR: WRONG.** These are executable working interpretations, not validated sales formulas or a complete taxonomy of T-shirt aesthetics.
 
+## December 15 reanalysis overlay
+
+The [24-design Visual Voice pilot](../pilot-02-voice/README.md) adds more specific execution directions and proposes two retrieval corrections (BEE-001 and SLOTH-014). Use its [current methodology](../Visual-Recipe-Methodology.md) for new work. The October family cards, counts and classifications below remain unchanged as historical evidence; the other 196 references have not been reanalyzed.
+
 ## Start here
 
 1. [Family cards](#family-cards): full shirt references, annotated crops, palette roles, labeled approximate measurements, independent neutral reconstructions and application guidance.

@@ -1,0 +1,130 @@
+{
+  "experiment": "VOICE-CAPTURE-02",
+  "status": "methods and frozen assessment disclosed; follow-up visual cues and capture/application/evaluation diagnosis recorded",
+  "protocol_commit": "c92167d04021f4ac73dd1768ceff4f837497b2bf",
+  "conditions": 4,
+  "references": 2,
+  "family": "DLF-006 framed illustrated artifact",
+  "concept": "N-A PRICE: $2 / sentimental value",
+  "tool": "built-in imagegen; image-conditioned edit/adaptation; transparent_background=true",
+  "backend_model": "not exposed",
+  "seed": "not exposed",
+  "calls": {
+    "A": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "A",
+      "started_at": "2026-12-15T17:30:16.304Z",
+      "finished_at": "2026-12-15T17:32:36.080Z",
+      "elapsed_seconds": 139.776,
+      "attempt": 1
+    },
+    "B": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "B",
+      "started_at": "2026-12-15T17:30:16.304Z",
+      "finished_at": "2026-12-15T17:31:55.083Z",
+      "elapsed_seconds": 98.779,
+      "attempt": 1
+    },
+    "C": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "C",
+      "started_at": "2026-12-15T17:30:16.304Z",
+      "finished_at": "2026-12-15T17:31:22.054Z",
+      "elapsed_seconds": 65.75,
+      "attempt": 1
+    },
+    "D": {
+      "initials": 1,
+      "repairs": 0,
+      "discarded": 0,
+      "label": "D",
+      "started_at": "2026-12-15T17:30:16.304Z",
+      "finished_at": "2026-12-15T17:30:50.544Z",
+      "elapsed_seconds": 34.24,
+      "attempt": 1
+    }
+  },
+  "capture_word_budget": 350,
+  "preparation_time": "not measured",
+  "monetary_cost": "not exposed",
+  "common_width_in": 8.25,
+  "other_width_inspected_in": 9.5,
+  "method_and_target_mapping": {
+    "A": {
+      "method": "archived",
+      "reference": "R1",
+      "capture": "C4"
+    },
+    "B": {
+      "method": "archived",
+      "reference": "R2",
+      "capture": "C3"
+    },
+    "C": {
+      "method": "revised",
+      "reference": "R1",
+      "capture": "C1"
+    },
+    "D": {
+      "method": "revised",
+      "reference": "R2",
+      "capture": "C2"
+    }
+  },
+  "initial_assessment": "exact original plaintext disclosed in disclosed-evaluation.json; sealed record unchanged",
+  "production_status": "aesthetic experiment only; approved artwork unchanged",
+  "founder_feedback": {
+    "voice_best_matches": {
+      "R1": "D",
+      "R2": "A"
+    },
+    "reference_labels_confirmed": true,
+    "voice_choice_reasons": {
+      "received_after_method_disclosure": true,
+      "R1": {
+        "explicit_comparison": [
+          "D",
+          "C"
+        ],
+        "reasons": [
+          "D is simpler and less visually busy than C, closer to the rudimentary simplicity of LE BOOP.",
+          "D keeps floral decoration around the main image; C lets it extend more freely into the scene."
+        ]
+      },
+      "R2": {
+        "explicit_comparison": [
+          "A",
+          "C"
+        ],
+        "reasons": [
+          "A has stronger contrast, resembling THE OVERTHINKER.",
+          "C has slightly too much shadow/texture effect relative to THE OVERTHINKER."
+        ]
+      },
+      "limits": "Do not infer a complete ranking or reasons for A versus B/D from these comparisons."
+    },
+    "personal_preference": "A or B for price-first setup; A over B for simpler graphics",
+    "personal_preference_role": "excluded from voice-capture methodology verdict",
+    "record": "Founder-Feedback.md"
+  },
+  "interpretation": "best matches cross assigned source targets; no demonstrated superiority; no absolute failure rating inferred from ranking alone",
+  "next_step": "If further application work is commissioned, predeclare a targeted C/R1 repair and fidelity checks; no further generation performed.",
+  "diagnosis": {
+    "capture_gaps": [
+      "R1 simplicity and relatively unmodeled drawing are under-specified in both captures.",
+      "Revised R1 does not explicitly preserve perimeter ornament containment."
+    ],
+    "application_gap": "C departs from its explicit calm flat muted fills instruction.",
+    "evaluation_gap": "The initial assessment recognized modeled rendering but underweighted it and intrusive ornament when preferring C for text/image hierarchy.",
+    "R2_contrast": "Already substantially present in both R2 captures; A-versus-C feedback does not isolate adherence by B or D.",
+    "record": "Cue-Diagnosis.md",
+    "status": "post-feedback diagnosis and proposed source-specific refinement; not a proven causal attribution or method improvement"
+  }
+}

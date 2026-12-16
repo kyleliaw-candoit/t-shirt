@@ -1,0 +1,434 @@
+[
+  {
+    "id": "DLS-BEE-001",
+    "source_image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-001-0.jpg",
+    "source_sha256": "06c081bc439bdeaceda72d920774ecefcf919c11f021546df07ccf7543a59a44",
+    "source_size": [
+      1000,
+      1500
+    ],
+    "crop_xyxy": [
+      340,
+      790,
+      800,
+      1040
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-01.jpg",
+    "annotation": "Broad soft serifs, open counters"
+  },
+  {
+    "id": "DLS-BEE-002",
+    "source_image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-002-0.jpg",
+    "source_sha256": "d839324f23f2ddc058bdfa401d893de18213bea978942c25cec934f9ebd8fa57",
+    "source_size": [
+      1000,
+      1500
+    ],
+    "crop_xyxy": [
+      200,
+      780,
+      900,
+      1030
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-01.jpg",
+    "annotation": "Tall narrow capitals, restrained header"
+  },
+  {
+    "id": "DLS-ZZ-024",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-024.jpg",
+    "source_sha256": "dc6ab6bc268e911ace8cac5d842398822a1b5b5fdbe40a713fd29cf6764a19f4",
+    "source_size": [
+      494,
+      494
+    ],
+    "crop_xyxy": [
+      155,
+      125,
+      330,
+      320
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-01.jpg",
+    "annotation": "Hard bands, extreme type-size contrast"
+  },
+  {
+    "id": "DLS-RB-005",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-005.jpg",
+    "source_sha256": "083364836969f53eec7d668e7a9deb159221db32f8639a222c93f0292d035a1f",
+    "source_size": [
+      600,
+      600
+    ],
+    "crop_xyxy": [
+      190,
+      180,
+      435,
+      330
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-01.jpg",
+    "annotation": "Fine serif caption, separated silhouettes"
+  },
+  {
+    "id": "DLS-ETSY-010",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-010.jpg",
+    "source_sha256": "869e48975c5629e6f197e58d934d0facdcc8c3ed0737413cbd74bd394676929d",
+    "source_size": [
+      794,
+      783
+    ],
+    "crop_xyxy": [
+      300,
+      120,
+      570,
+      390
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-02.jpg",
+    "annotation": "Hatched drawing, small off-axis caption"
+  },
+  {
+    "id": "DLS-ETSY-024",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-024.jpg",
+    "source_sha256": "bd44dd7872d0a20fce57bf6d63086e927d176b543ee986482303c541864f50c9",
+    "source_size": [
+      794,
+      794
+    ],
+    "crop_xyxy": [
+      220,
+      330,
+      610,
+      715
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-02.jpg",
+    "annotation": "Rough fill, irregular thin caption"
+  },
+  {
+    "id": "DLS-HISTOREE-011",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-HISTOREE-011.jpg",
+    "source_sha256": "d44192ce534d50bda0d3d493ca40022b5eb87a2f900c9ae5dc5f1cb3d24e703a",
+    "source_size": [
+      1000,
+      1000
+    ],
+    "crop_xyxy": [
+      285,
+      240,
+      735,
+      575
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-02.jpg",
+    "annotation": "Arched title, technical hero, orderly footer"
+  },
+  {
+    "id": "DLS-ETSY-022",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-022.jpg",
+    "source_sha256": "75b4a0c63dcf8360772a85eb5c157a5fa3d936d9ca57b932b3e859035b45a30d",
+    "source_size": [
+      794,
+      596
+    ],
+    "crop_xyxy": [
+      230,
+      145,
+      580,
+      515
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-02.jpg",
+    "annotation": "Engraved marks, lively pose, warm/cool split"
+  },
+  {
+    "id": "DLS-ZZ-040",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-040.jpg",
+    "source_sha256": "3fe9e334da60ca0b8b849b9c1cf32448d646f76906d33fae508c281082af8e5b",
+    "source_size": [
+      494,
+      494
+    ],
+    "crop_xyxy": [
+      155,
+      160,
+      330,
+      345
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-03.jpg",
+    "annotation": "Fine stems, airy curved motto, script"
+  },
+  {
+    "id": "DLS-SNORG-002",
+    "source_image": "docs/creative/design-language/sourcing/discovery-28/assets/DLS-SNORG-002-0.jpg",
+    "source_sha256": "dd6f663193ca49d8eb21061253ac37e1803a79cb4e08394f2203f7588b021c1a",
+    "source_size": [
+      1000,
+      1000
+    ],
+    "crop_xyxy": [
+      325,
+      235,
+      675,
+      575
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-03.jpg",
+    "annotation": "Rounded figures, repeated poses, soft contrast"
+  },
+  {
+    "id": "DLS-SLOTH-013",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-013.jpg",
+    "source_sha256": "662be4df483078a74359d8d2505ac55e0228360bf3182a18b48018808bb6280b",
+    "source_size": [
+      1000,
+      1000
+    ],
+    "crop_xyxy": [
+      220,
+      200,
+      790,
+      705
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-03.jpg",
+    "annotation": "Storybook outlines, serif title, offset grouping"
+  },
+  {
+    "id": "DLS-ETSY-025",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-025.jpg",
+    "source_sha256": "594012a58e13679f13d0d4f632be2bf2fd6dd847a3eda1e7a6b2594c3f1195e6",
+    "source_size": [
+      794,
+      794
+    ],
+    "crop_xyxy": [
+      205,
+      160,
+      685,
+      705
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-03.jpg",
+    "annotation": "Irregular letter mass, thin object lines"
+  },
+  {
+    "id": "DLS-BEE-003",
+    "source_image": "docs/creative/design-language/sourcing/initial-eight/assets/DLS-BEE-003-0.jpg",
+    "source_sha256": "1e9d170e6027f52c5267a8eb52774310b28ddb818e7f59cbce802e887e5ac3cd",
+    "source_size": [
+      1000,
+      1500
+    ],
+    "crop_xyxy": [
+      380,
+      570,
+      730,
+      795
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-04.jpg",
+    "annotation": "Soft nested mixed-case lettering"
+  },
+  {
+    "id": "DLS-BEE-007",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-007.jpg",
+    "source_sha256": "364f07f2f2fc7210672d4fccc46f93808adab007fb1fa416fbf0bf48b607cff7",
+    "source_size": [
+      1000,
+      1500
+    ],
+    "crop_xyxy": [
+      140,
+      380,
+      860,
+      850
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-04.jpg",
+    "annotation": "High-contrast capitals with curled terminals"
+  },
+  {
+    "id": "DLS-ETSY-016",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-016.jpg",
+    "source_sha256": "b634b7f1494903c47fcf455500747ce0b2b4ef1f7d512276be6ebf96baaddd1c",
+    "source_size": [
+      794,
+      794
+    ],
+    "crop_xyxy": [
+      195,
+      280,
+      605,
+      715
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-04.jpg",
+    "annotation": "Decorative border, flat color, narrative gesture"
+  },
+  {
+    "id": "DLS-ZZ-029",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-029.jpg",
+    "source_sha256": "331d6025821f49eff478d884635333f8c556d86f2cc4dab8e5ca93db683e9a84",
+    "source_size": [
+      494,
+      494
+    ],
+    "crop_xyxy": [
+      158,
+      133,
+      351,
+      435
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-04.jpg",
+    "annotation": "Reversed linework, tall card, stark contrast"
+  },
+  {
+    "id": "DLS-LIG-010",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-010.jpg",
+    "source_sha256": "daf3944c49ea04a149fe12bb4ec7296513456faf4b9da7adfb313bf6fbd5b68d",
+    "source_size": [
+      2048,
+      2048
+    ],
+    "crop_xyxy": [
+      650,
+      400,
+      1370,
+      1080
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-05.jpg",
+    "annotation": "Informal outlined scene, cool color blocks"
+  },
+  {
+    "id": "DLS-SLOTH-014",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SLOTH-014.jpg",
+    "source_sha256": "114d470b4da68973ffc1ca0429acdc249a30047bc6b61fdd5f53dd08241ae403",
+    "source_size": [
+      1000,
+      1000
+    ],
+    "crop_xyxy": [
+      180,
+      150,
+      800,
+      620
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-05.jpg",
+    "annotation": "Flat silhouette integrated into word line"
+  },
+  {
+    "id": "DLS-BEE-005",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-BEE-005.jpg",
+    "source_sha256": "c48a63e53cf4d9ff529f7515aa8a871324bc183320dd7e8eeb9cf68161a6acd6",
+    "source_size": [
+      1000,
+      1500
+    ],
+    "crop_xyxy": [
+      480,
+      600,
+      800,
+      850
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-05.jpg",
+    "annotation": "Small chest script; embroidery seller-listed"
+  },
+  {
+    "id": "DLS-ZZ-034",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ZZ-034.jpg",
+    "source_sha256": "6841108e73ed215ada1ee0f247ee5a016cc2b987054fb43afc28b1fc975fdb61",
+    "source_size": [
+      494,
+      494
+    ],
+    "crop_xyxy": [
+      105,
+      165,
+      395,
+      235
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-05.jpg",
+    "annotation": "Wide shallow script; physical size unknown"
+  },
+  {
+    "id": "DLS-SNORG-010",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-SNORG-010.jpg",
+    "source_sha256": "e70e10f4aa9b312c81392402df6c98a9dc9f9d2613fcc0c6e33950bd73acd274",
+    "source_size": [
+      1000,
+      1000
+    ],
+    "crop_xyxy": [
+      340,
+      220,
+      680,
+      700
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-06.jpg",
+    "annotation": "Repeated panels make a timed sequence"
+  },
+  {
+    "id": "DLS-ETSY-019",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-ETSY-019.jpg",
+    "source_sha256": "dee97288318fe4f9c57c282248df6fc9c58593d45d383ef2af959066f3c9d668",
+    "source_size": [
+      794,
+      686
+    ],
+    "crop_xyxy": [
+      105,
+      320,
+      780,
+      575
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-06.jpg",
+    "annotation": "Low procession; action carries character"
+  },
+  {
+    "id": "DLS-RB-028",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-RB-028.jpg",
+    "source_sha256": "df73e30272ac16ce793e4d99933a10d8fb062dc61628ee28fdfb9c2bd5734b5c",
+    "source_size": [
+      600,
+      600
+    ],
+    "crop_xyxy": [
+      175,
+      150,
+      400,
+      450
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-06.jpg",
+    "annotation": "Fine ornament; open curling contours"
+  },
+  {
+    "id": "DLS-LIG-011",
+    "source_image": "docs/creative/design-language/sourcing/expanded-scan/images/DLS-LIG-011.jpg",
+    "source_sha256": "40d9c67171fa5a130cd2a1c622495d37d0bce5aecd6365b76edd48b55529805c",
+    "source_size": [
+      2048,
+      2048
+    ],
+    "crop_xyxy": [
+      630,
+      470,
+      1450,
+      1320
+    ],
+    "max_display_enlargement": 2,
+    "sheet": "assets/detail-06.jpg",
+    "annotation": "Bold silhouette containing floral pattern"
+  }
+]

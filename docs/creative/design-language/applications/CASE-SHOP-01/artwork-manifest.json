@@ -1,0 +1,24 @@
+[
+  {
+    "label": "A",
+    "started": "2026-12-15T20:11:53.648Z",
+    "finished": "2026-12-15T20:12:18.292Z",
+    "reference": "/workspace/scratch/df2632c891d3/review/docs/creative/design-language/sourcing/case-shop-24/images/DLS-CS-001.png",
+    "technical_retry": "Corrected reference extension; preceding call produced no image.",
+    "output_path": "/workspace/scratch/df2632c891d3/generated_images/exec-785dd994-794e-476f-93ef-2d12e743b959.png",
+    "artwork": "assets/A-initial.png",
+    "sha256": "f3ac8729f0a57a649e3e9a3efe36aada6042890442451b42e8c6e55fd0b40bee",
+    "garment": "Ivory"
+  },
+  {
+    "label": "B",
+    "started": "2026-12-15T20:10:39.494Z",
+    "finished": "2026-12-15T20:11:22.901Z",
+    "reference": "/workspace/scratch/df2632c891d3/review/docs/creative/design-language/sourcing/case-shop-24/images/DLS-CS-016.jpg",
+    "technical_retry": null,
+    "output_path": "/workspace/scratch/df2632c891d3/generated_images/exec-f5240793-b014-4d67-a374-930ecd9ee6f9.png",
+    "artwork": "assets/B-initial.png",
+    "sha256": "a8d583fe6dcd39c39d280495b64bd5f55008d62e055d5547e5fcabd2094bd47b",
+    "garment": "Pepper"
+  }
+]
