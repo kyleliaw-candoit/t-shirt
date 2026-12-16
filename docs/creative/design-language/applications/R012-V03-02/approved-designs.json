@@ -8,7 +8,7 @@
       "review_label": "H",
       "concept_id": "R-A-SHORT",
       "name": "I didn't need it / Missed find",
-      "status": "LOCKED — Founder-approved design for merchandising",
+      "status": "LOCKED \u2014 Founder-approved design for merchandising",
       "approval_scope": [
         "creative/aesthetic reference",
         "intended merchandising assortment"
@@ -70,7 +70,11 @@
       "concept_id": "N-F",
       "name": "Years attached",
       "artwork": "assets/S-initial.png",
-      "status": "Pending Founder review; no approval or rejection"
+      "status": "Original visual execution endorsed; nesting-set pilot selected under delegated creative judgment; no new Founder artwork review inferred",
+      "artwork_role": "Historical single-bowl baseline",
+      "current_pilot": "../REACH-DEPTH-PILOT-01/README.md",
+      "selected_pilot_revision": "../REACH-DEPTH-PILOT-01/assets/S1-artwork.png",
+      "methodology_status": "Provisional pilot; not officially adopted"
     }
   ]
 }

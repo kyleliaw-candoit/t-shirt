@@ -1,6 +1,8 @@
-# Founder feedback — H approved; S pending
+# Founder feedback — H approved; S object-selection pilot
 
 December 16, 2026 (America/Chicago) · R012-V03-02
+
+**Current continuation:** H's approval below remains unchanged. Subsequent S feedback and the authorized two-concept pilot are appended at the end; the original H approval checkpoint is preserved as history.
 
 ## Founder decision
 
@@ -29,3 +31,13 @@ Preserve the [frozen selection record](Selection-Record.md), [initial assessment
 H's presented configuration is Comfort Colors 1717 / Ivory, 8.25 × 11.077 visible inches, top 2 inches from the historical print-area origin. The aesthetic is locked. Production preparation must preserve it, improve the approximately 112.5-PPI native detail and ink/alpha behavior, and verify the exact final file in Printful before release. Record any visibly changed production derivative separately.
 
 The Founder will review S next. No further S generation or change was made as part of this approval-recording task. Both artwork and on-shirt views remain the standard review presentation.
+
+## Subsequent S review and methodology pilot — December 16
+
+The Founder endorsed the bowl design's voice preservation and execution of its recipe, composition and visual treatment, while questioning whether a used bowl communicates immediately enough. The message called it H, but its bowl discussion and subsequent explicit Design S requests identify the subject as S. This is positive visual-execution feedback, not a merchandising approval inferred from the label.
+
+The Founder accepted bowls if research supports the choice, requested a nesting set and a vintage sewing machine as candidates, and delegated the eventual creative choice. They also identified a broader issue: an authentic anecdote can imply an overly particular wearer biography. They proposed CAR: WRONG as a successful balance of behavioral specificity and reach, then authorized trying the proposed procedure on S and one previously approved concept before making it official.
+
+The [two-concept pilot](../REACH-DEPTH-PILOT-01/README.md) applies that procedure to S and the approved CAR: WRONG Heritage round05 v2. Two replacement illustrations were generated; the same original caption/rule was retained. The assistant, applying Creative Director and Brand Manager lenses, selects **S1 nesting bowls** for S's household-nostalgia role and retains CAR unchanged. These are delegated creative judgments; no new Founder responses to the generated variants, customer-demand evidence or general method validation are invented.
+
+S-initial.png remains the historical baseline. The selected pilot revision is [S1-artwork.png](../REACH-DEPTH-PILOT-01/assets/S1-artwork.png); see the [shirt comparison](../REACH-DEPTH-PILOT-01/assets/S-shirt-comparison.png). The sewing-machine candidate remains available as a more targeted alternative. Official methodology is unchanged, and the pilot's results remain for discussion. H remains approved for merchandising; production preparation remains separate.
