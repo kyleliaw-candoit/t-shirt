@@ -2,6 +2,8 @@
 
 Completed for Founder review on December 16, 2026. Follow-up to [the first 60 teaching cases](../TASTE-60-01/README.md). Nine additional cases bring the teaching total to 69. The larger 196-design archive upgrade and 240–300-shirt extraction remain **PAUSED**.
 
+**Founder review received:** the Founder prefers all three new designs, slightly for T-E, and explains H's effective lamp → large claim → smaller reversal sequence. [Feedback and subsequent reassessment](Founder-Feedback.md) preserve the disagreement with the original judgments, the repair-limit audit and proposed process clarification. After reinspection, the Creative Director advances new H, slightly prefers new T-E overall, and retains the preference for new B2. No new render, merchandising lock or official methodology revision was made.
+
 ## Review the results
 
 ![Three study variants](applications/Three-designs.png)
@@ -23,6 +25,6 @@ Completed for Founder review on December 16, 2026. Follow-up to [the first 60 te
 - [Initial prompts](Application-prompts.json), [repair prompts](Repair-prompts.json).
 - [Layout manifest](Application-layouts.json), [renderer](build_review.py), [validation](Validation.md).
 
-Nine cases, three initial artworks and two repairs were completed. Five generated master PNGs are preserved. Two initial outputs missed explicit spacing instructions; the study does not establish reliable first-pass execution or elite taste. No additional broad learning batch is queued automatically. The next decision follows Founder review of these results.
+Nine cases, three initial artworks and two repairs were completed. Five generated master PNGs are preserved. Two initial outputs missed explicit spacing instructions; the study does not establish reliable first-pass execution or elite taste. No additional broad learning batch is queued automatically. The current discussion concerns refinement scope and evaluation calibration; extraction remains paused.
 
 Approved artwork remains unchanged; H retains its approval; S remains shelved. Methodology v0.8 and visual recipe method v0.3 remain unchanged. The 268-record research archive has not expanded.
