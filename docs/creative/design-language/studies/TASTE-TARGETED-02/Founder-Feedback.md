@@ -42,3 +42,9 @@ The resulting recommendation advances all three as the currently preferred creat
 5. Continue the concept-level stopping rule for an essential failure with no credible repair. S remains shelved. H and T-E passed their identity/concept checks; their local finishing questions are different from S's unresolved identity failure.
 
 No new renders or official methodology edits were made in this response. The next step is to finish this process discussion before deciding whether any specific polish is warranted or whether to resume extraction.
+
+## Subsequent explicit approval and resumption — December 16, 2026
+
+The Founder now explicitly approves all three new designs as replacements and asks to resume creative methodology work. This supersedes the earlier comparative-only status and pause in this document. [Approval and handoff](Approval-and-Merchandising.md) and [exact-file manifest](approved-designs.json) lock H-v2, TE-v2 and B2-v1. Printful optimization and Shopify merchandising images remain outstanding in [Issue #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175).
+
+The process clarification above is incorporated into the standing methodology/playbook and visual-recipe workflow. Versions remain v0.8 / working v0.3. Resume the existing archive upgrade in bounded batches; the separate large new-source collection remains unstarted. This adds no new artwork and does not change the frozen initial assessment.
