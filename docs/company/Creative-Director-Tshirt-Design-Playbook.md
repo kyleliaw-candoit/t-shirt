@@ -2,8 +2,8 @@
 title: Creative Director T-shirt Design Playbook
 owner: Creative Director
 status: Living Working Guide
-version: 0.7
-last_updated: 2026-12-15
+version: 0.8
+last_updated: 2026-12-16
 ---
 
 # Creative Director T-shirt Design Playbook
@@ -62,7 +62,7 @@ Consider:
 - negative space,
 - overall wearability.
 
-A modest concept can still become a strong product through exceptional execution. A strong concept should not be excused for mediocre execution.
+A modest concept can still become a strong product through exceptional execution, provided the essential audience, authenticity and identity criteria pass. Visual quality cannot compensate for a failed buyer-identity gate. A strong concept should not be excused for mediocre execution.
 
 ---
 
@@ -94,7 +94,7 @@ Use selectively; club graphics are highly familiar and can become generic quickl
 
 ### Object Shorthand
 
-One object carries the entire world when it is culturally precise enough.
+One object can represent a broader category or shared experience; exact ownership need not be a prerequisite. Check what the complete graphics and copy ask the wearer to claim. Category representation alone does not establish the intended buyer identity; apply the [official identity gate](Creative-Director-Methodology.md#identity-communication).
 
 ### Found Artifact
 
@@ -435,6 +435,8 @@ See the [decision and record fields](../creative/design-language/sourcing/Audien
 
 ## 12. Design Preflight
 
+First apply the [official audience procedure and identity gate](Creative-Director-Methodology.md#identity-communication) to the whole shirt. Name the identity inferred without explanation, the visible cue establishing it, and the strongest alternative reading. Evaluate authenticity depth, credible breadth and identity communication separately. Select only candidates passing the essential criteria; zero advancing designs is valid. Apply the [bounded-iteration stopping rule](Creative-Director-Methodology.md#101-bounded-iteration-and-shelving) before another variant.
+
 Before founder review, answer:
 
 1. What recognition, desire, or identity signal makes someone wear this?
@@ -467,7 +469,7 @@ Use four lenses without adding a separate approval gate:
 3. **Two viewing scales:** inspect artwork close-up and at realistic shirt scale. Zoom can reveal a near-touch; the shirt view shows whether an intended gap, detail or semantic cue survives. Review known size/geometry limits separately.
 4. **Reference comparison:** compare relevant full references and details from the family, and useful prior applications. Identify what is less resolved without copying distinctive artwork or assuming source success proves causation. No new research quota is required.
 
-Record a concise observation → effect on the intended character/meaning → proposed correction → tradeoff. Example: “The cabinet crown nearly touches PERFECT; the intended composed emblem feels squeezed; open that gap and the payoff gap; check that the graphic remains prominent and the print does not become taller.” Correct material issues before presenting, then retain the assessment before new Founder feedback. Do not continue generating variants when no concrete unresolved problem remains.
+Record a concise observation → effect on the intended character/meaning → proposed correction → tradeoff. Example: “The cabinet crown nearly touches PERFECT; the intended composed emblem feels squeezed; open that gap and the payoff gap; check that the graphic remains prominent and the print does not become taller.” Correct material issues when a credible targeted repair is warranted, then retain the assessment before new Founder feedback. Do not continue generating merely because a problem remains: if the strongest version still fails an essential criterion after the bounded comparison and no credible repair earns further effort, shelve the concept. Preserve explicit stop decisions.
 
 Preserve useful paired images with reasons: before/after changes and contrasting executions where the same apparent trait works differently. Retain original judgments and append feedback rather than retroactively improving the assessment. This provides retrievable taste calibration; it does not guarantee future judgment or establish customer preference.
 

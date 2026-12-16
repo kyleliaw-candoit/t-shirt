@@ -21,6 +21,14 @@ The [24-source pilot](pilot-02-voice/README.md) assessed discrimination, actiona
 
 For every criterion use **revised better / approximately equal / previous better / insufficient evidence**, with a concrete observation supporting the judgment. A blind reviewer uses **A better / approximately equal / B better / insufficient evidence** until the mapping is revealed. Do not compute a composite score; explain tradeoffs and material weaknesses. A substantial loss of concept clarity cannot be hidden by stronger decoration.
 
+## Product advancement gate — adopted December 16, 2026
+
+Method comparison and product advancement answer different questions. A voice-only diagnostic may succeed while its shirt fails concept fit or buyer-identity communication. Preserve that scoped result; do not rewrite a voice pass as a failure of voice application.
+
+For a design advancing toward merchandising/MVV, apply the [official Creative Director criteria](../../company/Creative-Director-Methodology.md#identity-communication): authenticity depth, credible audience breadth and unaided identity communication must each pass, alongside the other essential requirements. Compare/rank only eligible designs. The best in a set can still be ineligible; zero advancing designs is valid. Use the [bounded-iteration stopping rule](../../company/Creative-Director-Methodology.md#101-bounded-iteration-and-shelving) rather than automatically generating another variation.
+
+The [S/CAR pilot and adoption record](applications/REACH-DEPTH-PILOT-01/Adoption.md) explain the calibration: S was shelved despite acceptable visual execution and breadth/depth reasoning; approved CAR remained unchanged. Adoption establishes the operating rule, not measured superiority or customer demand.
+
 ## Controlled comparison
 
 1. Freeze the two method versions, assignment and assessment procedure before generation. Give both the same audience, concept, exact copy, intended character, source access, garment constraints and generation budget. Apply relevant established craft guidance to both; do not deliberately weaken the baseline.

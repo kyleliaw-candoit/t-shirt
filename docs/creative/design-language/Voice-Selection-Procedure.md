@@ -24,6 +24,8 @@ Working v0.3 can describe and apply visual voices, with uneven fidelity across t
 
 These are decision questions, not a mandatory scorecard. Material loss of meaning is not offset by attractive decoration. Founder approval calibrates internal judgment; it is not customer demand.
 
+**Product advancement:** apply the [official Creative Director audience/identity gates and stopping rule](../../company/Creative-Director-Methodology.md#identity-communication). Check the copy/essential visual before generation and the actual shirt afterward. A successful voice application or the highest-ranked voice candidate does not earn advancement if identity, authenticity or credible breadth fails. Preserve the declared scope of voice-only tests and record their outcomes separately; they do not approve a product.
+
 ## Evaluation and next steps
 
 - **First: calibration.** [VOICE-SELECTION-01](applications/VOICE-SELECTION-01/README.md) uses CAR: WRONG, a familiar concept with approved executions. It tests a concrete selection rationale and its output, not generalization to an unseen concept. Both candidates receive one new generation; old approved work remains a historical benchmark.
@@ -31,7 +33,7 @@ These are decision questions, not a mandatory scorecard. Material loss of meanin
 - **Track separately:** whether the first recommendation is acceptable for the concept; whether its rank agrees with Founder judgment, allowing ties; whether the intended voice was actually achieved; the concrete reason for any mismatch; and generation/revision effort. Report counts with denominators and uncertainty, not an unsupported reliability percentage.
 - **Only then consider a broader claim.** A few successful cases justify continued provisional use. They do not establish marketplace success or statistical reliability. To claim the new selection procedure is better than the prior workflow, run a matched comparison where each method can choose its own combination from the same source bank, with identical concept information, budgets and presentation. The present trial has no old-method control.
 
-More scanning should fill a named selection gap. The current 244-reference working bank is sufficient to begin calibration; collecting more references alone does not solve selection.
+More scanning should fill a named selection gap. The original calibration used a 244-reference working bank. The current bank contains 268 records after the second 24-reference batch; collecting more references alone does not solve selection.
 
 ## Status
 
@@ -44,3 +46,7 @@ The Founder accepts **both VOICE-SELECTION-01 choices as suitable for CAR: WRONG
 Preserve the earlier pair's successful voice-application result. It was an assigned-voice test, not a selection baseline. The useful next check is prospective application to a different concept; no forced winner or repair is needed for this pair.
 
 The Founder subsequently expressed comfort with v0.3 and asked about applying it to best-seller scanning. The method is ready for that working use. During scanning, record plausible concept/recipe fits and mismatch conditions as hypotheses; validate the actual pairing when it is selected for an original design. Continued scanning does not depend on another isolated test cycle.
+
+## Prospective ordinary application — December 15, 2026
+
+[R012-V03-02](applications/R012-V03-02/README.md) uses the procedure on one humorous and one sentimental established concept. Each had two credible combinations compared before choosing one initial execution. The choices and prompts were committed before generation; one targeted repair is retained separately from the two initial outputs. On December 16, the Founder [approved H for merchandising and explicitly confirmed preservation of its reference's visual voice](applications/R012-V03-02/Founder-Feedback.md). The Founder subsequently reviewed S and shelved the concept after the [audience-identification pilot](applications/REACH-DEPTH-PILOT-01/README.md): its visual execution and depth/breadth rationale were acceptable, but its vintage/antiques/flea-market identity signal was too weak. No S variant advances. H's approval remains positive feedback for that application; no general reliability claim or old/new advantage is inferred. This ordinary application does not generate both shortlisted options or replace the canonical comparative evaluation rubric.

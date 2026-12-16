@@ -1,0 +1,91 @@
+{
+  "application": "R012-V03-02",
+  "approval_date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "approved_designs": [
+    {
+      "design_id": "R012-V03-02-H",
+      "review_label": "H",
+      "concept_id": "R-A-SHORT",
+      "name": "I didn't need it / Missed find",
+      "status": "LOCKED — Founder-approved design for merchandising",
+      "approval_scope": [
+        "creative/aesthetic reference",
+        "intended merchandising assortment"
+      ],
+      "founder_feedback": {
+        "overall_design": "Looks good",
+        "voice_application": "Preserves the visual voice from the reference",
+        "merchandising": "Explicitly approved to be merchandised"
+      },
+      "approval_evidence": "Founder-Feedback.md",
+      "artwork": {
+        "path": "assets/H-spacing-v2.png",
+        "sha256": "0f655ce6f6ad4fb50056295b377375552cfdb10aedb1be2a3d74733500c30794",
+        "git_blob_sha": "b633452a4531c0e9c8e9a1e92c0472b21aabbc6b",
+        "bytes": 788356,
+        "pixels": [
+          1122,
+          1402
+        ],
+        "format": "RGBA PNG",
+        "published_at_approval_commit": "39b54404e74edb6fe0810ae068a8d5f1af0ea323"
+      },
+      "exact_copy": [
+        "I DIDN'T NEED IT.",
+        "BEFORE SOMEONE ELSE BOUGHT IT."
+      ],
+      "tag_text": "SOLD",
+      "reference": "../NEXT-03-2026-10-21/cue-revisions-04/assets/TE-ornate-v4.png",
+      "presented_configuration": {
+        "garment": "Comfort Colors 1717",
+        "color": "Ivory",
+        "visible_width_in": 8.25,
+        "visible_height_in": 11.077,
+        "left_from_print_origin_in": 1.875,
+        "top_from_print_origin_in": 2,
+        "print_canvas_in": [
+          12,
+          16
+        ],
+        "specification": "layout-specs.json",
+        "geometry_status": "Local simulation; photographed size and physical placement calibration unknown"
+      },
+      "production_status": {
+        "native_effective_ppi": 112.48,
+        "ready_for_production": false,
+        "remaining": [
+          "Native-detail and alpha/ink preparation",
+          "Exact finalized file applied and verified in provider",
+          "Physical print fidelity assessment"
+        ],
+        "publication": "No live publication performed or established by this approval"
+      },
+      "preservation_rule": "Keep this exact approved aesthetic reference unchanged; retain production derivatives as separate versions."
+    }
+  ],
+  "pending_review": [],
+  "shelved_designs": [
+    {
+      "review_label": "S",
+      "concept_id": "N-F",
+      "name": "Years attached",
+      "artwork": "assets/S-initial.png",
+      "status": "SHELVED — Founder stopped the creative concept after pilot review",
+      "artwork_role": "Historical single-bowl baseline",
+      "current_pilot": "../REACH-DEPTH-PILOT-01/README.md",
+      "methodology_status": "Updated procedure officially adopted as Creative Director Methodology v0.8; S remains shelved",
+      "decision_date": "2026-12-16",
+      "failed_criterion": "Combined graphics and copy communicate vintage-goods/antiques/flea-market buyer identity too weakly",
+      "founder_assessment": {
+        "authenticity_depth": "pass",
+        "audience_breadth": "pass in creative assessment; not measured market size",
+        "visual_execution": "not the reason for shelving",
+        "identity_communication": "fail"
+      },
+      "stop_scope": "Concept N-F and all S0/S1/S2 variants; no further generation, production preparation or merchandising work",
+      "decision_record": "../REACH-DEPTH-PILOT-01/Founder-Feedback.md",
+      "historical_best_variant": "../REACH-DEPTH-PILOT-01/assets/S1-artwork.png"
+    }
+  ]
+}

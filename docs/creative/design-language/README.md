@@ -1,10 +1,18 @@
 # Design-language recipe bank
 
+## Current methodology and application status — December 16, 2026
+
+The Founder adopted [Creative Director Methodology v0.8](../../company/Creative-Director-Methodology.md): credible audience breadth, authenticity depth, category representation and wearer claims, an explicit identity-communication gate before/after generation, and bounded iteration with concept-level shelving. [Adoption record](applications/REACH-DEPTH-PILOT-01/Adoption.md). These rules govern original design advancement; the visual recipe method remains v0.3, and voice-only diagnostics retain their declared scope.
+
+PRs #169 → #168 → #167 were squash-merged through the stack into `main` at `1650da81497451b3d2b075f23af146a8f0858c21`, including the already-merged #170 batch. [Integration receipt](applications/R012-V03-02/Integration.md).
+
+[R012-V03-02](applications/R012-V03-02/README.md) applies v0.3 to two established concepts: humorous missed-find regret and sentimental attachment to a newly acquired bowl. Choices and exact prompts were committed before generation. Two initial artworks and one targeted lamp-spacing repair are retained. On December 16, the Founder [approved H for merchandising and confirmed preservation of its reference's visual voice](applications/R012-V03-02/Founder-Feedback.md). H's exact spacing-revised file is locked in the [design registry](../R012-Locked-Design-Registry.md#h--i-didnt-need-it-r-a-short); S was subsequently shelved at concept level after the [S/CAR pilot](applications/REACH-DEPTH-PILOT-01/README.md): even its strongest variant communicated the intended vintage/antiques/flea-market identity too weakly. No further S variants or merchandising work are queued. H's production preparation remains outstanding. No additional source scan was needed.
+
 ## Latest expansion — December 15, 2026
 
 The [second 24-reference bestseller batch](sourcing/bestsellers-24-02/README.md) is complete under working v0.3: 141 collection entries screened, 24 new front-design references retained across eight case-study shops, and deduplication against the existing 244. The working collection now contains **268 source-level records**; creator independence is not established. [Findings](sourcing/bestsellers-24-02/Recipe-Synthesis.md) sharpen garment-dependent meaning, text/image relationships, ornament placement and the distinction between technical, companionable and reverent fine-line treatments. The batch includes images, all screening decisions and application-fit/mismatch hypotheses. It adds no original product artwork or new methodology version.
 
-The [previous case-study shop batch](sourcing/case-shop-24/README.md) added 24 references from six shops after screening 58 candidates, taking the archive from 220 to 244. Its [Founder application feedback](applications/CASE-SHOP-01/Founder-Feedback.md) finds both assigned voices good but their concept fit poor. That historical batch remains in PR #168, stacked on working-methodology PR #167; its records are preserved.
+The [previous case-study shop batch](sourcing/case-shop-24/README.md) added 24 references from six shops after screening 58 candidates, taking the archive from 220 to 244. Its [Founder application feedback](applications/CASE-SHOP-01/Founder-Feedback.md) finds both assigned voices good but their concept fit poor. That batch and its historical feedback are now preserved on main through the integrated PR stack.
 
 The [voice/recipe selection procedure](Voice-Selection-Procedure.md) passed its first [CAR: WRONG calibration](applications/VOICE-SELECTION-01/Founder-Feedback.md): the Founder finds both process-selected voices suitable and better fitting than the earlier pair. The earlier pair still passed its assigned-voice application test. Continue working v0.3 and check selection prospectively on different concepts; this one-concept success does not establish general reliability or require a new version.
 

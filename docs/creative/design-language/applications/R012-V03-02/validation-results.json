@@ -1,0 +1,21 @@
+{
+  "application": "R012-V03-02",
+  "checked_before_publication": true,
+  "json_files_parsed": 5,
+  "relative_links_checked": 80,
+  "svg_files_checked": 8,
+  "broken_links": [],
+  "pre_generation_files_unchanged": true,
+  "all_selected_bounds_inside_historical_canvas": true,
+  "selected_board_rebuild_byte_identical": true,
+  "png_integrity": "All 11 PNGs verified through Pillow; no image editing used",
+  "source_image_review": "Actual selected/alternative references inspected; see Selection-Record.md",
+  "main_cloudflare_check": "success at 1650da81497451b3d2b075f23af146a8f0858c21",
+  "limits": [
+    "No provider application of these draft files",
+    "Native effective PPI below production target; alpha and fine marks need preparation",
+    "Generic garment size and physical placement unverified",
+    "No independent or blind audience test",
+    "Founder review pending"
+  ]
+}
