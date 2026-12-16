@@ -28,3 +28,7 @@ Review CAR and H at both whole-shirt and artwork scale. Compare the written asse
 After that review, decide together whether to add targeted teaching cases, seek independent critique, perform another bounded application, or discuss readiness for the later extraction work. **No option is automatically authorized by completing 60 cases.**
 
 The 196-reference archive upgrade remains paused. The later extraction from 240–300 best-selling T-shirts is a separate future phase, not a cumulative target that this teaching collection silently starts satisfying. S remains shelved and the approved H remains locked.
+
+## Update after Founder application review — December 16, 2026
+
+The Founder agrees that the new CAR is visually better and that the previous H is better than the new attempt. [The separate feedback record](Founder-Feedback.md) preserves those statements and the proposed targeted follow-up. This supports the two relative judgments; it does not independently validate all 60 teaching cases or establish reliable execution across voices. Additional teaching and both archive/extraction phases remain paused until the next scope decision.
