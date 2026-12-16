@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16",
+  "timezone": "America/Chicago",
+  "brand": "Still a Find",
+  "decision": "Founder explicitly approves these three new designs as replacements; merchandising remains outstanding.",
+  "source_commit": "b989c1b4468bf29796e959cc9a06d9311426495a",
+  "approval_status": "LOCKED \u2014 creative aesthetic for intended merchandising",
+  "production_status": "PENDING \u2014 Printful optimization, exact-file provider checks, physical assessment and Shopify merchandising images",
+  "merchandising_issue": "https://github.com/kyleliaw-candoit/t-shirt/issues/175",
+  "layout_basis": "The selected 9.5-inch review presentation; matched-width comparison layouts are comparison evidence, not the selected merchandising starting point. Physical garment placement/color are unverified.",
+  "designs": [
+    {
+      "key": "H-v2",
+      "name": "I didn't need it",
+      "copy": "I DIDN'T NEED IT. / BEFORE SOMEONE ELSE BOUGHT IT.",
+      "cue": "SOLD",
+      "supersedes": [
+        "docs/creative/design-language/applications/R012-V03-02/assets/H-spacing-v2.png"
+      ],
+      "preserve": "Tall antique lamp beside a right-hand text column; large claim and smaller reversal; opened gutter, sturdy serif lettering, local engraving, navy/cream/rust relationships and readable SOLD tag.",
+      "id": "R012-TASTE02-H",
+      "artwork_path": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/H-v2.png",
+      "sha256": "15c1d896cbce509cc4c4611a74bf3a33ab4d98af528b76a2673e34c047f1eeee",
+      "git_blob_sha1": "94f3a78b8cfe9cb8483eb45f0c3346c6a73ce336",
+      "native_pixels": [
+        1412,
+        1114
+      ],
+      "review_image": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/H-review.png",
+      "selected_presentation": {
+        "garment_reference": "Comfort Colors 1717 local simulation",
+        "color_reference": "Ivory",
+        "visible_width_in": 9.5,
+        "visible_height_in": 8.0016,
+        "left_from_print_origin_in": 1.25,
+        "top_from_print_origin_in": 2,
+        "canvas_in": [
+          12,
+          16
+        ],
+        "native_effective_ppi": 131.47,
+        "physical_calibration": "unverified"
+      },
+      "supersession_scope": "Current creative direction for future merchandising of this concept; historical assets, derivatives and sample records retained. No live listing changed."
+    },
+    {
+      "key": "TE-v2",
+      "name": "Do you deliver?",
+      "copy": "DO YOU DELIVER? / I asked, after paying.",
+      "cue": "SOLD",
+      "supersedes": [
+        "docs/creative/design-language/applications/NEXT-03-2026-10-21/assets/TE-playful-v1.png",
+        "docs/creative/design-language/applications/NEXT-03-2026-10-21/cue-revisions-04/assets/TE-ornate-v4.png"
+      ],
+      "preserve": "Slanted informal question above the open-contour antique settee, readable SOLD tag and smaller timing confession below; pale drawing/type on Pepper; the visible gaps and selective antique identifiers.",
+      "id": "R012-TASTE02-TE",
+      "artwork_path": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/TE-v2.png",
+      "sha256": "620dc25da458c7fc04c018bd9e26ac81a2317a1c54fdea6a10a975fcb2ce364f",
+      "git_blob_sha1": "7157b73c5b73278cfd71eb091265530a4f21bbd8",
+      "native_pixels": [
+        1303,
+        1207
+      ],
+      "review_image": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/TE-review.png",
+      "selected_presentation": {
+        "garment_reference": "Comfort Colors 1717 local simulation",
+        "color_reference": "Pepper",
+        "visible_width_in": 9.5,
+        "visible_height_in": 9.2521,
+        "left_from_print_origin_in": 1.25,
+        "top_from_print_origin_in": 2,
+        "canvas_in": [
+          12,
+          16
+        ],
+        "native_effective_ppi": 125.05,
+        "physical_calibration": "unverified"
+      },
+      "supersession_scope": "Current creative direction for future merchandising of this concept; historical assets, derivatives and sample records retained. No live listing changed."
+    },
+    {
+      "key": "B2-v1",
+      "name": "No, really. Five minutes.",
+      "copy": "ANTIQUES / No, Really. / Five Minutes.",
+      "cue": "Right-pointing sign arrow",
+      "supersedes": [
+        "docs/creative/assets/R012/R012-B2-LOCKED.png",
+        "docs/creative/design-language/applications/MVV-PRINTFUL-01/assets/B2-v1.png"
+      ],
+      "preserve": "Dominant ANTIQUES sign and arrow, staggered backing and shortened support, lower-right fluid reaction lettering; compact unequal masses and navy/rust/ivory relationships.",
+      "id": "R012-TASTE02-B2",
+      "artwork_path": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/B2-v1.png",
+      "sha256": "0a91081973b2e223b08212a1736ec1d490f09f26033ad92d008fcbbafd6f6975",
+      "git_blob_sha1": "cca7b3cbe2c20caaaa1db63b9641d39687c1793b",
+      "native_pixels": [
+        1341,
+        1173
+      ],
+      "review_image": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/B2-review.png",
+      "selected_presentation": {
+        "garment_reference": "Comfort Colors 1717 local simulation",
+        "color_reference": "Ivory",
+        "visible_width_in": 9.5,
+        "visible_height_in": 8.2508,
+        "left_from_print_origin_in": 1.25,
+        "top_from_print_origin_in": 2,
+        "canvas_in": [
+          12,
+          16
+        ],
+        "native_effective_ppi": 137.68,
+        "physical_calibration": "unverified"
+      },
+      "supersession_scope": "Current creative direction for future merchandising of this concept; historical assets, derivatives and sample records retained. No live listing changed."
+    }
+  ]
+}

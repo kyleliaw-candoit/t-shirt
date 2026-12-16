@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source_ids": 24,
+  "routes": 8,
+  "retained_image_hashes_verified": 24,
+  "retained_source_record_hashes_verified": 24,
+  "unique_image_hashes": 24,
+  "pilot_overlap": 0,
+  "complete_captures": 24,
+  "original_ledger_references": 220,
+  "pending_original_reanalysis": 172,
+  "early_pilot_reconciliation_pending": 24,
+  "working_archive": 268,
+  "explicit_captures_including_early_pilot": 96,
+  "teaching_cases": 69,
+  "local_links_checked": 239,
+  "approved_masters_unchanged": 3,
+  "frozen_targeted_assessment": "unchanged",
+  "scope_limits": "Integrity/accounting/link validation; not independent aesthetic review, print validation or customer evidence."
+}

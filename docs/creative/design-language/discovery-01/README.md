@@ -6,7 +6,11 @@ The 220 retained images have been visually compared. This pass proposes **eight 
 
 ## December 15 reanalysis overlay
 
-The [24-design Visual Voice pilot](../pilot-02-voice/README.md) adds more specific execution directions and proposes two retrieval corrections (BEE-001 and SLOTH-014). Use its [current methodology](../Visual-Recipe-Methodology.md) for new work. The October family cards, counts and classifications below remain unchanged as historical evidence; the other 196 references have not been reanalyzed.
+The [24-design Visual Voice pilot](../pilot-02-voice/README.md) adds more specific execution directions and proposes two retrieval corrections (BEE-001 and SLOTH-014). Use its [current methodology](../Visual-Recipe-Methodology.md) for new work. The October family cards, counts and classifications below remain unchanged as historical evidence. At that pilot checkpoint, 196 original references remained without the updated capture.
+
+## December 16 archive-upgrade overlay
+
+[ARCHIVE-24-01](../reanalysis/ARCHIVE-24-01/README.md) has now reanalyzed 24 of those 196 with working v0.3 and the accepted design-judgment lessons. **172 remain**, plus a separate reconciliation of the initial 24-source pilot. [Current progress and per-reference ledger](../reanalysis/README.md). New captures include concrete quality judgments and fit/failure conditions; historical family assignments remain intact, with retrieval corrections appended in the new records. The working archive remains 268 references.
 
 ## Start here
 
