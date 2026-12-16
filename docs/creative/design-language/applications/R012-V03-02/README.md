@@ -23,6 +23,16 @@ The [initial assessment](Initial-Assessment.md) identified one repair: H's lamp 
 
 The [final designer assessment](Assessment.md), recorded before Founder feedback, separates voice application, concept fit and shirt quality. Both are credible review drafts; neither result establishes superiority over the previous methodology or reliable performance across concepts.
 
+## References beside the applications — December 16
+
+The Founder requested direct source/application comparisons. References are on the left and current H/S drafts on the right. The boards preserve the existing artwork and colors; they add no fidelity verdict. First Cathedral is shown as an enlarged detail from its original shirt photograph, retaining cloth texture and photographic contrast. Other panels use flat presentation backdrops. Artwork is fitted to the panels with its aspect ratio preserved, not normalized to equal physical print size.
+
+![T-E B reference beside H](assets/H-reference-comparison.png)
+
+![First Cathedral reference beside S](assets/S-reference-comparison.png)
+
+[H-reference-comparison.png](assets/H-reference-comparison.png) · [S-reference-comparison.png](assets/S-reference-comparison.png) · [Reference provenance and presentation](reference-comparison-manifest.json). Reproduce with `python docs/creative/design-language/applications/R012-V03-02/build_reference_comparisons.py`. No new artwork was generated and the selected H/S files are unchanged.
+
 ## Founder review
 
 Please assess each design independently, with wearing preference optional:

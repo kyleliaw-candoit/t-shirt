@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-16",
+  "purpose": "Side-by-side source/application review requested by Founder",
+  "inputs": {
+    "reference-H": {
+      "path": "../NEXT-03-2026-10-21/cue-revisions-04/assets/TE-ornate-v4.png",
+      "sha256": "e742cceefb1109f9bc39a9e8010ad05cb6675cd50ddfd8a91ca4782d3073d622"
+    },
+    "reference-S": {
+      "path": "../../sourcing/bestsellers-24-02/images/DLS-B02-022.jpg",
+      "sha256": "14fdc6638e5c45e772d9119915d001f45cbc643f6af9cc1000dd531ec6216078"
+    },
+    "H": {
+      "path": "assets/H-spacing-v2.png",
+      "sha256": "0f655ce6f6ad4fb50056295b377375552cfdb10aedb1be2a3d74733500c30794"
+    },
+    "S": {
+      "path": "assets/S-initial.png",
+      "sha256": "34adc0826e4d1314e015ea73abf236d77e4585cf2dad73ce6bf511bc7d5ff433"
+    }
+  },
+  "first_cathedral_photo_view_box": [
+    380,
+    245,
+    795,
+    765
+  ],
+  "presentation": "Aspect ratios preserved; images enlarged to fit panels, not shown at equal physical print size. Reference photo retains cloth and photographic rendering. H reference and generated drafts use flat presentation backdrops. No artwork recoloring, retouching or generation. No evaluation judgments added.",
+  "outputs": {
+    "H-reference-comparison.png": {
+      "path": "assets/H-reference-comparison.png",
+      "sha256": "678b7884c41f08cfbd041286dff7fee0c64389667d96b5d8b6bbd37a8bc5ebbb"
+    },
+    "S-reference-comparison.png": {
+      "path": "assets/S-reference-comparison.png",
+      "sha256": "7b8dad92cb6a492ac73d524ecfe0fb214bfbe77a8a1d5313e674b625cf6d7188"
+    }
+  }
+}
