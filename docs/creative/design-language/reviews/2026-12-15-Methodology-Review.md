@@ -1,5 +1,7 @@
 # Visual methodology — review checkpoint
 
+**Later status:** PR #167 and the remaining #168/#169 stack are now merged into main; [receipt](../applications/R012-V03-02/Integration.md). The original checkpoint below is preserved as historical review evidence. The [two-concept application](../applications/R012-V03-02/README.md) is a separate review package awaiting Founder feedback.
+
 December 15, 2026 · PR #167 · Working v0.3 ready for documentation review
 
 ## Completed work

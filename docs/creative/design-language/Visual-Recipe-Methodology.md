@@ -2,9 +2,9 @@
 
 Owner: Creative Director · Working version 0.3 · December 15, 2026 (America/Chicago)
 
-**Status:** Founder authorized the three-part approach, the 24-design pilot and subsequent application tests. Version 0.3 incorporates the resulting Founder feedback into the operating steps. It is a provisional working revision in PR #167; its complete revised procedure has not itself been tested for repeatability. Historical family cards, frozen captures and approved designs stay intact. This refines the existing image-native workflow without adding an approval gate.
+**Status:** Founder authorized the three-part approach, the 24-design pilot and subsequent application tests. Version 0.3 incorporates the resulting Founder feedback into the operating steps. It is a provisional working revision integrated into main through PR #167; its complete revised procedure has not itself been tested for repeatability. Historical family cards, frozen captures and approved designs stay intact. This refines the existing image-native workflow without adding an approval gate.
 
-**Current operating readiness — December 15:** the Founder accepts both process-selected CAR: WRONG voices and expresses comfort with v0.3. The Creative Director considers v0.3 ready for ongoing best-seller scanning and ordinary concept/recipe selection. Further calibration can occur within normal applications; broad repeatability and customer appeal remain separate evidence questions. The current documentation spans PRs #167–169 and remains unmerged.
+**Current operating readiness — December 15:** the Founder accepts both process-selected CAR: WRONG voices and expresses comfort with v0.3. The Creative Director considers v0.3 ready for ongoing best-seller scanning and ordinary concept/recipe selection. Further calibration can occur within normal applications; broad repeatability and customer appeal remain separate evidence questions. PRs #169, #168 and #167 are now integrated into main, including the #170 source expansion. The [integration receipt](applications/R012-V03-02/Integration.md) records exact commits. [R012-V03-02](applications/R012-V03-02/README.md) continues calibration within ordinary design work; it does not imply Founder approval or a methodology-version change.
 
 ## The agreed distinction
 

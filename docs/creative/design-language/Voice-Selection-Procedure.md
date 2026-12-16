@@ -31,7 +31,7 @@ These are decision questions, not a mandatory scorecard. Material loss of meanin
 - **Track separately:** whether the first recommendation is acceptable for the concept; whether its rank agrees with Founder judgment, allowing ties; whether the intended voice was actually achieved; the concrete reason for any mismatch; and generation/revision effort. Report counts with denominators and uncertainty, not an unsupported reliability percentage.
 - **Only then consider a broader claim.** A few successful cases justify continued provisional use. They do not establish marketplace success or statistical reliability. To claim the new selection procedure is better than the prior workflow, run a matched comparison where each method can choose its own combination from the same source bank, with identical concept information, budgets and presentation. The present trial has no old-method control.
 
-More scanning should fill a named selection gap. The current 244-reference working bank is sufficient to begin calibration; collecting more references alone does not solve selection.
+More scanning should fill a named selection gap. The original calibration used a 244-reference working bank. The current bank contains 268 records after the second 24-reference batch; collecting more references alone does not solve selection.
 
 ## Status
 
@@ -44,3 +44,7 @@ The Founder accepts **both VOICE-SELECTION-01 choices as suitable for CAR: WRONG
 Preserve the earlier pair's successful voice-application result. It was an assigned-voice test, not a selection baseline. The useful next check is prospective application to a different concept; no forced winner or repair is needed for this pair.
 
 The Founder subsequently expressed comfort with v0.3 and asked about applying it to best-seller scanning. The method is ready for that working use. During scanning, record plausible concept/recipe fits and mismatch conditions as hypotheses; validate the actual pairing when it is selected for an original design. Continued scanning does not depend on another isolated test cycle.
+
+## Prospective ordinary application — December 15, 2026
+
+[R012-V03-02](applications/R012-V03-02/README.md) uses the procedure on one humorous and one sentimental established concept. Each had two credible combinations compared before choosing one initial execution. The choices and prompts were committed before generation; one targeted repair is retained separately from the two initial outputs. Founder feedback remains pending. This ordinary application does not generate both shortlisted options or replace the canonical comparative evaluation rubric.
