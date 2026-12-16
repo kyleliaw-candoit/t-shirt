@@ -1,5 +1,11 @@
 # Design-language recipe bank
 
+## Design judgment teaching checkpoint — December 16, 2026
+
+[TASTE-60-01](studies/TASTE-60-01/README.md) contains 60 teaching cases, roughly half from the Founder-approved design-led sources and half from identity brands, plus 12 deeper comparisons, a teaching catalog and two original concept applications. Its purpose is to improve design judgment before the later extraction phase. The Creative Director advances the new CAR: WRONG as a study candidate and rejects the new H in favor of the approved original; [assessment and shirt comparisons](studies/TASTE-60-01/Applications.md). Founder review is pending, and no new merchandising approval is implied.
+
+**Stop at this checkpoint and decide with the Founder whether additional teaching cases are needed.** The 196-design archive reanalysis and the separate future extraction from 240–300 best-selling T-shirts remain paused. These teaching cases do not change the archive's source count or the official methodology versions. Read the [lessons](studies/TASTE-60-01/Lessons.md), [catalog](studies/TASTE-60-01/Teaching-catalog.md) and [remaining gaps](studies/TASTE-60-01/Coverage-and-checkpoint.md) before future design work. Back-print, all-over and patch examples are explicitly tagged as teaching references and do not change the front-only launch constraint.
+
 ## Current methodology and application status — December 16, 2026
 
 The Founder adopted [Creative Director Methodology v0.8](../../company/Creative-Director-Methodology.md): credible audience breadth, authenticity depth, category representation and wearer claims, an explicit identity-communication gate before/after generation, and bounded iteration with concept-level shelving. [Adoption record](applications/REACH-DEPTH-PILOT-01/Adoption.md). These rules govern original design advancement; the visual recipe method remains v0.3, and voice-only diagnostics retain their declared scope.

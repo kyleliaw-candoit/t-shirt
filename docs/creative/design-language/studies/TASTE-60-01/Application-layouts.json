@@ -1,0 +1,154 @@
+{
+  "status": "Study review only; not production files or verified provider previews",
+  "renderer": "SVG/Inkscape, unchanged raster masters",
+  "geometry": {
+    "pixels_per_nominal_inch": 17.8,
+    "canvas_in": [
+      12,
+      16
+    ],
+    "print_origin_y_px": 97,
+    "top_offset_in": 2,
+    "highest_ink_y_px": 132.6,
+    "lowest_center_collar_edge_px_approx": 81,
+    "collar_gap_px_approx": 51.6,
+    "photographed_garment_size": "unknown",
+    "physical_calibration": "unverified"
+  },
+  "shortlist": {
+    "CAR": {
+      "file": "CAR-study-v1.png",
+      "visible_width_in": 9.5,
+      "visible_height_in": 9.2516,
+      "native_effective_ppi": 128.84,
+      "color": "Ivory",
+      "status": "Founder review pending"
+    },
+    "H": {
+      "status": "Reject new attempt; retain existing approved baseline"
+    }
+  },
+  "four_colors": {
+    "Ivory": "#fff4d9",
+    "Pepper": "#565551",
+    "Blue-Jean": "#677f91",
+    "Moss": "#72796a"
+  },
+  "artwork": {
+    "CAR-new": {
+      "file": "applications/CAR-study-v1.png",
+      "sha256": "a70b09cbe73c6d5d5f5e444be35727ee4fea0d9a05c658b0baaa097ade4168be",
+      "native_pixels": [
+        1254,
+        1254
+      ],
+      "visible_bounds": [
+        15,
+        42,
+        1239,
+        1234
+      ],
+      "alpha_threshold": 16,
+      "zero_alpha_fraction": 0.36121349480704806,
+      "full_alpha_fraction": 0.004839378422858654,
+      "comparison_width_in": 8.5,
+      "visible_height_in": 8.2778,
+      "native_effective_ppi": 144.0,
+      "left_from_print_origin_in": 1.75,
+      "top_from_print_origin_in": 2,
+      "width_percent_of_inherited_flat_width": {
+        "S": 46.6,
+        "L": 38.6,
+        "2XL": 32.7
+      }
+    },
+    "H-new": {
+      "file": "applications/H-study-v1.png",
+      "sha256": "78873de3e4cb4eeb4b4f5f5317a7a778c433b8d8f2d02f56441d3b483cae80cb",
+      "native_pixels": [
+        1312,
+        1199
+      ],
+      "visible_bounds": [
+        157,
+        8,
+        1156,
+        1186
+      ],
+      "alpha_threshold": 16,
+      "zero_alpha_fraction": 0.6536544681543562,
+      "full_alpha_fraction": 0.0035916617506458635,
+      "comparison_width_in": 8.25,
+      "visible_height_in": 9.7282,
+      "native_effective_ppi": 121.09,
+      "left_from_print_origin_in": 1.875,
+      "top_from_print_origin_in": 2,
+      "width_percent_of_inherited_flat_width": {
+        "S": 45.2,
+        "L": 37.5,
+        "2XL": 31.7
+      }
+    },
+    "CAR-old": {
+      "file": "../../applications/CAR-WRONG-05/assets/A-heritage-spacing-v2.png",
+      "sha256": "71c412d79fb3ed36716d9a98b3531381eec877811d65f20d082c3b5badcce926",
+      "native_pixels": [
+        1343,
+        1171
+      ],
+      "visible_bounds": [
+        30,
+        44,
+        1336,
+        1152
+      ],
+      "alpha_threshold": 16,
+      "zero_alpha_fraction": 0.5449333069659995,
+      "full_alpha_fraction": 0.0068279525108208864,
+      "comparison_width_in": 8.5,
+      "visible_height_in": 7.2113,
+      "native_effective_ppi": 153.65,
+      "left_from_print_origin_in": 1.75,
+      "top_from_print_origin_in": 2,
+      "width_percent_of_inherited_flat_width": {
+        "S": 46.6,
+        "L": 38.6,
+        "2XL": 32.7
+      }
+    },
+    "H-old": {
+      "file": "../../applications/R012-V03-02/assets/H-spacing-v2.png",
+      "sha256": "0f655ce6f6ad4fb50056295b377375552cfdb10aedb1be2a3d74733500c30794",
+      "native_pixels": [
+        1122,
+        1402
+      ],
+      "visible_bounds": [
+        97,
+        71,
+        1025,
+        1317
+      ],
+      "alpha_threshold": 16,
+      "zero_alpha_fraction": 0.7473974027427077,
+      "full_alpha_fraction": 0.002876588321750695,
+      "comparison_width_in": 8.25,
+      "visible_height_in": 11.077,
+      "native_effective_ppi": 112.48,
+      "left_from_print_origin_in": 1.875,
+      "top_from_print_origin_in": 2,
+      "width_percent_of_inherited_flat_width": {
+        "S": 45.2,
+        "L": 37.5,
+        "2XL": 31.7
+      }
+    }
+  },
+  "blank_hashes": {
+    "Ivory": "c6d918d6360e463bf188c5dde453d055997cd0b97d207ba51e5ddf1fc47a37d7",
+    "Pepper": "52894c0dce4d830f8caca56b5a0fb0985c626580b9c4443ccd40580de8bd77e0",
+    "Blue-Jean": "508a4b016fe4ef3cb360f5beaa37a1c5138d9e5616649d679ab67659a45a2ad1",
+    "Moss": "025c25470561f5df26cb0ffb5aa17f493d9efc96a18dbe30a949d4700fefa4db"
+  },
+  "size_evidence": "Inherited nominal flat widths from CAR-WRONG-05. Calculations only, no new provider size-specific fit evidence."
+}

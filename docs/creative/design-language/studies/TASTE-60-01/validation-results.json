@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "status": "PASS for document/asset integrity",
+  "checks": [
+    "60 unique cases; 30/30 source split; complete case pages",
+    "107 retained/source-linked views decode and match recorded hashes",
+    "Markdown image/file paths and SVG asset references resolve locally",
+    "Both approved baseline masters retain their locked hashes",
+    "New master transparency and hashes verified; shortlist and same-width comparison dimensions distinguished",
+    "12 deeper comparisons; teaching catalog covers all 60 cases"
+  ],
+  "limitations": [
+    "Visual judgments are Creative Director interpretations, not independent expert validation",
+    "No new Printful verification, calibrated garment geometry, physical samples or market evidence",
+    "Founder feedback pending; further teaching and archive expansion paused"
+  ]
+}
