@@ -36,3 +36,8 @@ Pair the learning with three bounded original application checks in contrasting 
 For future sessions, the durable gain is the retained example-and-feedback system and the practice of consulting it. This is not a claim that studying files permanently retrains the underlying model.
 
 **No additional cases or applications have started.** The Founder has asked whether more teaching would help; the proposal awaits the next scope decision. The 196-design archive reanalysis and future 240–300-shirt extraction remain paused.
+
+
+## Subsequent authorization and execution — December 16, 2026
+
+The Founder subsequently authorized up to 12 targeted cases and three contrasting designs using existing concepts, while keeping extraction paused. [TASTE-TARGETED-02](../TASTE-TARGETED-02/README.md) completes nine additional cases and H/T-E/B2 applications within that scope. Its separate assessment is recorded before Founder feedback. The proposal and first-study judgments above remain the historical record; the statement that follow-up had not started described that earlier checkpoint.

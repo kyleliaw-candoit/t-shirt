@@ -1,0 +1,1351 @@
+{
+  "updated": "2026-12-16",
+  "timezone": "America/Chicago",
+  "total_working_archive": 268,
+  "original_archive": 220,
+  "later_expansions": 48,
+  "teaching_cases": 69,
+  "original_reference_status_counts": {
+    "reanalysed_under_v03": 24,
+    "earlier_pilot_needs_v03_reconciliation": 24,
+    "pending_reanalysis": 172
+  },
+  "explicit_three_part_captures": {
+    "total": 96,
+    "earlier_pilot": 24,
+    "later_expansions_under_v03": 48,
+    "current_upgrade_under_v03": 24
+  },
+  "phase": "Existing archive upgrade resumed; separate 240\u2013300-shirt new-source collection not started.",
+  "batches": [
+    {
+      "id": "ARCHIVE-24-01",
+      "count": 24,
+      "status": "complete",
+      "plan_commit": "2ca0c6c64dd99800ba8e3350e2819e9df2865ffa",
+      "path": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/README.md"
+    }
+  ],
+  "references": [
+    {
+      "id": "DLS-BEE-001",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-001.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-BEE-002",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-002.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-BEE-003",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-003.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-BEE-004",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-004.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-BEE-004.md"
+    },
+    {
+      "id": "DLS-BEE-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-005.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-BEE-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-006.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-BEE-006.md"
+    },
+    {
+      "id": "DLS-BEE-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-007.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-BEE-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-BEE-008.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-BEE-008.md"
+    },
+    {
+      "id": "DLS-ETSY-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-005.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-006.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-007.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-009.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-ETSY-009.md"
+    },
+    {
+      "id": "DLS-ETSY-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-010.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ETSY-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-011.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-013.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-014.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-015.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-016.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ETSY-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-017.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-018.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-ETSY-018.md"
+    },
+    {
+      "id": "DLS-ETSY-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-019.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ETSY-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-022",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-022.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ETSY-023",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-023.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-024",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-024.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ETSY-025",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-025.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ETSY-026",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-026.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-027",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-027.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-028",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-028.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-029",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-029.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-030",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-030.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-031",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-031.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-032",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-032.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-033",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-033.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-034",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-034.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-035",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-035.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-036",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-036.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-037",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-037.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-038",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-038.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-039",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-039.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-040",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-040.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-041",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-041.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-042",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-042.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-043",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-043.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-044",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-044.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-045",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-045.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-ETSY-045.md"
+    },
+    {
+      "id": "DLS-ETSY-046",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-046.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-047",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-047.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ETSY-048",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ETSY-048.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-002",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-002.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-HISTOREE-002.md"
+    },
+    {
+      "id": "DLS-HISTOREE-003",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-003.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-HISTOREE-003.md"
+    },
+    {
+      "id": "DLS-HISTOREE-004",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-004.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-005.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-006.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-007.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-009.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-010.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-011.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-HISTOREE-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-013.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-014.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-HISTOREE-014.md"
+    },
+    {
+      "id": "DLS-HISTOREE-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-015.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-016.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-017.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-018.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-019.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-HISTOREE-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-HISTOREE-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-001",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-001.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-005.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-006.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-LIG-006.md"
+    },
+    {
+      "id": "DLS-LIG-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-007.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-009.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-010.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-LIG-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-011.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-LIG-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-013.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-014.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-LIG-014.md"
+    },
+    {
+      "id": "DLS-LIG-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-015.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-016.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-017.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-018.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-019.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-LIG-019.md"
+    },
+    {
+      "id": "DLS-LIG-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-022",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-022.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-LIG-023",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-LIG-023.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-001",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-001.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-002",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-002.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-003",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-003.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-004",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-004.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-RB-004.md"
+    },
+    {
+      "id": "DLS-RB-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-005.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-RB-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-006.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-007.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-009.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-010.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-011.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-013.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-014.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-015.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-016.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-017.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-018.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-019.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-022",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-022.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-023",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-023.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-024",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-024.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-025",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-025.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-026",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-026.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-027",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-027.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-028",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-028.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-RB-029",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-029.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-030",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-030.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-031",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-031.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-032",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-032.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-033",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-033.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-034",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-034.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-035",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-035.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-036",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-036.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-037",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-037.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-RB-037.md"
+    },
+    {
+      "id": "DLS-RB-038",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-038.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-039",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-039.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-040",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-040.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-041",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-041.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-042",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-042.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-043",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-043.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-RB-044",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-RB-044.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-RB-044.md"
+    },
+    {
+      "id": "DLS-SLOTH-001",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-001.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-002",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-002.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-SLOTH-002.md"
+    },
+    {
+      "id": "DLS-SLOTH-003",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-003.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-005.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-006.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-007.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-SLOTH-007.md"
+    },
+    {
+      "id": "DLS-SLOTH-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-009.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-010.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-011.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-013.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-SLOTH-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-014.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-SLOTH-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-015.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-SLOTH-015.md"
+    },
+    {
+      "id": "DLS-SLOTH-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-016.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-017.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-018.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-019.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SLOTH-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SLOTH-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-001",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-001.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-SNORG-001.md"
+    },
+    {
+      "id": "DLS-SNORG-002",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-002.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-SNORG-003",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-003.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-005.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-006.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-SNORG-006.md"
+    },
+    {
+      "id": "DLS-SNORG-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-007.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-009.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-010.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-SNORG-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-011.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-013.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-014.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-015.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-016.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-017.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-SNORG-017.md"
+    },
+    {
+      "id": "DLS-SNORG-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-018.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-019.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-SNORG-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-SNORG-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-001",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-001.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-002",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-002.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-ZZ-002.md"
+    },
+    {
+      "id": "DLS-ZZ-003",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-003.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-004",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-004.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-005",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-005.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-006",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-006.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-007",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-007.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-008",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-008.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-009",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-009.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-010",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-010.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-011",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-011.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-012",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-012.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-013",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-013.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-014",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-014.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-015",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-015.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-016",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-016.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-017",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-017.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-018",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-018.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-019",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-019.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-020",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-020.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-021",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-021.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-022",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-022.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-023",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-023.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-024",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-024.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ZZ-025",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-025.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-026",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-026.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-027",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-027.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-028",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-028.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-029",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-029.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ZZ-030",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-030.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-031",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-031.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-ZZ-031.md"
+    },
+    {
+      "id": "DLS-ZZ-032",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-032.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-033",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-033.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-034",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-034.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ZZ-035",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-035.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-036",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-036.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-037",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-037.md",
+      "status": "reanalysed_under_v03",
+      "current_capture": "docs/creative/design-language/reanalysis/ARCHIVE-24-01/records/DLS-ZZ-037.md"
+    },
+    {
+      "id": "DLS-ZZ-038",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-038.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-039",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-039.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-040",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-040.md",
+      "status": "earlier_pilot_needs_v03_reconciliation",
+      "current_capture": "docs/creative/design-language/pilot-02-voice/Source-Analysis.md"
+    },
+    {
+      "id": "DLS-ZZ-041",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-041.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-042",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-042.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-043",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-043.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    },
+    {
+      "id": "DLS-ZZ-044",
+      "source_record": "docs/creative/design-language/sourcing/expanded-scan/records/DLS-ZZ-044.md",
+      "status": "pending_reanalysis",
+      "current_capture": null
+    }
+  ]
+}

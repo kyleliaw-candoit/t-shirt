@@ -252,9 +252,9 @@ Ask whether size, weight, position, contrast and reading order match the meaning
 
 This is one judgment among many, not a universal equal-lines rule or a substitute for typography quality, composition, color, illustration, identity relevance and garment fit.
 
-### Approved typography-led reference
+### Historically approved typography-led teaching reference
 
-The Founder-approved [T-E B application of DLF-002](../creative/design-language/discovery-01/families/DLF-002.md#founder-approved-typography-led-application--october-21) is a reusable reference for font character, relative sizing and overall composition: prominent serif headline, smaller conversational payoff and a subordinate context object in open cloth. Founder endorses reuse as-is or with minor adjustments for suitable future concepts. Consult the actual image and exact locked artwork; no named font identity has been verified. Adapt the hierarchy to the new wording and semantic job, then apply the normal garment checks. This approval supports a useful option, not a universal style mandate or purchase validation.
+The Founder-approved [T-E B application of DLF-002](../creative/design-language/discovery-01/families/DLF-002.md#founder-approved-typography-led-application--october-21) is a reusable reference for font character, relative sizing and overall composition: prominent serif headline, smaller conversational payoff and a subordinate context object in open cloth. Founder endorses reuse as-is or with minor adjustments for suitable future concepts. Consult the actual image and exact locked artwork; no named font identity has been verified. Adapt the hierarchy to the new wording and semantic job, then apply the normal garment checks. This approval supports a useful option, not a universal style mandate or purchase validation. T-E-v2 from [TASTE-TARGETED-02](../creative/design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) now replaces this version for merchandising. The older version remains a useful teaching reference, not the current production master.
 
 ---
 
@@ -355,6 +355,12 @@ When correcting spacing, consider reducing/repositioning the illustration within
 See the [paired visual calibration record](../creative/design-language/reviews/2026-10-21-CAR-WRONG-Spacing.md).
 
 ---
+
+### 9.2 Let object shape and sentence structure inform composition
+
+Assess the object's aspect ratio, visual mass, identifying contours and surrounding negative space together with copy length, hierarchy and semantic sequence. A tall narrow object can pair well with an adjacent text column; a broad shallow object can organize a middle band in a stack. These are hypotheses, not obligatory templates. Test the actual silhouette and phrase grouping at shirt scale before deciding.
+
+In the approved new H, the vertical lamp supplies context beside a large claim and smaller reversal. The two unequal columns can form a coherent composition without tight interlock. Do not mistake asymmetry, a deliberate gutter or a different line break for weak integration without explaining its visible harm. The Founder’s hypothetical bowl comparison teaches shape fit; it does not reopen shelved S. [Feedback and exact approved design](../creative/design-language/studies/TASTE-TARGETED-02/Founder-Feedback.md).
 
 ## 10. The Garment Is Part of the Artwork
 
@@ -476,6 +482,12 @@ Preserve useful paired images with reasons: before/after changes and contrasting
 Use judgment, not a numerical score.
 
 ---
+
+### Refine a concrete weakness without discarding a stronger whole
+
+Select the stronger whole-shirt execution first; record local polish opportunities separately. Distinguish readability/letter fitting from stylistic fidelity: smooth lettering is not inherently worse because a brief requested irregular handwork. Identify a visible issue, its effect, one plausible correction and the risk to what already works. Where feasible, isolate typography/spacing edits from illustration redraws so the effect can be assessed. Generated redraws that change proportions are not precision translations.
+
+The standing [bounded-iteration rule](Creative-Director-Methodology.md#101-bounded-iteration-and-shelving) permits justified finishing work. A learning study's one-repair cap is not a universal production limit. Preserve the best current version and stop when there is no worthwhile remaining correction. Keep original judgments and later corrections inspectable; do not rewrite earlier disagreement as independent success.
 
 ## 13. Research Use
 

@@ -36,6 +36,14 @@ Keep the concept's mechanism, audience meaning and wording distinguishable from 
 6. **Decide the appropriate scope.** Retain a broad family as a retrieval aid. Add a finer variant only when it resolves a different selection or execution decision. Changed subject, wording or color alone is insufficient. Keep a single-source possibility provisional; leave examples unassigned where a new family would add no practical value. If a defining attribute is visibly absent, append a corrected retrieval recommendation rather than forcing a subtype. Preserve the old assessment.
 7. **Inspect and freeze the assessment.** Compare the actual artwork and whole shirt with the source's defining relationships before judging the application successful. A prompt containing the correct words is insufficient. Record whether a weakness was missing/misleading in the capture, specified but unmet in the output, or a difference in reviewer interpretation; causal explanations may remain hypotheses. Save the judgment before Founder feedback and append later corrections. Internal interpretation and aesthetic approval do not establish customer demand, print fidelity or creator intent.
 
+## Quality judgment and composition fit — December 16 clarification
+
+Capture what deserves to be learned as well as what is visible. Commercial popularity is not automatic evidence of strong graphic design. Name a concrete successful or weak relationship and its consequence on the shirt; state whether the source is a useful complete direction, a lesson in one relationship, a counterexample or too uncertain to judge. These are descriptive dispositions, not scores or compulsory quotas. Do not promote a routine image to a quality anchor merely to populate a family.
+
+Include the object's shape, visual-mass distribution and the copy's semantic hierarchy in the application-fit hypothesis. State the relationship to preserve, not a universal layout based only on object category. Compare related compositions with different voices and different compositions with related voices. A color change alone does not demonstrate variety.
+
+For original applications, judge complete-shirt quality, intended-voice fidelity and production readiness separately. Use the [Playbook's specific critique and proportionate refinement guidance](../../company/Creative-Director-Tshirt-Design-Playbook.md#refine-a-concrete-weakness-without-discarding-a-stronger-whole). A study budget can end an experiment without declaring the strongest candidate aesthetically inferior. The [targeted teaching review](studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) motivates this clarification within working v0.3; no market or repeatability claim follows from approval.
+
 ## Minimum useful source record
 
 Use a compact record containing:
@@ -46,6 +54,7 @@ Use a compact record containing:
 - Interpreted voice and the cues supporting it; distinguish semantic contribution.
 - Essential relationship, flexible choices and a failure/change condition.
 - Closest useful comparison and whether it changes family/variant guidance.
+- Specific quality judgment and what to learn or avoid; application fit grounded in object shape, copy and whole-shirt effect.
 
 Avoid repetitive questionnaires, fixed adjective menus, mandatory scores and exhaustive attribute catalogs. A useful distinction must change a design decision.
 

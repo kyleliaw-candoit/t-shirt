@@ -4,12 +4,27 @@ owner: Creative Director
 status: Working record — Founder-approved design locks
 last_updated: 2026-12-16
 opportunity: R012 — Antiques Treasure Hunters
-brand: Worth the Detour
+brand: Still a Find
 ---
 
 # R012 — Locked Design Registry
 
-## Latest approval — December 16, 2026
+## Current replacements — December 16, 2026
+
+**LOCKED — Founder-approved creative designs; Printful optimization and Shopify merchandising images pending.** This current section supersedes the older H, T-E A/B and B2 directions below for future merchandising. Historical masters, derivatives, reviews and sample records remain intact.
+
+| Concept | Current authoritative artwork | Exact SHA-256 | Review presentation |
+|---|---|---|---|
+| R012-TASTE02-H — I didn't need it | [H-v2.png](design-language/studies/TASTE-TARGETED-02/applications/H-v2.png) | `15c1d896cbce509cc4c4611a74bf3a33ab4d98af528b76a2673e34c047f1eeee` | Ivory, 9.5 × 8.0016 in |
+| R012-TASTE02-TE — Do you deliver? | [TE-v2.png](design-language/studies/TASTE-TARGETED-02/applications/TE-v2.png) | `620dc25da458c7fc04c018bd9e26ac81a2317a1c54fdea6a10a975fcb2ce364f` | Pepper, 9.5 × 9.2521 in |
+| R012-TASTE02-B2 — No, really. Five minutes. | [B2-v1.png](design-language/studies/TASTE-TARGETED-02/applications/B2-v1.png) | `0a91081973b2e223b08212a1736ec1d490f09f26033ad92d008fcbbafd6f6975` | Ivory, 9.5 × 8.2508 in |
+
+[Approval, preserved design relationships and merchandising handoff](design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) · [Exact-file manifest](design-language/studies/TASTE-TARGETED-02/approved-designs.json) · [Merchandising work #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175).
+
+The selected presentations use left 1.25 / top 2 inches from the inherited 12 × 16-inch print origin. They are local simulations, not newly verified fabric/color, provider output or physical placement. Print readiness, provider checks, physical assessment and Shopify images remain outstanding. Prior sample approvals do not carry over. No live product was changed. S/N-F remains **SHELVED — creative concept**, superseding its older pending-review language. Other concepts retain their existing status.
+
+## Historical H approval — December 16, 2026 (superseded above)
+
 
 ### H — I didn't need it (R-A-SHORT)
 
@@ -32,7 +47,7 @@ Preserve the bold old-style serif setup and payoff, the locally hatched older ta
 
 ## Earlier approved-version snapshot — October 24, 2026
 
-This section supersedes historical placement/current-status prose below. Historical masters and fingerprints remain archival references. All five non-MVV designs are approved intended store assortment, not proof of live publication. [Session closeout, exact sample files and remaining work](R012-Creative-Session-Closeout-2026-10-24.md).
+This historical snapshot superseded the older placement/current-status prose below at the time; the current replacement section above now governs H, T-E and B2. Historical masters and fingerprints remain archival references. All five non-MVV designs are approved intended store assortment, not proof of live publication. [Session closeout, exact sample files and remaining work](R012-Creative-Session-Closeout-2026-10-24.md).
 
 | Design set | Current approved aesthetic/layout reference | Production/sample status |
 |---|---|---|
@@ -47,7 +62,9 @@ Aesthetic lock, merged file, provider preview, physical approval and market evid
 
 Founder authorized revisiting the ten executable MVV designs for Printful garment/color/scale checks and removing all business names, logos and initials from the garments. See [MVV-PRINTFUL-01](design-language/applications/MVV-PRINTFUL-01/README.md) for the new production derivatives, measurements and provider evidence. Historical locked source bytes remain unchanged. These derivatives require visual review and do not inherit exact-artwork lock status automatically. The no-branding decision supersedes earlier permission for product wordmarks or optional neck marks.
 
-## T-E — Do you deliver? / I asked, after paying.
+## Historical T-E — Do you deliver? / I asked, after paying.
+
+Superseded for future merchandising by the current T-E replacement above; original approval evidence is preserved.
 
 October 21, 2026 · **LOCKED — approved Playful aesthetic; production cleanup/sample pending.** Founder explicitly approved this execution in the [first review](design-language/applications/NEXT-03-2026-10-21/founder-feedback.md).
 
@@ -140,6 +157,8 @@ SHA-256 of founder-approved source render:
 ---
 
 ## Concept B2 — The Detour Reflex
+
+Historical lock below; superseded for future merchandising by the current B2 replacement above.
 
 **Status:** `LOCKED`
 
@@ -345,7 +364,7 @@ Historical permission, superseded October 21: current R012 shirts must not carry
 
 ## Working Rule Going Forward
 
-Creative Director will work on **one design at a time**.
+Default to **one design at a time**, unless the Founder authorizes a bounded batch, as with the three TASTE-TARGETED-02 replacements. Each approved design still receives its own exact-file lock; batch work must not modify another approved master.
 
 Sequence:
 
