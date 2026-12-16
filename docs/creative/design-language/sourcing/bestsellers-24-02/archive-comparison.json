@@ -1,0 +1,98 @@
+{
+  "baseline_commit": "bf566a4fe74d8f5493e1a43dc6b6be6613434adc",
+  "plan_commit": "32a0b5211ea62ad2d5e92924353ba49caf73b8c5",
+  "baseline_records": 244,
+  "retained_additions": 24,
+  "resulting_source_records": 268,
+  "collection_entries_screened": 141,
+  "existing_url_matches": 40,
+  "new_url_images_visually_screened": 101,
+  "retained_url_matches_to_baseline": 0,
+  "retained_sha256_matches_to_baseline": 0,
+  "within_batch_retained_sha256_duplicates": 0,
+  "retained_complete_art_duplicates_identified": 0,
+  "method": "Normalized URL and recorded SHA-256 comparisons, then visual comparison with all 244 archive images in retained contact sheets; full-image follow-up on plausible matches. Hash inequality alone is not visual deduplication.",
+  "reviewed_archive_sheets": [
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-01.jpg",
+      "sha256": "fa42b882dabbc5f25bb414cb474eb38e48a82b83837fd00f846a887c63a856ad",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-02.jpg",
+      "sha256": "95b792a3c7745491d7b077818c466e581508a0b4a38c4a87c38ed23d67a4cfad",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-03.jpg",
+      "sha256": "4e4ae52971a9c1657d9292705b78afafd969ea25671c0291f84706fd5727b0cc",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-04.jpg",
+      "sha256": "c57e3352f9b1536a7424b671a60304194e45fde8ffeb1e31f07f06234fac4fe1",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-05.jpg",
+      "sha256": "b47f17eb5f1e21647ce172dbab4ba504b67dbc3cff847333e89589f29703376c",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-06.jpg",
+      "sha256": "f1098ff65ab5fffba86afab447f58628936508606108d6e5454d93b239b7dc04",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-07.jpg",
+      "sha256": "9d0eb3e2f1258da658ef28675a80655fe121c4dab6d69f6c0013636d11aaf861",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-08.jpg",
+      "sha256": "7850805c98aa3dc1f781e4ce8dda1c048f720fc8821a790ed66f314e7711b90a",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-09.jpg",
+      "sha256": "9dcbfe2b6f36cb6835f4fecb5d2b822af3c187a5d1a2b729cd745745af521cc3",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-10.jpg",
+      "sha256": "e30ce8791fe426a563220e52d7357500fb9061faba73c5e807fc3b7b76ebc9f9",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/discovery-01/assets/sheet-11.jpg",
+      "sha256": "36124c1f52f6a6688f8be2ea73e9600e31a9ccc337fcf969f3dddc5d0fae83d6",
+      "inspection": "Visually reviewed this batch; historical archive contact sheet."
+    },
+    {
+      "path": "docs/creative/design-language/sourcing/case-shop-24/retained-1.png",
+      "sha256": "6a39a8dcb3b569f20b797cda81c4e3f0e79bedc5b6b83360417c6512936c4510",
+      "inspection": "Visually reviewed this batch; previous 24 additions."
+    },
+    {
+      "path": "docs/creative/design-language/sourcing/case-shop-24/retained-2.png",
+      "sha256": "0cf2198eed4b4f2ceaf96286817d24a51d7c4db69525bcdba373838f57e70b84",
+      "inspection": "Visually reviewed this batch; previous 24 additions."
+    }
+  ],
+  "full_image_followups": [
+    "feral-11 vs DLS-ETSY-032: different drawing, same premise; not duplicate",
+    "feral-16 vs DLS-ETSY-047: different art, same caption; retained",
+    "rice-08 vs rice-12: near-art variant; retain one",
+    "garden-03 vs DLS-CS-017: related assets/recomposition; not identical complete art",
+    "birder-15 vs DLS-CS-023: same complete artwork on different garment"
+  ],
+  "dependence_limits": "24 new retained references, not 24 independent artists, mechanisms or sales observations. Shared assets, sellers, print vendors and uncredited creators remain possible. No automated perceptual-image similarity or exhaustive reverse-image ownership search was performed.",
+  "decision_counts": {
+    "retained": 24,
+    "existing_reference": 40,
+    "not_selected": 66,
+    "provenance_hold": 1,
+    "artwork_variant": 5,
+    "out_of_scope_brand_merch": 5
+  }
+}

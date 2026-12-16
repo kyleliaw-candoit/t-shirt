@@ -2,7 +2,13 @@
 
 ## Latest expansion — December 15, 2026
 
-The [case-study shop batch](sourcing/case-shop-24/README.md) adds 24 image-backed captures from six shops after screening 58 best-seller candidates. The working collection now contains 244 source-level references; creator independence is not established. [Two CAR: WRONG applications](applications/CASE-SHOP-01/README.md) and their frozen initial assessment are ready for Founder review. This work is in PR #168, stacked on the working-methodology PR #167. Historical records below retain their original scope.
+The [second 24-reference bestseller batch](sourcing/bestsellers-24-02/README.md) is complete under working v0.3: 141 collection entries screened, 24 new front-design references retained across eight case-study shops, and deduplication against the existing 244. The working collection now contains **268 source-level records**; creator independence is not established. [Findings](sourcing/bestsellers-24-02/Recipe-Synthesis.md) sharpen garment-dependent meaning, text/image relationships, ornament placement and the distinction between technical, companionable and reverent fine-line treatments. The batch includes images, all screening decisions and application-fit/mismatch hypotheses. It adds no original product artwork or new methodology version.
+
+The [previous case-study shop batch](sourcing/case-shop-24/README.md) added 24 references from six shops after screening 58 candidates, taking the archive from 220 to 244. Its [Founder application feedback](applications/CASE-SHOP-01/Founder-Feedback.md) finds both assigned voices good but their concept fit poor. That historical batch remains in PR #168, stacked on working-methodology PR #167; its records are preserved.
+
+The [voice/recipe selection procedure](Voice-Selection-Procedure.md) passed its first [CAR: WRONG calibration](applications/VOICE-SELECTION-01/Founder-Feedback.md): the Founder finds both process-selected voices suitable and better fitting than the earlier pair. The earlier pair still passed its assigned-voice application test. Continue working v0.3 and check selection prospectively on different concepts; this one-concept success does not establish general reliability or require a new version.
+
+**Ongoing scanning:** use the [v0.3 guidance](Visual-Recipe-Methodology.md#use-v03-in-ongoing-best-seller-scanning), including case-study-shop T-shirts, and compare future additions against the now-268-reference working collection. Preserve actual commercial-signal limits and source dependencies. The completed batches are not instructions to repeat a scan.
 
 Owner: Creative Director · Working approach agreed by Founder on October 19, 2026 (America/Chicago) · Recipe candidates provisional
 
