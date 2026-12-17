@@ -331,6 +331,22 @@ Maximize credible reach within the approved audience while preserving a specific
 
 Keep authenticity depth, plausible audience breadth, identity communication, intended response and desire to wear as separate judgments. A strong score in one cannot compensate for a failed essential criterion. Use existing review checkpoints; this creates no additional routine Founder approval layer.
 
+## 7.3 Concept strength and visual opportunity
+
+Founder-endorsed clarification, December 17, 2026: deliberately seek both concepts whose meaning can be carried by expressive imagery and concepts whose wording is strong enough to stand with little or no illustration. Recognition and visual desirability can both be high; which attracts first does not determine whether the design needs an image.
+
+Use the existing concept record to consider:
+
+- **Shared moment or feeling:** what specific audience experience, tension or emotional significance is worth wearing?
+- **Meaning carried by words and images:** what does the copy establish on its own, and does a visual motif, action or relationship add essential meaning or worthwhile appeal? “No illustration needed” is a valid conclusion.
+- **Shortest useful expression:** preserve the identity cue and intended response. Concision can leave room for visual design; it is not a word-count rule. Do not compress away the revealing detail.
+- **Complete-shirt appeal:** can the intended wearer recognize themselves without our explanation, and can the idea become a convincingly designed shirt? Typography can supply the entire visual execution through letterform, rhythm, hierarchy, spacing, composition, color and garment integration.
+
+Actively look for strong wording as well as visually fertile ideas. Do not add a token object to a self-sufficient phrase, or force a concept into copy-only form to avoid the design work. Use the same authenticity, audience, identity, quality and production requirements for either format. A generic category statement does not become strong merely by being short.
+
+These questions clarify existing concept/recipe selection; they add no scoring system, routine approval gate, compulsory variants or generation quota. Review type-only, integrated type/image and image-led work together under the [assortment principle](Creative-Director-Scroll-Stop-and-Assortment-Principle.md#6-assortment-level-judgment). [R012 decision and the Founder's Marketplace concept seed](../creative/R012-Concept-and-Fashion-Assortment-20261217.md) preserve the discussion and evidence boundaries.
+
+
 ---
 
 # 8. Production Realism
@@ -392,7 +408,7 @@ The eight current visual families are a repertoire, not a compulsory taxonomy. I
 
 The bank serves two goals: (1) translate material plus creative concept into original, desirable shirts; (2) develop Creative Director taste and judgment through recorded assessments, Founder feedback and subsequent applications. Recipe use supports judgment; it does not guarantee quality or purchase interest.
 
-Before selecting or adapting a recipe, determine what the copy communicates on its own and what essential information the graphic must supply. Choose a recipe able to perform those jobs. Recheck comprehension and the connection to the intended identity group on the actual shirt, without explaining the research. Apply the [T-shirt Design Playbook](Creative-Director-Tshirt-Design-Playbook.md), including semantic hierarchy, illustration quality, typography, color, composition, scale, garment fit and overall desirability. No single check replaces the others.
+Before selecting or adapting a recipe, determine what the copy communicates on its own and whether imagery needs to supply essential information or worthwhile visual appeal. Illustration may be absent when designed typography carries the complete expression. Choose a recipe able to perform the actual jobs. Recheck comprehension and the connection to the intended identity group on the actual shirt, without explaining the research. Apply the [T-shirt Design Playbook](Creative-Director-Tshirt-Design-Playbook.md), including semantic hierarchy, illustration quality, typography, color, composition, scale, garment fit and overall desirability. No single check replaces the others.
 
 When calibrating judgment, preserve the initial assessment and append feedback and revisions separately under §7.1. Distinguish a well-designed shirt from demonstrated desire to own it. The [October 19 pilot review](../creative/design-language/reviews/2026-10-19-CAR-WRONG.md) motivates these working changes; two executions do not establish general recipe reliability.
 
