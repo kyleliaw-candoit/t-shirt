@@ -1,10 +1,10 @@
 # CAR-RECOMPOSE-01 — resolved measurement-led tall design
 
-**R-v2 is the selected revision. The previously approved tall design remains the lead.** This pass treats the cabinet, type, measurement marks and loading scene as one composition; it is more than a car flip or spacing adjustment.
+**Founder review: R-v2 is a successfully landed measurement-led design. The previously approved tall design remains the winner.** Its warm, playful graphics and typography better fit the joke. [Confirmed feedback and the voice-concept-fit lesson](Founder-feedback.md) preserve both judgments. This pass treats the cabinet, type, measurement marks and loading scene as one composition; it is more than a car flip or spacing adjustment.
 
 ![Measurement study before and after](assets/Before-after.png)
 
-[Creative Director assessment](Assessment.md) · [Prospective brief](Brief.md) · [Initial prompt](Prompts.json) · [Initial assessment](Initial-assessment.md) · [Finishing prompt](Repair-prompt.json)
+[Frozen Creative Director assessment](Assessment.md) · [Founder feedback](Founder-feedback.md) · [Prospective brief](Brief.md) · [Initial prompt](Prompts.json) · [Initial assessment](Initial-assessment.md) · [Finishing prompt](Repair-prompt.json)
 
 ## Against the approved benchmark
 

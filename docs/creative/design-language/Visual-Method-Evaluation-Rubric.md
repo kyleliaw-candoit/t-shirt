@@ -1,6 +1,6 @@
 # Visual methodology evaluation rubric
 
-Owner: Creative Director · Working rubric agreed by Founder · December 15, 2026
+Owner: Creative Director · Working rubric agreed by Founder · Updated December 17, 2026
 
 ## Decision being evaluated
 
@@ -20,6 +20,16 @@ The [24-source pilot](pilot-02-voice/README.md) assessed discrimination, actiona
 | **Restraint and efficiency** | Useful distinctions and better results justify preparation, calls, revision effort and complexity. | Label proliferation, unnecessary process or substantially higher effort for a negligible benefit. Record actual effort; do not invent missing costs or times. |
 
 For every criterion use **revised better / approximately equal / previous better / insufficient evidence**, with a concrete observation supporting the judgment. A blind reviewer uses **A better / approximately equal / B better / insufficient evidence** until the mapping is revealed. Do not compute a composite score; explain tradeoffs and material weaknesses. A substantial loss of concept clarity cannot be hidden by stronger decoration.
+
+## Voice-concept fit within finished-shirt quality
+
+December 17 clarification: record how effectively the actual visual voice supports the concept's recognition, joke or emotional turn. Keep this observation separate from execution quality and intended-voice fidelity, using the existing qualitative comparison labels rather than a new score.
+
+- Does the design land as a coherent shirt?
+- Which visible choices create its actual voice, and how do they strengthen or weaken the intended response?
+- Among eligible, landed candidates, does another voice deliver the concept more effectively? State the cue and effect, allow ties, and preserve successful execution when a candidate loses on fit.
+
+The [Founder-reviewed CAR comparison](applications/LIBRARY-APPLICATION-01/CAR-RECOMPOSE-01/Founder-feedback.md) illustrates the distinction: the measurement-led revision lands, while the approved warm, playful version better serves the joke. This is application calibration, not a controlled method-superiority test or sales evidence. Keep voice-only diagnostics scoped to their declared fidelity/transfer question; do not retroactively turn a relative-fit loss into failed voice application. Use the [selection procedure](Voice-Selection-Procedure.md#relative-voice-concept-fit) in ordinary design work.
 
 ## Product advancement gate — adopted December 16, 2026
 

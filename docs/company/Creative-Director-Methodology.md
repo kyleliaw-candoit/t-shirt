@@ -3,7 +3,7 @@ title: Creative Director Methodology
 owner: Creative Director
 status: Approved working methodology
 version: 0.8
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 reviewed_by: Founder
 ---
 
@@ -459,6 +459,16 @@ Attractive graphics, faithful voice application, authenticity and breadth do not
 ## Intended Response
 
 Evaluate humor, emotional appeal and desire to wear separately. Judge the concept against its intended response and a suitable benchmark. Do not treat a high emotional-appeal score as demonstrated humor, or any internal score as purchase evidence. If ratings are used, label the dimension and preserve qualitative reasons; avoid a composite score.
+
+## Voice-concept fit
+
+**Does the actual visual voice actively strengthen this concept's meaning, joke or emotional turn?** Being compatible with the subject is only the starting point. State the intended response before choosing the voice, then judge the rendered shirt through concrete lettering, drawing, hierarchy, spacing and contrast cues.
+
+Keep three judgments distinct: whether the design is well executed, whether it realizes the intended voice, and how effectively that voice serves the concept. A fully landed execution can remain a suitable alternative while another voice makes the same idea more compelling. Among candidates that clear the essential requirements, explicitly compare that contribution to the concept alongside overall shirt quality. Record the stronger candidate's visible advantage and tradeoff; allow a tie when there is no meaningful difference. Do not relabel the losing design as an execution failure solely because it loses the comparison.
+
+Intentional contrast can improve fit: dry formality may strengthen a joke, just as playful warmth may. Do not prescribe playful type for all humor, nostalgic treatment for all antiques, or a favorite style for every concept. Apply the [comparative selection procedure](../creative/design-language/Voice-Selection-Procedure.md#relative-voice-concept-fit); no additional score, approval gate or mandatory generation is introduced.
+
+**December 17 calibration:** the Founder accepts the revised measurement-led CAR as a landed design, while preferring the approved bold, playful version because its warm, tongue-in-cheek delivery better serves the joke. Preserve both the execution success and the relative fit decision in the [feedback record](../creative/design-language/applications/LIBRARY-APPLICATION-01/CAR-RECOMPOSE-01/Founder-feedback.md). This clarifies v0.8; it is not customer-demand evidence or a new methodology version.
 
 ## Wearability
 

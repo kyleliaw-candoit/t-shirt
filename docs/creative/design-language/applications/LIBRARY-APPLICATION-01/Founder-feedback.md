@@ -13,3 +13,9 @@ Two sideboard studies are now available. W2 is recommended for review; W1 is ret
 The Founder prefers the previously approved tall design over W2, and W2 over W1. The wide-sideboard experiment is complete; no replacement is approved. The Founder asked the Creative Director to resolve the later measurement-led tall design as a whole, with uneven spacing and the inward-facing car as observations rather than an exhaustive edit checklist.
 
 [CAR-RECOMPOSE-01](CAR-RECOMPOSE-01/README.md) contains the new composition, one typography finishing pass, matched shirt comparisons and the independent assessment before further Founder feedback. R-v2 is the selected measurement revision; the approved tall design remains the lead.
+
+## December 17 — measurement revision landed; voice-concept fit decides
+
+The Founder confirms that R-v2 substantially improves the original measurement study and has no obvious issue in their review. It is accepted as a landed execution of the recipe. The approved tall design is still the best version so far: its bolder, playful graphics and typography are warm and tongue-in-cheek, which fits the joke better.
+
+The [detailed feedback record](CAR-RECOMPOSE-01/Founder-feedback.md) preserves both the new execution's success and the approved design's comparative advantage. The Founder explicitly authorized adding voice-concept fit to the methodology. No approved artwork, merchandising selection or production status changes.

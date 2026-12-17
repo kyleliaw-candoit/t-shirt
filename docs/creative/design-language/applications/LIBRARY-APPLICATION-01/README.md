@@ -1,6 +1,6 @@
 # Two contrasting library applications
 
-**Current CAR review: [recomposed measurement-led tall design](CAR-RECOMPOSE-01/README.md). The approved tall version remains the lead.** The Founder preferred it over W2, while preferring W2 over W1. The later measurement study has now been revised through a new composition pass and typography finish. [Feedback and corrections](Founder-feedback.md) are appended; original assessments are preserved. A1 remains a learning application without a replacement recommendation. Existing approved designs remain unchanged.
+**CAR review complete: the Founder confirms the [recomposed measurement-led tall design](CAR-RECOMPOSE-01/README.md) landed, while the approved tall version remains the winner for stronger voice-concept fit.** Its warm, playful delivery better serves the joke. The Founder also preferred it over W2, while preferring W2 over W1. [Feedback and corrections](Founder-feedback.md) are appended; original assessments are preserved. A1 remains a learning application without a replacement recommendation. Existing approved designs remain unchanged.
 
 The board and table below show the initial library applications.
 
@@ -27,6 +27,6 @@ CAR also draws on [RB-017's instructional relationship](../../library/sources/RB
 | A1, revised | [Detail](assets/L-A1-v2-detail.png) / [master](assets/L-A1-v2.png) | [8.5 vs 9.5 inches](assets/L-A1-v2-footprints.png) | [Ivory vs Blue-Jean](assets/L-A1-v2-colors.png) |
 | A1, initial | [Detail](assets/L-A1-v1-detail.png) / [master](assets/L-A1-v1.png) | [Initial widths](assets/L-A1-v1-footprints.png) | [Initial hosts](assets/L-A1-v1-colors.png) |
 
-For review: do the complete shirts communicate their intended attitudes and antique/vintage identity, and does either reveal a quality weakness missing from the assessment? This is a workflow/application check, not another blind method-superiority experiment.
+The [completed CAR review](CAR-RECOMPOSE-01/Founder-feedback.md) distinguishes successful recipe execution from the voice that best serves the concept. A1 remains a learning application without a replacement recommendation. This is a workflow/application check, not a blind method-superiority experiment.
 
 The built-in image tool created the artwork; SVG/Inkscape placed unchanged masters on local blank images. Colors and fit are simulations, not verified current Printful options. Native resolution/fine lines are not production-ready. **Printful optimization and Shopify images for the approved H/T-E/B2 replacements remain outstanding in [#175](https://github.com/kyleliaw-candoit/t-shirt/issues/175).** S/N-F remains shelved.
