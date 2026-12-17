@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-17",
+  "tool": "Built-in image generation; exact tool model not exposed",
+  "records": [
+    {
+      "purpose": "Unselected generative restoration; failed native-detail/alpha check",
+      "prompt": "Use case: precise-object-edit. Asset type: separately versioned DTG production restoration of the supplied approved T-shirt artwork, not a redesign. Edit target: the supplied H-v2 transparent artwork. Preserve its exact overall composition and aspect ratio: tall antique pleated-shade table lamp left, right-hand stacked type, existing open gutter, SOLD tag at lamp base, all relative sizes and line breaks. Exact wording and breaks: I DIDN'T / NEED / IT. / BEFORE / SOMEONE ELSE / BOUGHT IT. Tag: SOLD. Preserve the specific sturdy navy serif letter shapes and contrast, pale warm cream lamp, rust tag letters, local engraving character, no new decoration. Restore at high native detail, target 3072 pixels wide or greater with clean controlled edges; reconstruct the existing contours and letter edges faithfully rather than merely blur/smooth or enlarge pixels. Remove stray ghost pixels and faint background haze. The background and all intended open spaces must be fully transparent; solid letter and illustration strokes should be opaque, with only narrow normal edge antialiasing. Keep cream fills only where the original contains cream, not behind text or the whole design. Preserve natural small engraving cuts while making important contours dependable at a 9.5-inch print width. Do not change text, line breaks, fonts, spacing, lamp proportions, layout, colors, or crop. Generous transparent exterior margin. Output artwork only, no shirt, mockup, checkerboard pixels, labels or border.",
+      "output": "assets/H-restore-v1.png"
+    }
+  ]
+}

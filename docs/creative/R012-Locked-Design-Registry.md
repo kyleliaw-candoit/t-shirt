@@ -2,7 +2,7 @@
 title: R012 Locked Design Registry
 owner: Creative Director
 status: Working record — Founder-approved design locks
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 opportunity: R012 — Antiques Treasure Hunters
 brand: Still a Find
 ---
@@ -11,7 +11,7 @@ brand: Still a Find
 
 ## Current replacements — December 16, 2026
 
-**LOCKED — Founder-approved creative designs; Printful optimization and Shopify merchandising images pending.** This current section supersedes the older H, T-E A/B and B2 directions below for future merchandising. Historical masters, derivatives, reviews and sample records remain intact.
+**LOCKED — Founder-approved creative designs. December 17: production derivatives and Shopify image package prepared; physical assessment and size-specific verification remain pending.** This current section supersedes the older H, T-E A/B and B2 directions below for future merchandising. Historical masters, derivatives, reviews and sample records remain intact.
 
 | Concept | Current authoritative artwork | Exact SHA-256 | Review presentation |
 |---|---|---|---|
@@ -21,7 +21,7 @@ brand: Still a Find
 
 [Approval, preserved design relationships and merchandising handoff](design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) · [Exact-file manifest](design-language/studies/TASTE-TARGETED-02/approved-designs.json) · [Merchandising work #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175).
 
-The selected presentations use left 1.25 / top 2 inches from the inherited 12 × 16-inch print origin. They are local simulations, not newly verified fabric/color, provider output or physical placement. Print readiness, provider checks, physical assessment and Shopify images remain outstanding. Prior sample approvals do not carry over. No live product was changed. S/N-F remains **SHELVED — creative concept**, superseding its older pending-review language. Other concepts retain their existing status.
+The approval presentations above are historical local simulations. [MERCH-175-01](design-language/applications/MERCH-175-01/README.md) now preserves separately versioned production derivatives from these exact masters, actual Printful 1717 Ivory/Pepper template checks and fifteen provider-based merchandising images. [Provider verification](design-language/applications/MERCH-175-01/Provider-verification.json) and [image/hash mapping](design-language/applications/MERCH-175-01/Merchandise-manifest.json) identify the exact selected files. Left 1.25 / top 2 inches remain measured from the 12 × 16-inch print origin, not the collar. Physical print assessment, size-specific placement/scaling and subsequent commerce handoff remain outstanding in #175. Prior sample approvals do not carry over. No live product was changed or sample purchased. S/N-F remains **SHELVED — creative concept**, superseding its older pending-review language. Other concepts retain their existing status.
 
 ## Historical H approval — December 16, 2026 (superseded above)
 
