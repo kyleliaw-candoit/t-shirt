@@ -480,7 +480,9 @@ Record a concise observation → effect on the intended character/meaning → pr
 
 Preserve useful paired images with reasons: before/after changes and contrasting executions where the same apparent trait works differently. Retain original judgments and append feedback rather than retroactively improving the assessment. This provides retrievable taste calibration; it does not guarantee future judgment or establish customer preference.
 
-Use judgment, not a numerical score.
+Finish those four lenses with the [calibrated whole-shirt standard](../creative/design-language/Design-Quality-Calibration.md): **Does the complete shirt demonstrate convincing design judgment, judged against strong, wearable examples in a relevant visual voice?** Record **meets / needs work / uncertain** and name the visible relationships supporting the verdict. These are qualitative execution dispositions, not an additional score or approval gate. A pass needs positive design evidence; a hold needs a material issue and a credible next move. Keep optional polish and comparative preference separate from the threshold.
+
+Use judgment, not a numerical score. Judge a quiet, primitive, delicate or exuberant voice on its own terms; do not make boldness, neatness, complexity, smallness or any preferred layout universal requirements. The Founder's flowing-chair praise recognizes broader stylistic range, not a directive to favor that style. Preserve the best version and stop when another change lacks worthwhile expected benefit.
 
 ---
 

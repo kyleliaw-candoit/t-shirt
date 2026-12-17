@@ -19,3 +19,9 @@ The Founder prefers the previously approved tall design over W2, and W2 over W1.
 The Founder confirms that R-v2 substantially improves the original measurement study and has no obvious issue in their review. It is accepted as a landed execution of the recipe. The approved tall design is still the best version so far: its bolder, playful graphics and typography are warm and tongue-in-cheek, which fits the joke better.
 
 The [detailed feedback record](CAR-RECOMPOSE-01/Founder-feedback.md) preserves both the new execution's success and the approved design's comparative advantage. The Founder explicitly authorized adding voice-concept fit to the methodology. No approved artwork, merchandising selection or production status changes.
+
+## December 17 — stylistic range and calibrated design judgment
+
+The Founder clarifies that praise for the flowing hand-drawn chair concerns the Creative Director's **expanded stylistic range**, not a preference for this particular style. Do not turn this observation into a mandate for delicate, flowing or feminine-leaning artwork, or into a whole-design replacement approval.
+
+The Founder authorizes calibrating the standard: **Does the complete shirt demonstrate convincing design judgment, judged against strong, wearable examples in a relevant visual voice?** The [calibration record](../../Design-Quality-Calibration.md) reinspects eight existing application artworks and three retained teaching sources, distinguishes execution quality from relative fit and fidelity, and supplies pass/work/uncertain boundaries within existing review. This is retrospective and feedback-informed. Original assessments, approved masters and production status remain unchanged.

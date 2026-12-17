@@ -17,6 +17,8 @@ The [two prospective applications](../applications/LIBRARY-APPLICATION-01/README
 
 The [December 17 CAR feedback](../applications/LIBRARY-APPLICATION-01/CAR-RECOMPOSE-01/Founder-feedback.md) is a comparative-fit teaching case: the revised measurement recipe lands, but the approved warm, playful execution remains preferred because it serves the joke better. This preserves the new recipe's execution success without treating every successful application as an equally strong concept pairing.
 
+Conclude step 6 with the [calibrated whole-shirt quality standard](../Design-Quality-Calibration.md). It anchors meets / needs work / uncertain judgments to eight existing applications and three contrasting retained sources; it adds no new source admissions, generation quota or approval gate. Judge the whole garment against relevant voices, identify positive design choices, and require a material visible reason for further work. The chair application demonstrates expanded stylistic range, not a Founder preference for that style. Use this bar prospectively in normal concept work and preserve initial judgments before feedback.
+
 ## What the library does and does not establish
 
 Source images and source-record hashes are retained. The archive's historical commercial evidence is available from each source record; this work did not recheck current rankings, verify unit sales, or establish why a design sold. The 268 records are not 268 independent creators, 268 quality endorsements, or a representative sample of all apparel styles. Source motifs, branding and recognizable borrowed properties are not stock assets to reuse.

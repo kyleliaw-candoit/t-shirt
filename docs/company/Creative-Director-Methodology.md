@@ -420,6 +420,14 @@ Ask:
 - Does the execution accidentally rely on a category cliché the strategy rejected?
 - Would someone plausibly choose to put this on their body?
 
+## 9.3 Calibrated whole-shirt design judgment
+
+Finish the existing execution review by asking: **Does the complete shirt demonstrate convincing design judgment, judged against strong, wearable examples in a relevant visual voice?** Use the actual shirt and relevant retained reference images, not recipe compliance or a persuasive description. Name the positive relationships in hierarchy, typography/drawing, composition, character and garment integration that make the whole work.
+
+The [December 17 calibration](../creative/design-language/Design-Quality-Calibration.md) supplies eight existing application judgments and three contrasting teaching anchors. Record **meets the standard / needs work / uncertain**, with concrete visual evidence. A hold or further generation needs an observation, material effect, credible correction and what must be preserved. Optional polish can coexist with a pass; a losing alternative can still pass. Apply §10.1's proportionate refinement and stopping rule.
+
+This is a synthesis of existing craft requirements, not a new score, approval gate, authorship test or style mandate. Keep quality separate from voice fidelity, voice-concept fit, essential identity/audience criteria, production readiness and customer demand. Preserve frozen judgments and append calibration; the current examples are feedback-informed, not new blind evidence. The Founder's chair observation praises expanded stylistic range, not a preference for that particular style. Versions remain v0.8 / working v0.3.
+
 ---
 
 # 10. Creative Evaluation

@@ -46,6 +46,8 @@ For original applications, judge complete-shirt quality, intended-voice fidelity
 
 **December 17 — voice-concept fit:** also judge how the actual voice strengthens the concept's intended response, separately from whether the requested voice was captured or the composition landed. Among eligible, well-executed alternatives, compare that contribution rather than stopping at general suitability. A suitable voice can lose to another that better serves the joke or emotional turn. Use the [official criterion](../../company/Creative-Director-Methodology.md#voice-concept-fit) and [comparative selection guidance](Voice-Selection-Procedure.md#relative-voice-concept-fit). During source capture, record this as an application-fit hypothesis; validate the actual pairing during design. This refines working v0.3 without a new capture axis or retrospective relabeling of earlier results.
 
+**December 17 — calibrated whole-shirt judgment:** use the [eight-application/three-source calibration](Design-Quality-Calibration.md) to conclude existing execution review with meets / needs work / uncertain, supported by the actual shirt and strong relevant references. This is a synthesis of craft, not an additional capture axis, score or approval gate. A suitable recipe and faithful voice do not automatically produce a convincing complete design. Preserve stylistic range; the Founder's chair praise is not a preference for that particular style. Quality, relative concept fit, fidelity and production remain separate.
+
 ## Minimum useful source record
 
 Use a compact record containing:
