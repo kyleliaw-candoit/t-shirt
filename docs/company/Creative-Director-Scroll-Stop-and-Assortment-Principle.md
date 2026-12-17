@@ -3,7 +3,7 @@ title: Creative Director Scroll-Stop and Assortment Principle
 owner: Creative Director
 status: Living Working Guide
 version: 0.2
-last_updated: 2026-10-21
+last_updated: 2026-12-17
 ---
 
 # Creative Director — Scroll-Stop and Assortment Principle
@@ -74,32 +74,13 @@ One shirt may perform multiple roles, but it does not need to perform all of the
 
 ## 3. Fashion-First Designs Are Legitimate
 
-A fashion-first design may use familiar, generic, or even cliché category material if the apparel execution is exceptional.
+A fashion-first design can earn its place through visual desirability while expressing the approved brand through the complete shirt. It can be restrained or emphatic, typographic or illustrated. Fashion appeal is not limited to scroll-stop performance, large graphics or minimal copy.
 
-For this class of design, it can be rational to prefer:
+**The current methodology's identity gate applies.** A subtle cue can work when the wording, imagery or their relationship positively communicates the intended buyer identity. An attractive shirt with weak or uncertain identity communication does not pass on visual quality alone. This clarification supersedes the earlier permission for a “weak category cue”; a brand story or product description cannot supply missing meaning for the shirt.
 
-> **great T-shirt design + weak category cue**
+Familiar category material, expressive lettering, recognizable objects, abstraction and ornament are available when they produce a distinctive, wearable expression. Preserve the useful conceptual or emotional meaning without demanding equal insider depth from every assortment role. Recognition-led shirts receive the same standard of design craft.
 
-instead of:
-
-> **good-but-not-great T-shirt design + very clear category cue**
-
-The category connection only needs to be strong enough that the shirt still belongs in the brand world.
-
-This permits the Creative Director to use:
-
-- familiar retro language,
-- decorative stars or sunbursts,
-- oversized script,
-- generic vintage objects,
-- bold marks,
-- trend-aware composition,
-- strong graphic abstraction,
-- intentionally shallow but attractive phrases,
-
-when those choices improve the shirt and strengthen the assortment.
-
-The goal is not superficiality for its own sake. The goal is **visual desire with a commercial job**.
+The Founder-endorsed [concept-selection clarification](Creative-Director-Methodology.md#73-concept-strength-and-visual-opportunity) deliberately seeks ideas that give imagery room to work and ideas whose words can carry the concept without illustration. Typography is itself visual design; concept strength, fashion appeal and illustration content are separate considerations.
 
 ---
 
@@ -147,6 +128,10 @@ Also ask:
 - Does the assortment contain both immediate and slow-burn products?
 
 A visually varied collection may increase the chance that different customers find an entry point without weakening the deeper brand hypothesis.
+
+**Keep copy-only designs from dominating the Still a Find assortment.** At selection and merchandising review, inspect the actual group of shirts and the prominent storefront presentation. Consider type-only, integrated type/image and image-led formats alongside voice, reading effort, silhouette and energy. When text-led designs already crowd the selection, favor a strong complementary execution or defer a repetitive candidate; do not fill the store with copy-only work because it is quick to produce.
+
+This is an assortment judgment, not a fixed percentage, a requirement for every batch to contain all formats, or a reason to add illustration to a strong type-only shirt. A type-only design may itself be highly fashion-led. Count executions separately when judging the visual storefront mix, and count sibling executions once when judging concept breadth. The [R012 decision record](../creative/R012-Concept-and-Fashion-Assortment-20261217.md) preserves the Founder's examples.
 
 ---
 
