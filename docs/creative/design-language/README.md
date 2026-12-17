@@ -1,5 +1,9 @@
 # Design-language recipe bank
 
+## Marketplace concept development — December 17, 2026
+
+[MARKETPLACE-01](applications/MARKETPLACE-01/README.md) develops the Founder’s Marketplace browsing seed into **HELP. I'M ON FACEBOOK MARKETPLACE AGAIN.** Five wording routes were compared; one typography-only execution was generated, evaluated against actual reference images, and tested locally at two footprints and four garment colors. Ivory at 9.5 inches is the Creative Director’s review candidate. Founder approval, production preparation and the applied Printful check remain pending. Existing approvals, methodology, archive counts and teaching counts are unchanged.
+
 ## Childhood creative revision — December 17, 2026
 
 The Founder approved PR #178, now merged at [793f935](https://github.com/kyleliaw-candoit/t-shirt/commit/793f935ee02f1be04649f2be2e178701d07b1807), and authorized the new shopper-facing childhood copy and objects. [CHILDHOOD-02](applications/CHILDHOOD-02/README.md) develops two visual-led directions and a focused line-treatment repair. The Founder subsequently preferred B, requested the pixel pet now in A-v2, then approved revised A and requested production work for both. [A-v2 and B-v2 are locked creative designs](applications/CHILDHOOD-02/Approval-and-Merchandising.md) within one concept family, with B preferred; production is queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180). [Brand Manager consultation](applications/CHILDHOOD-02/Brand-Manager-Consultation.md) records the proposed mix of concept-led and fashion-led shirts without changing methodology. Initial assessments remain frozen, and archive/teaching counts are unchanged.
