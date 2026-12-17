@@ -1,6 +1,6 @@
 # CAR-WIDE-01 — two low, wide cabinet designs
 
-**W2 is the Creative Director recommendation for review.** W1 preserves the earlier sturdy heritage voice; W2 uses a lighter, relaxed hand-drawn voice and a broader scene. Neither replaces an approved master without a new approval.
+**Founder review: the previously approved tall design is preferred over W2; W2 is preferred over W1.** The approved tall design remains the lead. [Feedback](Founder-feedback.md) is appended to the original Creative Director assessment. W1 preserves the earlier sturdy heritage voice; W2 uses a lighter, relaxed hand-drawn voice and a broader scene. These studies do not replace the approval. The next requested work is the [measurement-led tall revision](../CAR-RECOMPOSE-01/README.md).
 
 ![Two wide cabinet designs on the same shirt](assets/Two-wide-designs.png)
 

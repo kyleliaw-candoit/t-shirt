@@ -1,6 +1,6 @@
 # Two contrasting library applications
 
-**Current CAR review: [two low, wide sideboard designs](CAR-WIDE-01/README.md), with W2 recommended.** The Founder preferred the earlier tall CAR to the initial L-CAR study below and identified uneven spacing. [Feedback and correction](Founder-feedback.md) are appended; the original assessment is preserved. A1 remains a learning application without a replacement recommendation. Existing approved designs remain unchanged.
+**Current CAR review: [recomposed measurement-led tall design](CAR-RECOMPOSE-01/README.md). The approved tall version remains the lead.** The Founder preferred it over W2, while preferring W2 over W1. The later measurement study has now been revised through a new composition pass and typography finish. [Feedback and corrections](Founder-feedback.md) are appended; original assessments are preserved. A1 remains a learning application without a replacement recommendation. Existing approved designs remain unchanged.
 
 The board and table below show the initial library applications.
 
@@ -8,7 +8,7 @@ The board and table below show the initial library applications.
 
 | Study | Recipe / voice | Review disposition |
 |---|---|---|
-| L-CAR — WIDTH & HEIGHT: PERFECT. / CAR: WRONG. | Meaningful measurement/check composition; composed, wry workshop authority | Initial advance recommendation superseded after Founder feedback. See [wide-cabinet comparison](CAR-WIDE-01/README.md). |
+| L-CAR — WIDTH & HEIGHT: PERFECT. / CAR: WRONG. | Meaningful measurement/check composition; composed, wry workshop authority | Initial advance recommendation superseded after Founder feedback. See the [current tall revision](CAR-RECOMPOSE-01/README.md) and [wide-cabinet comparison](CAR-WIDE-01/README.md). |
 | L-A1 — GOOD ANTIQUES DON'T SHOUT. | Spare antique-chair contour and quiet caption; attentive appreciation | Keep as a learning application. Repair improves voice and spacing; whole-design distinction remains limited. |
 
 [Full frozen assessment](Assessment.md) · [Pre-generation plan](Plan.md) · [Initial prompts](Prompts.json) · [Initial misses](Initial-assessment.md) · [Repair prompt](Repair-prompts.json) · [Measured layout metadata](Layouts.json)
