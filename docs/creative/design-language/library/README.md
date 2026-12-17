@@ -25,6 +25,8 @@ Conclude step 6 with the [calibrated whole-shirt quality standard](../Design-Qua
 
 [H/T-E/B2 production preparation](../applications/MERCH-175-01/README.md) is separately complete for digital review and physical sampling, with provider templates and image/version mappings. Physical and size-specific verification remain open in #175.
 
+The Founder subsequently authorized the new childhood copy/objects and a visual-led treatment. [CHILDHOOD-02](../applications/CHILDHOOD-02/README.md) contains two directions and one focused line-treatment repair. The Creative Director recommends B-v2 for creative review; its type/curve relationships and open cloth provide the positive quality evidence. Production remains paused. This supersedes the copy-discussion hold for creative development while preserving the previous artwork and feedback.
+
 ## What the library does and does not establish
 
 Source images and source-record hashes are retained. The archive's historical commercial evidence is available from each source record; this work did not recheck current rankings, verify unit sales, or establish why a design sold. The 268 records are not 268 independent creators, 268 quality endorsements, or a representative sample of all apparel styles. Source motifs, branding and recognizable borrowed properties are not stock assets to reuse.

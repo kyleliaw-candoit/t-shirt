@@ -37,3 +37,7 @@ Inspected December 17, 2026:
 - [The Strong, Tamagotchi](https://www.museumofplay.org/games/tamagotchi/): 1996 origin and late-1990s popularity. This supports the era cue, not current purchase intent among flea-market shoppers.
 
 No new broad archive scan, sales forecast or official methodology change is implied. These dated facts narrow a creative shortlist; visual recognition and shopper identification still need assessment on the revised design.
+
+## Subsequent authorization — December 17
+
+The Founder approved PR #178 and authorized proceeding with the new copy and proposed objects. He also asked to exploit the shorter copy as an opportunity for visual/fashion-led design: increase desirability through the visual execution itself rather than relying on the concept alone. The approved copy/object direction is now being applied in [CHILDHOOD-02](../CHILDHOOD-02/README.md). This supersedes the earlier copy-discussion hold for creative development. Production remains paused, and neither new visual is merchandise-approved by this instruction. The original feedback and first-render judgments above remain historical evidence.

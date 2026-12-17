@@ -1,10 +1,14 @@
 # Design-language recipe bank
 
+## Childhood creative revision — December 17, 2026
+
+The Founder approved PR #178, now merged at [793f935](https://github.com/kyleliaw-candoit/t-shirt/commit/793f935ee02f1be04649f2be2e178701d07b1807), and authorized the new shopper-facing childhood copy and objects. [CHILDHOOD-02](applications/CHILDHOOD-02/README.md) develops two visual-led directions and a focused line-treatment repair. The Founder subsequently preferred B, requested the pixel pet now in A-v2, then approved revised A and requested production work for both. [A-v2 and B-v2 are locked creative designs](applications/CHILDHOOD-02/Approval-and-Merchandising.md) within one concept family, with B preferred; production is queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180). [Brand Manager consultation](applications/CHILDHOOD-02/Brand-Manager-Consultation.md) records the proposed mix of concept-led and fashion-led shirts without changing methodology. Initial assessments remain frozen, and archive/teaching counts are unchanged.
+
 ## Current application and merchandise handoff — December 17, 2026
 
 PR #177 is merged. [MERCH-175-01](applications/MERCH-175-01/README.md) prepares the separately versioned H/T-E/B2 production files, saved Printful templates and fifteen Shopify images. Physical samples and size-specific placement verification remain outstanding in [#175](https://github.com/kyleliaw-candoit/t-shirt/issues/175); no store publication or purchase occurred.
 
-[LIBRARY-APPLICATION-02](applications/LIBRARY-APPLICATION-02/README.md) applies the completed library in ordinary concept work, with frozen initial judgments. C01's receipt received a typography/hierarchy repair and meets for creative review. N-B's childhood design is **on hold**: Founder feedback identifies vendor-like copy and objects too old for the intended 35–45-year-old shoppers. [The appended revision](applications/LIBRARY-APPLICATION-02/Founder-feedback.md) proposes FOUND MY CHILDHOOD. / SECONDHAND. and a 1990s-centered object group. No replacement N-B art or production work has been performed. The archive remains 268 references and teaching remains 69 cases.
+[LIBRARY-APPLICATION-02](applications/LIBRARY-APPLICATION-02/README.md) applies the completed library in ordinary concept work, with frozen initial judgments. C01's receipt received a typography/hierarchy repair and meets for creative review. N-B's childhood design is **on hold**: Founder feedback identifies vendor-like copy and objects too old for the intended 35–45-year-old shoppers. [The appended revision](applications/LIBRARY-APPLICATION-02/Founder-feedback.md) proposes FOUND MY CHILDHOOD. / SECONDHAND. and a 1990s-centered object group. The old N-B artwork remains on hold; the subsequently authorized creative revision is linked above. No N-B production work has been performed. The archive remains 268 references and teaching remains 69 cases.
 
 ## Archive completion and selection library — December 16, 2026
 
