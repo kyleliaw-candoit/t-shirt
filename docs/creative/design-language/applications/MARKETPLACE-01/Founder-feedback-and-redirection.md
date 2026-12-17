@@ -28,6 +28,8 @@ Current review can consider the handwritten execution as a relaxed, broadly wear
 
 The Founder subsequently made the assortment implication explicit: gender-neutral designs are welcome, and female-leaning designs should outnumber male-leaning designs initially. Intended style direction and unisex garment cut are separate. For v2, Creative Director assesses a **gentle female lean, with low-to-moderate confidence**, from the flowing lowercase note, softer visual emphasis and muted colored ground as a combination. This is an intended styling judgment, not a claim that handwriting or blue belongs to one gender or that customer preference has been measured. No gender-specific demographic fact is inferred from a person's appearance.
 
+The audience clarification above was subsequently refined into a rough **35% female-leaning / 50% gender-neutral / 15% male-leaning design mix**, separate from the 65/35 customer prior. The [assortment registry](../../../R012-Assortment-Registry.md) records v1 as a neutral candidate and v2 as a low-confidence female-leaning candidate. Neither enters approved counts. This metadata was added after generation; it does not change the frozen direction-choice history below or establish customer demand.
+
 ## Direction choice before generation
 
 Keep the words **HELP. I'M ON FACEBOOK MARKETPLACE AGAIN.** Their capitalization may change as part of lettering. This revision evaluates the visual treatment, not a simultaneous copy rewrite.

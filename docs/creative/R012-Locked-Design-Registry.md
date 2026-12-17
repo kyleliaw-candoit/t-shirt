@@ -9,6 +9,10 @@ brand: Still a Find
 
 # R012 — Locked Design Registry
 
+## Assortment style tags — December 17, 2026
+
+The [assortment registry](R012-Assortment-Registry.md) and [JSON records](R012-Assortment-Registry.json) track intended female-leaning, gender-neutral and male-leaning styling against the Founder's rough 35/50/15 design target. The customer hypothesis remains 65/35 female/male. Style tagging does not alter artwork approvals or certify production/live-listing status. Current counts exclude superseded files and flag the CAR version mismatch: later feedback names the TASTE-60 tall design as the preferred approved lead, while this lock record still lists older Heritage/Playful masters. Do not count all of those CAR versions as current assortment slots; reconcile the exact merchandising lock separately.
+
 ## CHILDHOOD approvals — December 17, 2026
 
 **LOCKED — Founder-approved creative designs for merchandising. Production work queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180); preparation and physical verification remain outstanding.** The Founder approved revised A, authorized merging PR #179 and requested production work for both A and B. These are two executions of one concept family; B is the internal preferred/lead execution, not a market-validated winner.

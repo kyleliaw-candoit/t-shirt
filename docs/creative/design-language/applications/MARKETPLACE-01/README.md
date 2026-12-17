@@ -16,6 +16,8 @@ The Founder identified repetitive garment color and lettering after v1. [The fee
 
 V1 remains a sound bold comparison with stronger headline emphasis. It is retained with its original assessment, not retroactively declared a bad shirt. V2 is the current Creative Director recommendation; neither execution is approved.
 
+The Founder's later **35/50/15 female-leaning / neutral / male-leaning design target** is tracked separately from the 65/35 customer prior in the [assortment registry](../../../R012-Assortment-Registry.md). V1 is tagged neutral; v2 is tagged female-leaning with low confidence. Both remain candidates outside approved counts.
+
 The nearest alternate copy is **STUCK ON FACEBOOK MARKETPLACE. SEND HELP.** “Send a truck” is an available twist, but shifts the idea into hauling furniture and overlaps CAR: WRONG. Five wording routes were compared; only the lead wording was rendered. V1 used one generation; v2 used one generation and one targeted repair call. [Revision log](Revision-log.md).
 
 This is a shopper-recognition concept, with a smaller comic payoff than CAR: WRONG. The key review question is whether that recognition is strong enough to earn a shirt. The typography supplies desirability but cannot establish demand on its own.
