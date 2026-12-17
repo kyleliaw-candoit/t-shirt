@@ -59,7 +59,7 @@ Artwork/review images and approval records inspected against main 8a9486b7369560
 | Execution | Style tag | Confidence | Visual basis | Evidence |
 |---|---|---|---|---|
 | R012-MARKETPLACE-01-v1 — Marketplace — bold serif | Gender-neutral | moderate | Warm fitted headline typography is broadly wearable; the treatment repeats the recent assortment. | [View](design-language/applications/MARKETPLACE-01/review/Marketplace-shirt.png) · [Art/layout](design-language/applications/MARKETPLACE-01/assets/Marketplace-v1.png) · [Status](design-language/applications/MARKETPLACE-01/README.md) |
-| R012-MARKETPLACE-01-v2 — Marketplace — handwritten | Female-leaning | low | Flowing lowercase note, softer emphasis and muted colored ground together suggest a gentle female lean. This label is provisional and does not establish demand. | [View](design-language/applications/MARKETPLACE-01/review/Marketplace-v2-shirt.png) · [Art/layout](design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png) · [Status](design-language/applications/MARKETPLACE-01/Assessment-v2.md) |
+| R012-MARKETPLACE-01-v2 — Marketplace — handwritten | Female-leaning | low | Flowing lowercase note, softer emphasis and muted colored ground together suggest a gentle female lean. This label is provisional and does not establish demand. | [View](design-language/applications/MARKETPLACE-01/review/Marketplace-v2-default-color.png) · [Art/layout](design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png) · [Status](design-language/applications/MARKETPLACE-01/README.md) |
 
 ## Version reconciliation — excluded from approved counts
 

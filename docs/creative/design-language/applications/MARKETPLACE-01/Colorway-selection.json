@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "design_id": "R012-MARKETPLACE-01-v2",
+  "decision_owner": "Creative Director, under Founder's delegated color-selection request",
+  "decision_status": "Selected for merchandising preparation; production verification outstanding",
+  "artwork_status": "Founder-preferred candidate; this color decision does not change design approval status",
+  "garment": "Comfort Colors 1717",
+  "print_method_intended": "DTG",
+  "style_tag": "female_leaning",
+  "style_tag_confidence": "low",
+  "default_color": "Berry",
+  "default_use": ["Primary product merchandising image", "Initial ad image"],
+  "offered_colors": ["Berry", "Blue Jean", "Pepper", "Moss"],
+  "master": "assets/Marketplace-v2.png",
+  "master_sha256": "18a534c3f3f0e474094b4f7de282809a73a4464b444b9ac43abddc32ff604772",
+  "ink": "Existing warm-white artwork, approximately #F8F2DE; unchanged",
+  "visible_width_in": 9.5,
+  "geometry_source": "Layouts-v2.json; selected_color there is the earlier historical choice",
+  "rendered_shortlist": ["Berry", "Wine", "Violet", "Blue Jean", "Moss", "Pepper"],
+  "provider_swatch_hex": {
+    "Berry": "#8e5a7b", "Wine": "#816977", "Violet": "#9a8ad2",
+    "Blue Jean": "#707e8d", "Moss": "#6b7053", "Pepper": "#514f4c"
+  },
+  "provider_source": "https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717?technique=T-SHIRT&color=Berry&size=S",
+  "provider_observation": "Live catalog color controls and unsaved Design Maker blank previews inspected on 2026-12-17. Berry selected in US/DTG/S catalog context. Berry, Wine and Violet blank previews inspected; no artwork uploaded or template saved.",
+  "render_method": "Native SVG: observed provider swatch background, unchanged cached translucent grayscale garment shading, unchanged RGBA master. All six share the same geometry and shading.",
+  "shading_source": "../CAR-WRONG-04/blanks/Blue-Jean.png",
+  "shading_sha256": "508a4b016fe4ef3cb360f5beaa37a1c5138d9e5616649d679ab67659a45a2ad1",
+  "render_limits": "Local screen simulations, not color-specific provider photographs, applied-print verification or physical fabric matches. Garment size and pixel-to-inch geometry are approximate.",
+  "selected_board": "review/Marketplace-v2-selected-colors.png",
+  "default_preview": "review/Marketplace-v2-default-color.png",
+  "assessment": "Colorway-selection.md",
+  "production_outstanding": [
+    "Faithful clean production master and exact-file provider print check",
+    "Verify selected color/size/market/method availability and price before publication",
+    "Final Shopify and advertising merchandise assets"
+  ],
+  "assortment_count_effect": "One creative execution across four colorways; no approved-count or gender-tag change"
+}

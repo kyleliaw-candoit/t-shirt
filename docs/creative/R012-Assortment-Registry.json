@@ -275,8 +275,9 @@
       "classification_confidence": "low",
       "classification_basis": "Flowing lowercase note, softer emphasis and muted colored ground together suggest a gentle female lean. This label is provisional and does not establish demand.",
       "artwork_or_layout": "docs/creative/design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png",
-      "review_image": "docs/creative/design-language/applications/MARKETPLACE-01/review/Marketplace-v2-shirt.png",
-      "approval_or_status_record": "docs/creative/design-language/applications/MARKETPLACE-01/Assessment-v2.md",
+      "review_image": "docs/creative/design-language/applications/MARKETPLACE-01/review/Marketplace-v2-default-color.png",
+      "approval_or_status_record": "docs/creative/design-language/applications/MARKETPLACE-01/README.md",
+      "colorway_selection_record": "docs/creative/design-language/applications/MARKETPLACE-01/Colorway-selection.json",
       "initial_store_selection": null
     },
     {
