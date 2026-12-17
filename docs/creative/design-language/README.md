@@ -91,9 +91,9 @@ Preserve source provenance and the exact commercial signal (for example, seller-
 
 ## Garment, color and controlled placement
 
-The [October 21 agreed six-step workflow](Garment-and-Placement-Workflow.md) governs execution: choose the blank and develop transparent artwork; compare two measured footprints locally; compare four approved colors and select one or two; check comprehension, hierarchy, wearability and S/L/2XL proportions; verify the shortlist in Printful; save the review package. Reusable garment setup is separated from per-design work. **Garment geometry still needs calibration**: exact artwork inches do not establish the actual mockup reference size or garment-relative placement.
+The [current six-step workflow](Garment-and-Placement-Workflow.md) governs execution: choose the blank and develop transparent artwork; compare two measured footprints locally; consider the eligible color pool, render a purposeful shortlist and select 2–4 viable sale colorways plus one default merchandising/ad color; check comprehension, hierarchy, wearability and S/L/2XL proportions; verify the selected combinations in Printful; save the review package. Reusable garment setup is separated from per-design work. **Garment geometry still needs calibration**: exact artwork inches do not establish the actual mockup reference size or garment-relative placement.
 
-The current R012 brand defaults to Comfort Colors 1717, switching to Gildan 64000 for a documented conflict. Four-color trial palettes are recorded in the workflow. Recipe cards inform composition; a generated whole-shirt image does not establish production scale.
+The current R012 brand defaults to Comfort Colors 1717, switching to Gildan 64000 for a documented conflict. **Founder override, December 17: 1717 design exploration uses the full color range currently available through Printful.** The old Pepper/Ivory/Blue Jean/Moss trial palette and six-trial-color limit are superseded; historical four-color boards are examples, not restrictions. Follow the [current color policy](Garment-and-Placement-Workflow.md#current-color-policy--december-17-2026), choosing ink and garment together and checking final variant availability/costs. Recipe cards inform composition; a generated whole-shirt image does not establish production scale.
 
 ## Application and calibration
 

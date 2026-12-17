@@ -9,7 +9,7 @@ primary_users:
   - Finance Analyst
 status: Approved operating knowledge; garment choices remain product-specific
 version: 0.2
-last_updated: 2026-10-21
+last_updated: 2026-12-17
 reviewed_by: Founder
 ---
 
@@ -285,7 +285,9 @@ Gildan 64000 remains a plausible lower-risk comparator if the objective is a bro
 
 The Founder has now agreed to use **Comfort Colors 1717 as the design-stage default** for the current antique/vintage brand. If the proposed treatment meaningfully conflicts with its finish, silhouette, weight, available colors or intended wearer experience, use **Gildan 64000 Softstyle** and record the reason. This advances the earlier evaluation-only position for creative execution; it does not approve a production purchase or remove provider, economics and sample checks.
 
-Follow the [garment, color and controlled-placement workflow](../creative/design-language/Garment-and-Placement-Workflow.md). Each blank has a small trial palette. Under the Founder's December 17 clarification, the initial Still a Find assortment normally offers **2–4 viable garment colors per design**, with **one best color selected as the default for merchandising and initial ad images**. Offered variants and the default presentation color are separate decisions. Confirm current provider/color/size availability and assess the complete ink/garment pairing before sale; do not add a weak colorway merely to reach the range. Preserve design-specific choices and verification in product records rather than turning this playbook into a live catalog. Color/size variants do not count as additional creative designs.
+Follow the [garment, color and controlled-placement workflow](../creative/design-language/Garment-and-Placement-Workflow.md#current-color-policy--december-17-2026). **The Founder's December 17 override opens Comfort Colors 1717 design exploration to its full color range currently available through Printful.** The former Pepper/Ivory/Blue Jean/Moss palette and six-trial-color expansion limit are superseded for 1717. Select a small, purposeful shortlist for each concept, artwork, intended audience and assortment; choose ink with the garment instead of forcing one ink treatment onto every color. No separate palette expansion is needed to consider another available 1717 color.
+
+The initial Still a Find assortment still normally offers **2–4 viable garment colors per design**, with **one best color selected as the default for merchandising and initial ad images**. Offered variants and the default presentation color are separate decisions. Confirm current provider/color/size/region/printing-method availability and variant costs before sale; do not add a weak colorway merely to reach the range. Preserve design-specific choices and verification in product records rather than turning this playbook into a live catalog. Color/size variants do not count as additional creative designs. This change does not itself alter existing product selections or the separate Gildan 64000 baseline.
 
 ## 11. Knowledge update policy
 
