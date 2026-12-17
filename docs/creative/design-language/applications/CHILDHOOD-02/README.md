@@ -1,8 +1,8 @@
 # FOUND MY CHILDHOOD. / SECONDHAND.
 
-December 17, 2026 · **A-v2 and B-v2 recommended for creative approval; B preferred; production paused**
+December 17, 2026 · **A-v2 and B-v2 Founder-approved; B preferred; production queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180)**
 
-The Founder subsequently endorsed B's restrained fashion taste, also praised A and requested a pixel pet on A's small screen. That edit is complete. Creative Director and Strategy Advisor recommend retaining both as two meaningfully different executions of one concept family; formal approval of the final pair remains pending. [Founder feedback, updated A and joint recommendation](Founder-feedback.md) · [Strategy Advisor review](Strategy-Consultation.md).
+The Founder endorsed B's restrained fashion taste, also praised A and requested a pixel pet on A's small screen. After that edit and the joint Creative Director/Strategy Advisor recommendation, the Founder approved revised A, authorized merging PR #179 and requested production work for both designs. **Both are now creatively approved as two executions of one concept family.** [Approval and production handoff](Approval-and-Merchandising.md) · [Exact approved files](approved-designs.json) · [Prior feedback and recommendation](Founder-feedback.md) · [Strategy Advisor review](Strategy-Consultation.md).
 
 The Founder approved and authorized merging [PR #178](https://github.com/kyleliaw-candoit/t-shirt/pull/178), merged at [793f935](https://github.com/kyleliaw-candoit/t-shirt/commit/793f935ee02f1be04649f2be2e178701d07b1807). He then authorized the revised shopper-facing copy and proposed objects, and asked to try a visual/fashion-led approach that earns desirability through the design itself.
 
@@ -10,7 +10,7 @@ This round creates two original directions using the portable CD player and wire
 
 ![Updated A and B on the selected Ivory garment](review/Current-pair.png)
 
-**Preferred execution: B-v2, Ivory, 10.5-inch visible width.** It combines recurring curves, relaxed lettering and exposed cloth into a lighter whole-shirt design. **A-v2, Ivory, 9.5 inches** is the proposed playful alternative with the requested pixel pet; it succeeds A-v1 within this proposed pair. [Original pre-feedback assessment](Assessment.md) remains unchanged; [current recommendation](Founder-feedback.md) is appended separately.
+**Preferred execution: B-v2, Ivory, 10.5-inch visible width.** It combines recurring curves, relaxed lettering and exposed cloth into a lighter whole-shirt design. **A-v2, Ivory, 9.5 inches** is the approved playful alternative with the requested pixel pet; it succeeds A-v1. The preference for B is an internal judgment, not a customer-demand result. [Original pre-feedback assessment](Assessment.md) remains unchanged; [approval and subsequent rationale](Approval-and-Merchandising.md) are recorded separately.
 
 | Review item | Evidence |
 |---|---|
@@ -21,7 +21,7 @@ This round creates two original directions using the portable CD player and wire
 | Size comparison | [A: 9.5 / 10.5 in](review/A-footprints.png) · [B: 9.5 / 10.5 in](review/B-footprints.png) |
 | Four-color shortlist | [A colors](review/A-colors.png) · [B colors](review/B-colors.png) |
 | Repair and previous concept | [B-v1 / B-v2](review/B-repair-comparison.png) · [previous / revised](review/Old-new-comparison.png) |
-| Reusable transparent art | [A-v2.png, proposed alternative](assets/A-v2.png) · [B-v2.png, preferred](assets/B-v2.png) · [A-v1.png, historical](assets/A-v1.png) · [B-v1.png, historical](assets/B-v1.png) |
+| Reusable transparent art | [A-v2.png, approved alternative](assets/A-v2.png) · [B-v2.png, approved/preferred](assets/B-v2.png) · [A-v1.png, historical](assets/A-v1.png) · [B-v1.png, historical](assets/B-v1.png) |
 
 ## Direction, learning and evidence
 
@@ -37,4 +37,6 @@ Retained teaching sources inspected: [TC-010](../../studies/TASTE-60-01/cases/TC
 
 `build_reviews.py` preserves the initial comparisons; `build_pet_reviews.py` creates the added A-v2 review views. Both reuse the measured local layout helper in MERCH-175-01 and cached 1717 blanks; Pillow reads artwork bounds and Inkscape renders the SVG comparisons. Layout rendering does not alter master bytes. [Layouts.json](Layouts.json) retains the first-round geometry and limits; [A-pet-revision.json](A-pet-revision.json) records the new A master. Its unchanged visible dimensions and materially preserved palette allow reuse of the prior footprint/color comparisons, with the new shirt and detail checked separately. [Validation.json](Validation.json) records the initial checks; [Pet-revision-validation.json](Pet-revision-validation.json) records this follow-up. [Asset-manifest.json](Asset-manifest.json) fingerprints all retained artwork and review images.
 
-The images are **creative local simulations**, not newly verified Printful output or exact physical fabric colors. Native detail and transparency have not been optimized. No provider template, merchandise-image set, purchase or store publication was created for this concept. Review visual desirability, shopper identity and the intended era before deciding whether either execution should become an approved merchandise direction.
+The images are **creative local simulations**, not newly verified Printful output or exact physical fabric colors. Native detail and transparency have not been optimized. No provider template, merchandise-image set, purchase or store publication was created for this concept. The earlier production pause is superseded by the authorized work queue in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180); creative approval is complete and production preparation remains outstanding.
+
+[Brand Manager's assortment consultation](Brand-Manager-Consultation.md) discusses the Founder's proposal to intentionally develop both concept-led and fashion-led shirts. The shared recommendation retains current craft and identity standards while varying what leads. This is a recorded discussion, not a methodology revision or a new design batch.

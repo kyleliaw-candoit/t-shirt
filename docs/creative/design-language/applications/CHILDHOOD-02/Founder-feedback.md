@@ -1,6 +1,8 @@
 # Founder feedback and two-execution recommendation
 
-December 17, 2026 · **Joint CD/Strategy recommendation; pair approval pending; production paused**
+December 17, 2026 · **Historical consultation, followed by Founder approval recorded below**
+
+**Current status:** the Founder subsequently approved revised A, authorized merging PR #179 and requested production work for both A and B. [A-v2 and B-v2 are now locked creative designs](Approval-and-Merchandising.md); production is queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180). The earlier pending/paused language below is retained as the pre-approval record.
 
 ## Founder feedback
 
@@ -31,7 +33,7 @@ Keeping both as approved creative options would not require simultaneous product
 
 When normal commerce work eventually resumes, customer behavior can inform whether to keep both or prioritize one. Record exposure, placement, offer and garment/color alongside outcomes; raw sales under unequal exposure do not establish preference. No dedicated test, new research program or arbitrary ad-budget split is needed for the present creative decision.
 
-## Status recorded now
+## Status recorded before final Founder approval
 
 **Creative Director and Strategy Advisor recommend CHILDHOOD-02 B-v2 and A-v2 for creative approval. B-v2 is the preferred restrained execution; A-v2 is the playful color alternative and includes the requested pixel pet. These are two executions of one concept family. Founder approval of the pair is pending. Production remains paused; neither design is production-approved, published or market-validated.**
 

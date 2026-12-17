@@ -9,6 +9,17 @@ brand: Still a Find
 
 # R012 — Locked Design Registry
 
+## CHILDHOOD approvals — December 17, 2026
+
+**LOCKED — Founder-approved creative designs for merchandising. Production work queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180); preparation and physical verification remain outstanding.** The Founder approved revised A, authorized merging PR #179 and requested production work for both A and B. These are two executions of one concept family; B is the internal preferred/lead execution, not a market-validated winner.
+
+| Execution | Current authoritative artwork | Exact SHA-256 | Review presentation |
+|---|---|---|---|
+| R012-CHILDHOOD-02-A — playful color | [A-v2.png](design-language/applications/CHILDHOOD-02/assets/A-v2.png) | `4aef3e25d9bf1cb198868cdda43969c1283799ae6362fa89f87f4d511693ec01` | 1717 Ivory, 9.5 × 9.7275 in |
+| R012-CHILDHOOD-02-B — restrained line | [B-v2.png](design-language/applications/CHILDHOOD-02/assets/B-v2.png) | `43c104099ee8d65b157a05fa95cf6f6a503ecde033e40781ee494a6ec9597bbc` | 1717 Ivory, 10.5 × 9.63529 in |
+
+[Approval and production handoff](design-language/applications/CHILDHOOD-02/Approval-and-Merchandising.md) · [Exact-file approval manifest](design-language/applications/CHILDHOOD-02/approved-designs.json). Preserve `FOUND MY CHILDHOOD. / SECONDHAND.`, the FLEA MARKET tag, A's pixel pet and colorful compact treatment, and B's open drawing and exposed cloth. The approved artwork is authoritative. Save production derivatives separately. Left/top values in the handoff use the print origin, not the collar; the local simulations are not Printful or physical verification. A-v1/B-v1 and the older vendor-facing CHILDHOOD design are historical. Existing locks below are unchanged.
+
 ## Current replacements — December 16, 2026
 
 **LOCKED — Founder-approved creative designs. December 17: production derivatives and Shopify image package prepared; physical assessment and size-specific verification remain pending.** This current section supersedes the older H, T-E A/B and B2 directions below for future merchandising. Historical masters, derivatives, reviews and sample records remain intact.
