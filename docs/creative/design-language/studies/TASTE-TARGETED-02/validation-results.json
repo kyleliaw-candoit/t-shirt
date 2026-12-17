@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "status": "PASS \u2014 package integrity; creative and production limitations remain",
+  "checks": {
+    "new_case_count": 9,
+    "cumulative_teaching_cases": 69,
+    "deduplication": "9 unique candidate IDs and product URLs; no overlap with first 60",
+    "source_image_hashes_verified": 14,
+    "generated_masters": [
+      "H-v1",
+      "H-v2",
+      "TE-v1",
+      "TE-v2",
+      "B2-v1"
+    ],
+    "approved_baselines_unchanged": [
+      "H-old",
+      "TE-old",
+      "TE-A",
+      "B2-old"
+    ],
+    "footprints_colors_comparisons": "All three have matched-width baselines, two footprints, four colors and 9.5-inch review images",
+    "local_markdown_links_checked": 96,
+    "svg_files_parsed": 26,
+    "visual_review": "Manual inspection recorded in Applications.md; exact words and antique/purchase cues visually checked"
+  },
+  "alpha_profile": [
+    {
+      "artwork": "H-v1",
+      "alpha_0_fraction": 0.597607,
+      "alpha_1_to_15_fraction": 0.058498,
+      "alpha_16_to_239_fraction": 0.027729,
+      "alpha_240_to_255_fraction": 0.316166
+    },
+    {
+      "artwork": "H-v2",
+      "alpha_0_fraction": 0.670026,
+      "alpha_1_to_15_fraction": 0.037872,
+      "alpha_16_to_239_fraction": 0.023523,
+      "alpha_240_to_255_fraction": 0.268579
+    },
+    {
+      "artwork": "TE-v1",
+      "alpha_0_fraction": 0.339025,
+      "alpha_1_to_15_fraction": 0.341644,
+      "alpha_16_to_239_fraction": 0.051875,
+      "alpha_240_to_255_fraction": 0.267457
+    },
+    {
+      "artwork": "TE-v2",
+      "alpha_0_fraction": 0.061062,
+      "alpha_1_to_15_fraction": 0.677044,
+      "alpha_16_to_239_fraction": 0.046083,
+      "alpha_240_to_255_fraction": 0.215811
+    },
+    {
+      "artwork": "B2-v1",
+      "alpha_0_fraction": 0.326909,
+      "alpha_1_to_15_fraction": 0.026299,
+      "alpha_16_to_239_fraction": 0.015553,
+      "alpha_240_to_255_fraction": 0.63124
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "shop": "Sauce Town",
+    "url": "https://saucetown.co/",
+    "final_url": "https://saucetown.co/",
+    "observed_date": "2026-12-15",
+    "html_sha256": "6e100b4a0173b0e27a4df88aa9f1ffb454e8d5afefbd391a57e8710c926784a7",
+    "signal": "Homepage BEST SELLERS section; displayed order, not audited sales rank",
+    "sort_evidence": [],
+    "screened_roster": [
+      {
+        "position": 1,
+        "candidate": "sauce-01",
+        "title": "Scusi: Longoland",
+        "url": "https://saucetown.co/products/scusi-tomato"
+      },
+      {
+        "position": 2,
+        "candidate": "sauce-02",
+        "title": "Needs Salt",
+        "url": "https://saucetown.co/products/needs-salt"
+      },
+      {
+        "position": 3,
+        "candidate": "sauce-03",
+        "title": "Negroni Classico",
+        "url": "https://saucetown.co/products/negroni-classico-cc1717"
+      },
+      {
+        "position": 4,
+        "candidate": "sauce-04",
+        "title": "Yes Chef",
+        "url": "https://saucetown.co/products/yes-chef-cc1717"
+      },
+      {
+        "position": 5,
+        "candidate": "sauce-05",
+        "title": "Negroni",
+        "url": "https://saucetown.co/products/negroni"
+      },
+      {
+        "position": 6,
+        "candidate": "sauce-06",
+        "title": "Mortadella: Longoland",
+        "url": "https://saucetown.co/products/mortadella-longoland-t-shirt"
+      }
+    ]
+  },
+  {
+    "shop": "Feral Scout",
+    "url": "https://feralscout.com/",
+    "final_url": "https://feralscout.com/",
+    "observed_date": "2026-12-15",
+    "html_sha256": "fabfb206268d73a756b29cb666171bd68a61e4720ef508038df7d775b1f68b3c",
+    "signal": "Homepage Best Sellers section; displayed order, not audited sales rank",
+    "sort_evidence": [],
+    "screened_roster": [
+      {
+        "position": 1,
+        "candidate": "feral-01",
+        "title": "One Dam Project Tshirt",
+        "url": "https://feralscout.com/products/dam-project"
+      },
+      {
+        "position": 2,
+        "candidate": "feral-02",
+        "title": "Silly Enough Tshirt",
+        "url": "https://feralscout.com/products/silly"
+      },
+      {
+        "position": 3,
+        "candidate": "feral-03",
+        "title": "No Worm Tshirt",
+        "url": "https://feralscout.com/products/noworm"
+      },
+      {
+        "position": 4,
+        "candidate": "feral-04",
+        "title": "Feeling Outsidey Tshirt",
+        "url": "https://feralscout.com/products/outsidey"
+      },
+      {
+        "position": 5,
+        "candidate": "feral-05",
+        "title": "Cat Bite Tshirt",
+        "url": "https://feralscout.com/products/cat_bite"
+      },
+      {
+        "position": 6,
+        "candidate": "feral-06",
+        "title": "Off To Make Matters Worse Tshirt",
+        "url": "https://feralscout.com/products/off-to-make-matters-worse-tshirt"
+      },
+      {
+        "position": 7,
+        "candidate": "feral-07",
+        "title": "No Worries Tshirt",
+        "url": "https://feralscout.com/products/no-worries"
+      },
+      {
+        "position": 8,
+        "candidate": "feral-08",
+        "title": "Hyperfocused Squirrel Tshirt",
+        "url": "https://feralscout.com/products/hyperfocused"
+      }
+    ]
+  },
+  {
+    "shop": "Claw & Paw",
+    "url": "https://clawandpawco.com/collections/best-sellers?sort_by=best-selling",
+    "final_url": "https://clawandpawco.com/collections/best-sellers?sort_by=best-selling",
+    "observed_date": "2026-12-15",
+    "html_sha256": "843715a9b4d8cbbc54c2ef36c2db57d882dc427111303e428c63b6a9da42e429",
+    "signal": "Most Loved collection at best-sellers URL, with Best selling option selected",
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\">Best selling",
+      "<option value=\"best-selling\" selected=\"selected\">Best selling"
+    ],
+    "screened_roster": [
+      {
+        "position": 1,
+        "candidate": "claw-01",
+        "title": "Nine Lives, One Fiesta - Bright - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/nine-lives-one-fiesta-bright-premium-tee-in-comfort-colors"
+      },
+      {
+        "position": 2,
+        "candidate": "claw-02",
+        "title": "Whispers & Roses Vintage Cat - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/whispers-roses-vintage-cat-tee-in-comfort-colors"
+      },
+      {
+        "position": 3,
+        "candidate": "claw-03",
+        "title": "Sunflower Cat - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/sunflower-cat-comfort-colors-premium-tee"
+      },
+      {
+        "position": 4,
+        "candidate": "claw-04",
+        "title": "Petals & Attitude - Floral Dark Cat Silhouette Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/petals-attitude-floral-cat-silhouette-tee"
+      },
+      {
+        "position": 5,
+        "candidate": "claw-05",
+        "title": "Moonlit Poppy Cat - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/moonlit-poppy-cat-tee"
+      },
+      {
+        "position": 6,
+        "candidate": "claw-06",
+        "title": "Fluff Around, Find Out – Soft and Sassy Cattitude Tee",
+        "url": "https://clawandpawco.com/products/fluff-around-and-find-out-sassy-cat-mom-t-shirt"
+      },
+      {
+        "position": 7,
+        "candidate": "claw-07",
+        "title": "Quiet Moments - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/quiet-moments-premium-tee-in-comfort-colors"
+      },
+      {
+        "position": 8,
+        "candidate": "claw-08",
+        "title": "Mosaic Dreams - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/mosaic-dreams-premium-cat-tee-in-comfort-colors"
+      },
+      {
+        "position": 9,
+        "candidate": "claw-09",
+        "title": "Blooming Cat Love - Premium Tee in Comfort Colors",
+        "url": "https://clawandpawco.com/products/blooming-cat-love-premium-tee-in-comfort-colors"
+      }
+    ]
+  },
+  {
+    "shop": "GarageWorn",
+    "url": "https://garageworn.com/collections/best-sellers",
+    "final_url": "https://garageworn.com/collections/best-sellers",
+    "observed_date": "2026-12-15",
+    "html_sha256": "c8a246ab06d5c8f7597153bf42dcb8b873cc4d8e994d339115474879ebfd32a8",
+    "signal": "BEST SELLERS collection, with Best selling option selected",
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling",
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling"
+    ],
+    "screened_roster": [
+      {
+        "position": 1,
+        "candidate": "garage-01",
+        "title": "Vintage AirCooled Rides - Stance",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-stance-3297345"
+      },
+      {
+        "position": 2,
+        "candidate": "garage-02",
+        "title": "Vintage AirCooled Rides - 66 Racer T-Shirt",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-66-racer-t-shirt-3226968"
+      },
+      {
+        "position": 3,
+        "candidate": "garage-03",
+        "title": "Vintage AirCooled Rides Eagle T-Shirt/ Long Sleeve/ Hoodie (2-Sided)",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-eagle-t-shirt-long-sleeve-hoodie-2-sided-3172680"
+      },
+      {
+        "position": 4,
+        "candidate": "garage-04",
+        "title": "Vintage AirCooled Rides T-Shirt",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-t-shirt-3206595"
+      },
+      {
+        "position": 5,
+        "candidate": "garage-05",
+        "title": "Wolfsburg Emblem Distressed T-Shirt",
+        "url": "https://garageworn.com/products/wolfsburg-emblem-distressed-t-shirt-3205240"
+      },
+      {
+        "position": 6,
+        "candidate": "garage-06",
+        "title": "Vintage AirCooled Rides - Idle or Die",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-idle-or-die-3279817"
+      },
+      {
+        "position": 7,
+        "candidate": "garage-07",
+        "title": "Too Cool For Coolant T-Shirt",
+        "url": "https://garageworn.com/products/too-cool-for-coolant-t-shirt-4157255"
+      },
+      {
+        "position": 8,
+        "candidate": "garage-08",
+        "title": "Vintage AirCooled Rides - (0 \\ ! / 0)",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-0-0-3257470"
+      },
+      {
+        "position": 9,
+        "candidate": "garage-09",
+        "title": "Zero to Sixty... Eventually.",
+        "url": "https://garageworn.com/products/zero-to-sixty-eventually-3297126"
+      },
+      {
+        "position": 10,
+        "candidate": "garage-10",
+        "title": "Vintage AirCooled Rides Track T-Shirt",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-track-t-shirt-3173812"
+      },
+      {
+        "position": 11,
+        "candidate": "garage-11",
+        "title": "Vintage AirCooled Rides - Still Plays with Blocks",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-still-plays-with-blocks-3260123"
+      },
+      {
+        "position": 12,
+        "candidate": "garage-12",
+        "title": "Vintage AirCooled Rides Eagle T-Shirt",
+        "url": "https://garageworn.com/products/vintage-aircooled-rides-eagle-t-shirt-3172653"
+      },
+      {
+        "position": 13,
+        "candidate": "garage-13",
+        "title": "VAR - The Cult of Cool T-Shirt",
+        "url": "https://garageworn.com/products/var-the-cult-of-cool-t-shirt-4158339"
+      },
+      {
+        "position": 14,
+        "candidate": "garage-14",
+        "title": "System Failure",
+        "url": "https://garageworn.com/products/system-failure-4548820"
+      },
+      {
+        "position": 15,
+        "candidate": "garage-15",
+        "title": "Team 55 Barndoor",
+        "url": "https://garageworn.com/products/team-55-barndoor-3260487"
+      }
+    ]
+  },
+  {
+    "shop": "Inspired Garden Life",
+    "url": "https://inspiredgardenlife.com/collections/comfort-colors%C2%AE?sort_by=best-selling",
+    "final_url": "https://inspiredgardenlife.com/collections/comfort-colors%C2%AE?sort_by=best-selling",
+    "observed_date": "2026-12-15",
+    "html_sha256": "f2cc6e2d30f0cbe23f3331fcb41272620db419d62932f93a23e45ded53c20358",
+    "signal": "Comfort Colors collection, with Best selling option selected",
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling",
+      "<option value=\"best-selling\" selected=\"selected\" > Best selling"
+    ],
+    "screened_roster": [
+      {
+        "position": 1,
+        "candidate": "garden-01",
+        "title": "Too Many Tomatoes No Regrets Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/too-many-tomatoes-no-regrets-comfort-colors-t-shirt-5485050"
+      },
+      {
+        "position": 2,
+        "candidate": "garden-02",
+        "title": "Excuse Me, Bird Feeder's Empty Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/excuse-me-bird-feeders-empty-comfort-colors-t-shirt-5485108"
+      },
+      {
+        "position": 3,
+        "candidate": "garden-03",
+        "title": "Too Many Tomatoes Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/too-many-tomatoes-comfort-colors-t-shirt-5485027"
+      },
+      {
+        "position": 4,
+        "candidate": "garden-04",
+        "title": "Know Your Tomatoes Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/know-your-tomatoes-comfort-colors-t-shirt-5485055"
+      },
+      {
+        "position": 5,
+        "candidate": "garden-05",
+        "title": "Awesome Sauce Batch 100 Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/awesome-sauce-batch-100-comfort-colors-t-shirt-5623845"
+      },
+      {
+        "position": 6,
+        "candidate": "garden-06",
+        "title": "Tomato Lovers Digest 100 Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/tomato-lovers-digest-100-comfort-colors-t-shirt-5623849"
+      },
+      {
+        "position": 7,
+        "candidate": "garden-07",
+        "title": "Tomato Cage Tree Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/tomato-cage-christmas-tree-comfort-colors-t-shirt-5535731"
+      },
+      {
+        "position": 8,
+        "candidate": "garden-08",
+        "title": "Quietly Cheering for Moss Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/quietly-cheering-for-moss-comfort-colors-t-shirt-5485071"
+      },
+      {
+        "position": 9,
+        "candidate": "garden-09",
+        "title": "Listen to the Birds Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/listen-to-the-birds-comfort-colors-t-shirt-5485063"
+      },
+      {
+        "position": 10,
+        "candidate": "garden-10",
+        "title": "Tomato Season Way of Life Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/tomato-season-way-of-life-comfort-colors-t-shirt-5484985"
+      },
+      {
+        "position": 11,
+        "candidate": "garden-11",
+        "title": "Life's Too Short Tomatoes Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/lifes-too-short-tomatoes-comfort-colors-t-shirt-5485086"
+      },
+      {
+        "position": 12,
+        "candidate": "garden-12",
+        "title": "Cardinal Birds Comfort Colors T-Shirt",
+        "url": "https://inspiredgardenlife.com/products/cardinal-birds-graphic-comfort-colors-t-shirt-5485083"
+      }
+    ]
+  },
+  {
+    "shop": "The Nerdy Birder",
+    "url": "https://www.thenerdybirder.com/collections/t-shirts?sort_by=best-selling",
+    "final_url": "https://www.thenerdybirder.com/collections/t-shirts?sort_by=best-selling",
+    "observed_date": "2026-12-15",
+    "html_sha256": "4c05165352e61dadcf70965cfde72a682c9dec50a3cae3f49179dfba99fb7408",
+    "signal": "T-Shirts collection, with Best selling option selected",
+    "sort_evidence": [
+      "<option value=\"best-selling\" selected=\"selected\">Best selling",
+      "<option value=\"best-selling\" selected=\"selected\">Best selling"
+    ],
+    "screened_roster": [
+      {
+        "position": 1,
+        "candidate": "birder-01",
+        "title": "Bird Heart Softstyle T-Shirt",
+        "url": "https://www.thenerdybirder.com/products/heart-of-birds-unisex-softstyle-t-shirt-heart-design"
+      },
+      {
+        "position": 2,
+        "candidate": "birder-02",
+        "title": "Heart of Texas Birds T-Shirt for Bird Lovers & Birdwatchers",
+        "url": "https://www.thenerdybirder.com/products/texas-bird-heart-t-shirt-heart-shaped-collage-of-popular-texas-birds"
+      },
+      {
+        "position": 3,
+        "candidate": "birder-03",
+        "title": "Peace Love Birds Unisex Softstyle T-Shirt - Retro Vibe Tee for Casual Wear",
+        "url": "https://www.thenerdybirder.com/products/peace-love-birds-unisex-softstyle-t-shirt-retro-vibe-tee-for-casual-wear"
+      },
+      {
+        "position": 4,
+        "candidate": "birder-04",
+        "title": "Easily Distracted by Birds T-Shirt - Unisex Softstyle Tee for Bird Lovers",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-t-shirt-unisex-softstyle-tee-for-bird-lovers"
+      },
+      {
+        "position": 5,
+        "candidate": "birder-05",
+        "title": "Easily Distracted by Birds Sunset T-shirt",
+        "url": "https://www.thenerdybirder.com/products/easily-distracted-by-birds-sunset-t-shirt"
+      },
+      {
+        "position": 6,
+        "candidate": "birder-06",
+        "title": "Hummingbird in Bloom Unisex Softstyle T-Shirt",
+        "url": "https://www.thenerdybirder.com/products/the-nerdy-birder-hummingbird-in-bloom-artistic-nature-unisex-softstyle-t-shirt"
+      },
+      {
+        "position": 7,
+        "candidate": "birder-07",
+        "title": "Bird Nerd Unisex Softstyle T-Shirt - Fun & Quirky Tee",
+        "url": "https://www.thenerdybirder.com/products/bird-nerd-unisex-softstyle-t-shirt-fun-quirky-tee"
+      },
+      {
+        "position": 8,
+        "candidate": "birder-08",
+        "title": "I'd Rather Be Birding Unisex Softstyle T-Shirt - Perfect for Birdwatchers",
+        "url": "https://www.thenerdybirder.com/products/id-rather-be-birding-unisex-softstyle-t-shirt-perfect-for-birdwatchers"
+      }
+    ]
+  }
+]

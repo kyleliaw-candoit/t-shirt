@@ -1,0 +1,121 @@
+{
+  "experiment": "VOICE-CAPTURE-02",
+  "status": "aesthetic simulation; physical geometry and reference garment size unverified",
+  "geometry": {
+    "blank_pixels": [
+      602,
+      602
+    ],
+    "center_x_px": 303,
+    "print_origin_y_px": 97,
+    "pixels_per_nominal_inch": 17.8,
+    "top_from_print_origin_in": 2,
+    "canvas_in": [
+      12,
+      16
+    ]
+  },
+  "tested_widths_in": [
+    8.25,
+    9.5
+  ],
+  "selected_common_width_in": 8.25,
+  "selection_reason": "All four fit and essential text is readable at the preferred shared 8.25-inch width. Larger panels add coverage without a necessary legibility correction.",
+  "artwork": {
+    "A": {
+      "native_pixels": [
+        1312,
+        1199
+      ],
+      "visible_bounds": [
+        72,
+        35,
+        1241,
+        1166
+      ],
+      "alpha_threshold": 16,
+      "sha256": "f6b140771f69978e86c9e3ed1b0669a9bcd8359fe225cc581bf3555af88a0498",
+      "garment": "Ivory",
+      "visible_inches": [
+        8.25,
+        7.9818
+      ]
+    },
+    "B": {
+      "native_pixels": [
+        1086,
+        1448
+      ],
+      "visible_bounds": [
+        59,
+        63,
+        1024,
+        1404
+      ],
+      "alpha_threshold": 16,
+      "sha256": "88161561b37afad12cb31b799f0399d1789cda0601f1456a8b507316372b0124",
+      "garment": "Pepper",
+      "visible_inches": [
+        8.25,
+        11.4645
+      ]
+    },
+    "C": {
+      "native_pixels": [
+        1536,
+        1024
+      ],
+      "visible_bounds": [
+        194,
+        23,
+        1340,
+        1003
+      ],
+      "alpha_threshold": 16,
+      "sha256": "bb73e26bf0c22797ceee309ce7dba8f937a9eba01ecc6ff18727105547cad0ec",
+      "garment": "Ivory",
+      "visible_inches": [
+        8.25,
+        7.055
+      ]
+    },
+    "D": {
+      "native_pixels": [
+        1086,
+        1448
+      ],
+      "visible_bounds": [
+        63,
+        84,
+        1020,
+        1374
+      ],
+      "alpha_threshold": 16,
+      "sha256": "4ca7f21f74802b84a2a14d78c1230d5f74fcb4559a7aae70a96fdf4f2026e372",
+      "garment": "Pepper",
+      "visible_inches": [
+        8.25,
+        11.1207
+      ]
+    }
+  },
+  "blank_sha256": {
+    "Ivory": "c6d918d6360e463bf188c5dde453d055997cd0b97d207ba51e5ddf1fc47a37d7",
+    "Pepper": "52894c0dce4d830f8caca56b5a0fb0985c626580b9c4443ccd40580de8bd77e0"
+  },
+  "reference_crop_bounds": {
+    "R1": [
+      207,
+      294,
+      603,
+      696
+    ],
+    "R2": [
+      156,
+      132,
+      354,
+      436
+    ]
+  },
+  "renderer": "Inkscape SVG; generated PNGs byte-identical; alpha-bounded viewBox; no recoloring, retouching or raster-art edits"
+}

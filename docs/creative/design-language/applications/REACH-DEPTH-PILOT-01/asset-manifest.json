@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-16",
+  "status": "provisional creative pilot, not production files",
+  "source_S": {
+    "size": [
+      1217,
+      1293
+    ],
+    "bounds": [
+      63,
+      121,
+      1161,
+      1162
+    ],
+    "sha256": "34adc0826e4d1314e015ea73abf236d77e4585cf2dad73ce6bf511bc7d5ff433"
+  },
+  "approved_CAR": {
+    "size": [
+      1343,
+      1171
+    ],
+    "bounds": [
+      30,
+      44,
+      1336,
+      1152
+    ],
+    "sha256": "71c412d79fb3ed36716d9a98b3531381eec877811d65f20d082c3b5badcce926"
+  },
+  "illustrations": {
+    "nesting-bowls-illustration.png": {
+      "size": [
+        1482,
+        1062
+      ],
+      "bounds": [
+        84,
+        124,
+        1399,
+        971
+      ],
+      "sha256": "b4d845478a7d6dcbcf4efb1e51c5c8f102bfddc210f3e0d284f1971f4296524d"
+    },
+    "sewing-machine-illustration.png": {
+      "size": [
+        1484,
+        1060
+      ],
+      "bounds": [
+        82,
+        137,
+        1435,
+        963
+      ],
+      "sha256": "4882964f1086497c561445000ac9b277563abc30577cbe4d0216399a2f6b1bdc"
+    }
+  },
+  "source_coordinate_object_placements": {
+    "S1": [
+      95.0,
+      175.28212927756647,
+      1032.0,
+      664.7178707224335
+    ],
+    "S2": [
+      95.0,
+      209.96895787139692,
+      1032.0,
+      630.0310421286031
+    ]
+  },
+  "controls": {
+    "caption_clip_y": 880,
+    "caption_pixels": "unchanged source pixels, same position and scale",
+    "S_frame": [
+      63,
+      121,
+      1161,
+      1162
+    ],
+    "S_nominal_width_in": 9.5,
+    "S_nominal_frame_height_in": 9.006830601092897,
+    "S_top_from_print_origin_in": 2,
+    "object_field": [
+      95,
+      121,
+      1032,
+      719
+    ],
+    "object_alignment": "fit without distortion, centered horizontally, bottom aligned at source y=840",
+    "CAR_width_in": 8.5,
+    "CAR_top_from_print_origin_in": 1.5
+  },
+  "limits": [
+    "Actual garment photograph size and physical calibration unknown.",
+    "Generated object shape, optical weight and ink color may differ; source lettering is held fixed.",
+    "Fixed illustration field and caption positions; visible top of each object varies with its natural proportions.",
+    "No new Printful upload, physical proof or customer test."
+  ]
+}

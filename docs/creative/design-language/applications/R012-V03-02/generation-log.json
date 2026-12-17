@@ -1,0 +1,36 @@
+{
+  "freeze_commit": "7122f41282b2e371b0a36fd35aee622a831cfdd3",
+  "input_route": "Designer inspected actual source images; generator receives written briefs only, not source image pixels",
+  "model": "Built-in image tool; backend model/version, seed, token use and monetary cost not exposed",
+  "attempts": [
+    {
+      "label": "H-initial",
+      "source": "new",
+      "started_utc": "2026-12-16T00:28:23.146Z",
+      "finished_utc": "2026-12-16T00:28:53.241Z",
+      "prompt_file": "generation-plan.json",
+      "prompt_key": "designs[0].prompt",
+      "elapsed_seconds": 30.095
+    },
+    {
+      "label": "S-initial",
+      "source": "new",
+      "started_utc": "2026-12-16T00:28:59.267Z",
+      "finished_utc": "2026-12-16T00:29:21.596Z",
+      "prompt_file": "generation-plan.json",
+      "prompt_key": "designs[1].prompt",
+      "elapsed_seconds": 22.329
+    },
+    {
+      "label": "H-spacing-v2",
+      "source": "assets/H-initial.png",
+      "started_utc": "2026-12-16T00:31:25.646Z",
+      "finished_utc": "2026-12-16T00:31:55.188Z",
+      "reason": "Near-touching finial and crowded base; isolated bottom mark",
+      "prompt": "Edit this existing transparent T-shirt artwork. Keep the exact wording, spelling, punctuation, navy/cream/brick-red palette, sturdy antique serif letterforms, original lamp design and SOLD tag. Keep the top and bottom text blocks at their current relative sizes and positions, and keep the overall composition width. Make only this targeted spacing repair: reduce the lamp-and-attached-tag group uniformly to about 85% of its current size and center it vertically between the two text blocks, creating clearly visible breathing space both below NEED IT. and above BEFORE SOMEONE. The lamp finial must no longer nearly touch the headline. SOLD must remain clearly readable. Preserve the engraving character and the tag's shape; do not add ornaments, words, shadows, panels or background. Remove the small isolated stray mark below the final line of text. Keep all empty areas genuinely transparent. Do not enlarge or embolden the payoff, change its line breaks, restyle the lettering, or simplify the lamp into an icon. Retain the whole design and clear margin on all sides. This is a repair of internal spacing, not a new creative direction. Output transparent PNG.",
+      "elapsed_seconds": 29.542
+    }
+  ],
+  "initial_designs": 2,
+  "repair_calls": 1
+}

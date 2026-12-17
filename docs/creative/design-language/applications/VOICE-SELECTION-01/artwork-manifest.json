@@ -1,0 +1,32 @@
+[
+  {
+    "label": "A",
+    "source_output": "/workspace/scratch/df2632c891d3/generated_images/exec-6c894244-b708-4939-8115-a42e2ca9b01f.png",
+    "artwork": "assets/A-initial.png",
+    "garment": "Ivory",
+    "started": "2026-12-15T20:39:12.316Z",
+    "finished": "2026-12-15T20:39:51.041Z",
+    "elapsed_seconds": 38.725,
+    "generated_outputs": 1,
+    "repairs": 0,
+    "failed_calls": 0,
+    "model": "Backend model/version and seed not exposed",
+    "pre_generation_commit": "a92d0dc12441b8b5081afb1dc519f6603e4e4ac5",
+    "sha256": "46182d456371ccdb93154bb6f0aaab09701dd7a499e61799f5fce0c4f4b9aef9"
+  },
+  {
+    "label": "B",
+    "source_output": "/workspace/scratch/df2632c891d3/generated_images/exec-dce5ed7a-c7cf-4a9d-b715-34884e30aadc.png",
+    "artwork": "assets/B-initial.png",
+    "garment": "Ivory",
+    "started": "2026-12-15T20:39:12.316Z",
+    "finished": "2026-12-15T20:40:13.985Z",
+    "elapsed_seconds": 61.669,
+    "generated_outputs": 1,
+    "repairs": 0,
+    "failed_calls": 0,
+    "model": "Backend model/version and seed not exposed",
+    "pre_generation_commit": "a92d0dc12441b8b5081afb1dc519f6603e4e4ac5",
+    "sha256": "2d2b800188a2e718d367bcfe92571c6fe15f396a99e4665bc1f4e1462cf7eaa2"
+  }
+]

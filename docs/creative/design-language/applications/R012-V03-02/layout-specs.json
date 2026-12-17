@@ -1,0 +1,102 @@
+{
+  "geometry_status": "Aesthetic simulation; photographed garment size and physical calibration unknown",
+  "geometry": {
+    "blank_pixels": [
+      602,
+      602
+    ],
+    "pixels_per_nominal_inch": 17.8,
+    "center_x_px": 303,
+    "print_origin_y_px": 97,
+    "top_from_print_origin_in": 2,
+    "canvas_in": [
+      12,
+      16
+    ]
+  },
+  "tested_widths_in": [
+    8.25,
+    9.5
+  ],
+  "selected": {
+    "H": {
+      "width": 8.25,
+      "color": "Ivory"
+    },
+    "S": {
+      "width": 9.5,
+      "color": "Moss"
+    }
+  },
+  "artwork": {
+    "H": {
+      "native_pixels": [
+        1122,
+        1402
+      ],
+      "visible_bounds": [
+        97,
+        71,
+        1025,
+        1317
+      ],
+      "alpha_threshold": 16,
+      "zero_alpha_fraction": 0.7473974027427077,
+      "full_alpha_fraction": 0.002876588321750695,
+      "sha256": "0f655ce6f6ad4fb50056295b377375552cfdb10aedb1be2a3d74733500c30794",
+      "selected_visible_inches": [
+        8.25,
+        11.077
+      ],
+      "native_effective_ppi": 112.48,
+      "left_in": 1.875,
+      "top_in": 2,
+      "width_percent_of_nominal_flat_garment": {
+        "S": 45.2,
+        "L": 37.5,
+        "2XL": 31.7
+      }
+    },
+    "S": {
+      "native_pixels": [
+        1217,
+        1293
+      ],
+      "visible_bounds": [
+        63,
+        121,
+        1161,
+        1162
+      ],
+      "alpha_threshold": 16,
+      "zero_alpha_fraction": 0.4687823505748989,
+      "full_alpha_fraction": 0.001300854547684549,
+      "sha256": "34adc0826e4d1314e015ea73abf236d77e4585cf2dad73ce6bf511bc7d5ff433",
+      "selected_visible_inches": [
+        9.5,
+        9.0068
+      ],
+      "native_effective_ppi": 115.58,
+      "left_in": 1.25,
+      "top_in": 2,
+      "width_percent_of_nominal_flat_garment": {
+        "S": 52.1,
+        "L": 43.2,
+        "2XL": 36.5
+      }
+    }
+  },
+  "size_chart_source": "../CAR-WRONG-05/README.md; inherited nominal flat widths, not a new provider measurement",
+  "sizes": {
+    "S": 18.25,
+    "L": 22,
+    "2XL": 26
+  },
+  "renderer": "Inkscape SVG placing unchanged PNGs. No raster editing, recoloring or retouching.",
+  "blank_sha256": {
+    "Ivory": "c6d918d6360e463bf188c5dde453d055997cd0b97d207ba51e5ddf1fc47a37d7",
+    "Pepper": "52894c0dce4d830f8caca56b5a0fb0985c626580b9c4443ccd40580de8bd77e0",
+    "Blue-Jean": "508a4b016fe4ef3cb360f5beaa37a1c5138d9e5616649d679ab67659a45a2ad1",
+    "Moss": "025c25470561f5df26cb0ffb5aa17f493d9efc96a18dbe30a949d4700fefa4db"
+  }
+}

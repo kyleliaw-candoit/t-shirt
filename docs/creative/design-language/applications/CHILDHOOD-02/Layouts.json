@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "purpose": "Creative comparison only; production preparation remains paused.",
+  "garment": "Comfort Colors 1717, cached local color/blank images",
+  "reference_size": "Unknown; inherited photo geometry is not physically calibrated.",
+  "local_transform": "17.8 image px/in, print-origin y=97; highest ink y=132.6 at top=2 in.",
+  "estimated_collar_gap_image_px": 51.6,
+  "collar_limit": "Image-space estimate from lower center outer rib to highest visible ink, not physical inches.",
+  "designs": {
+    "A": {
+      "master": "assets/A-v1.png",
+      "sha256": "b40cbebb50d032524bda986c7d00d1cee203571812d8b4258a226d67d3c75fb4",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "visible_bounds_alpha16": [
+        24,
+        7,
+        1235,
+        1247
+      ],
+      "review_color": "Ivory",
+      "visible_inches": [
+        9.5,
+        9.7275
+      ],
+      "left_from_12x16_origin_inches": 1.25,
+      "top_from_origin_inches": 2,
+      "native_effective_ppi": 127.47,
+      "nominal_flat_shirt_width_fraction": {
+        "S": 0.5205,
+        "L": 0.4318,
+        "2XL": 0.3654
+      },
+      "size_limit": "Size-chart arithmetic only; provider scaling and actual drape are not verified for this artwork."
+    },
+    "B": {
+      "master": "assets/B-v2.png",
+      "sha256": "43c104099ee8d65b157a05fa95cf6f6a503ecde033e40781ee494a6ec9597bbc",
+      "pixels": [
+        1312,
+        1199
+      ],
+      "visible_bounds_alpha16": [
+        29,
+        16,
+        1304,
+        1186
+      ],
+      "review_color": "Ivory",
+      "visible_inches": [
+        10.5,
+        9.63529
+      ],
+      "left_from_12x16_origin_inches": 0.75,
+      "top_from_origin_inches": 2,
+      "native_effective_ppi": 121.43,
+      "nominal_flat_shirt_width_fraction": {
+        "S": 0.5753,
+        "L": 0.4773,
+        "2XL": 0.4038
+      },
+      "size_limit": "Size-chart arithmetic only; provider scaling and actual drape are not verified for this artwork."
+    }
+  }
+}

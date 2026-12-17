@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-17",
+  "timezone": "America/Chicago",
+  "concept_family": "R012-CHILDHOOD-02",
+  "creative_status": "Founder-approved; locked",
+  "authorization": "Founder approved revised A, authorized PR #179 merge and requested production work for both A and B.",
+  "preferred_execution": "B-v2",
+  "preference_evidence": "Internal design judgment; Founder acknowledges subjective preference may not predict buying.",
+  "production_issue": "https://github.com/kyleliaw-candoit/t-shirt/issues/180",
+  "production_status": "Authorized work queued; preparation and provider/physical verification outstanding.",
+  "review_garment": "Comfort Colors 1717 / Ivory; local simulation, not new provider verification",
+  "print_origin_inches": [
+    12,
+    16
+  ],
+  "top_from_print_origin_inches": 2,
+  "no_business_branding_on_shirt": true,
+  "executions": [
+    {
+      "id": "R012-CHILDHOOD-02-A",
+      "version": "A-v2",
+      "master": "assets/A-v2.png",
+      "sha256": "4aef3e25d9bf1cb198868cdda43969c1283799ae6362fa89f87f4d511693ec01",
+      "git_blob_sha": "760a7df7c660097676e838b35d7838bdabf830f0",
+      "review_visible_inches": [
+        9.5,
+        9.7275
+      ],
+      "review_left_from_print_origin_inches": 1.25,
+      "native_effective_ppi": 127.47,
+      "role": "playful color alternative with pixel pet",
+      "production_derivative": null,
+      "provider_template": null,
+      "shopify_product": null,
+      "physical_approval": false
+    },
+    {
+      "id": "R012-CHILDHOOD-02-B",
+      "version": "B-v2",
+      "master": "assets/B-v2.png",
+      "sha256": "43c104099ee8d65b157a05fa95cf6f6a503ecde033e40781ee494a6ec9597bbc",
+      "git_blob_sha": "fe438288d0d0eff075e1ab727d0e38927aa23123",
+      "review_visible_inches": [
+        10.5,
+        9.63529
+      ],
+      "review_left_from_print_origin_inches": 0.75,
+      "native_effective_ppi": 121.43,
+      "role": "preferred restrained execution",
+      "production_derivative": null,
+      "provider_template": null,
+      "shopify_product": null,
+      "physical_approval": false
+    }
+  ]
+}

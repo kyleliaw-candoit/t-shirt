@@ -20,6 +20,14 @@ The existing assortment guide already asks for group-level variety. It was not a
 
 This applies the existing [assortment-level standard](../../../../company/Creative-Director-Scroll-Stop-and-Assortment-Principle.md#6-assortment-level-judgment); it introduces no new methodology version, color quota, font ban or changes to locked artwork. No new teaching cases or archive scan are needed for this correction.
 
+## Subsequent audience clarification
+
+After the handwritten direction was generated, the Founder restated the starting hypothesis of roughly **65% female / 35% male potential customers**, to guide design, garment/color and merchandising choices and to be revised as click/sales evidence warrants. The [brand brief](../../../../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026) now holds that assumption and its evidence limits. It was missing from the initial Marketplace brief; do not retrospectively claim the new direction was selected using the numerical prior.
+
+Current review can consider the handwritten execution as a relaxed, broadly wearable option within a female-majority audience hypothesis. Its actual gender preference is unmeasured. Future merchandise presentation should deliberately consider female wearers and honest garment fit; the current flat shirt mockup cannot establish body-specific fit. The revised brief keeps a range of voices available instead of substituting handwriting for soft serif as a new default.
+
+The Founder subsequently made the assortment implication explicit: gender-neutral designs are welcome, and female-leaning designs should outnumber male-leaning designs initially. Intended style direction and unisex garment cut are separate. For v2, Creative Director assesses a **gentle female lean, with low-to-moderate confidence**, from the flowing lowercase note, softer visual emphasis and muted colored ground as a combination. This is an intended styling judgment, not a claim that handwriting or blue belongs to one gender or that customer preference has been measured. No gender-specific demographic fact is inferred from a person's appearance.
+
 ## Direction choice before generation
 
 Keep the words **HELP. I'M ON FACEBOOK MARKETPLACE AGAIN.** Their capitalization may change as part of lettering. This revision evaluates the visual treatment, not a simultaneous copy rewrite.
