@@ -1,12 +1,14 @@
 # Two contrasting library applications
 
-**CAR is a strong study candidate; A1 demonstrates the quieter voice but does not earn a replacement recommendation.** Existing approved designs remain unchanged. These are Creative Director judgments awaiting Founder review, not production approvals.
+**Current CAR review: [two low, wide sideboard designs](CAR-WIDE-01/README.md), with W2 recommended.** The Founder preferred the earlier tall CAR to the initial L-CAR study below and identified uneven spacing. [Feedback and correction](Founder-feedback.md) are appended; the original assessment is preserved. A1 remains a learning application without a replacement recommendation. Existing approved designs remain unchanged.
+
+The board and table below show the initial library applications.
 
 ![Two study designs on shirts](assets/Two-studies.png)
 
 | Study | Recipe / voice | Review disposition |
 |---|---|---|
-| L-CAR — WIDTH & HEIGHT: PERFECT. / CAR: WRONG. | Meaningful measurement/check composition; composed, wry workshop authority | Advance for review. Strong whole-shirt execution, partial fidelity to the selected technical restraint. |
+| L-CAR — WIDTH & HEIGHT: PERFECT. / CAR: WRONG. | Meaningful measurement/check composition; composed, wry workshop authority | Initial advance recommendation superseded after Founder feedback. See [wide-cabinet comparison](CAR-WIDE-01/README.md). |
 | L-A1 — GOOD ANTIQUES DON'T SHOUT. | Spare antique-chair contour and quiet caption; attentive appreciation | Keep as a learning application. Repair improves voice and spacing; whole-design distinction remains limited. |
 
 [Full frozen assessment](Assessment.md) · [Pre-generation plan](Plan.md) · [Initial prompts](Prompts.json) · [Initial misses](Initial-assessment.md) · [Repair prompt](Repair-prompts.json) · [Measured layout metadata](Layouts.json)
