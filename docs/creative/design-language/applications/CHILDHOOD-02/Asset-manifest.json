@@ -39,6 +39,20 @@
       "alpha_1_15_pixels": 185942,
       "opaque_pixels": 6361,
       "production_status": "Unprepared; no cleanup or new provider verification"
+    },
+    "A-v2.png": {
+      "path": "assets/A-v2.png",
+      "sha256": "4aef3e25d9bf1cb198868cdda43969c1283799ae6362fa89f87f4d511693ec01",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_zero_pixels": 646805,
+      "alpha_1_15_pixels": 31525,
+      "opaque_pixels": 4449,
+      "production_status": "Unprepared; requested creative screen edit only",
+      "edit_parent": "assets/A-v1.png"
     }
   },
   "review_images": [
@@ -135,6 +149,38 @@
       "sha256": "b50f22a4a8c9ae7661b494c753edf1564b8750612c118bcff7b0911f8066b4cc",
       "pixels": [
         1250,
+        710
+      ]
+    },
+    {
+      "path": "review/A-pet-before-after.png",
+      "sha256": "b41b353287602167966f74e17dc36d0dde5e4b8f3e786fe48395a71193d9c21d",
+      "pixels": [
+        1250,
+        710
+      ]
+    },
+    {
+      "path": "review/A-v2-shirt.png",
+      "sha256": "d13b658fccb4900dc49048cdccd11e7355a675b5e23af41d48738d9f9a4ee7bc",
+      "pixels": [
+        630,
+        710
+      ]
+    },
+    {
+      "path": "review/Current-pair.png",
+      "sha256": "dccb50980f1963f4bf1a8dbc9f911e88580c73a56dda4ebed9846fe3f1ee5d30",
+      "pixels": [
+        1250,
+        710
+      ]
+    },
+    {
+      "path": "review/A-pet-review.png",
+      "sha256": "1a65d14077559083c9cfd15a4dd606c5d3818f62aaf20479e2d10e9c459054a8",
+      "pixels": [
+        1100,
         710
       ]
     }

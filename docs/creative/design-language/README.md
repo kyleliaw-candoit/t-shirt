@@ -2,7 +2,7 @@
 
 ## Childhood creative revision — December 17, 2026
 
-The Founder approved PR #178, now merged at [793f935](https://github.com/kyleliaw-candoit/t-shirt/commit/793f935ee02f1be04649f2be2e178701d07b1807), and authorized the new shopper-facing childhood copy and objects. [CHILDHOOD-02](applications/CHILDHOOD-02/README.md) develops two visual-led directions and one focused line-treatment repair. The Creative Director recommends open-line B-v2 on Ivory for creative review, with colorful A-v1 retained as an alternative. Initial assessments remain frozen. This is new creative work; production remains paused and no merchandise approval is implied. Archive and teaching counts are unchanged.
+The Founder approved PR #178, now merged at [793f935](https://github.com/kyleliaw-candoit/t-shirt/commit/793f935ee02f1be04649f2be2e178701d07b1807), and authorized the new shopper-facing childhood copy and objects. [CHILDHOOD-02](applications/CHILDHOOD-02/README.md) develops two visual-led directions and a focused line-treatment repair. The Founder subsequently preferred B while also praising A and requesting a pixel pet, now added in A-v2. [Creative Director and Strategy Advisor recommend A-v2 and B-v2 for creative approval](applications/CHILDHOOD-02/Founder-feedback.md) as one concept family, with B preferred. Formal pair approval is pending; production remains paused. Initial assessments remain frozen, and archive/teaching counts are unchanged.
 
 ## Current application and merchandise handoff — December 17, 2026
 
