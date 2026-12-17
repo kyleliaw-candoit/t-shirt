@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "timezone": "America/Chicago",
   "total_working_archive": 268,
   "original_archive": 220,
@@ -16,7 +16,7 @@
     "later_expansions_under_v03": 48,
     "pilot_reconciled_in_original": 24
   },
-  "phase": "All 268 current captures consolidated; library application review pending; no new broad sourcing.",
+  "phase": "Archive analysis, selection library and bounded application review complete; ordinary concept work continues; production and commercial learning remain separate; no new broad sourcing.",
   "batches": [
     {
       "id": "ARCHIVE-24-01",

@@ -1,5 +1,7 @@
 # Visual recipe and voice selection library
 
+**Current checkpoint — December 17:** archive analysis, consolidation and the bounded application review are complete. [Audit and remaining work](../reviews/2026-12-17-Three-Step-Completion-Audit.md). The concept/typography clarification is merged in PR #181; no additional broad study or extraction batch is required before ordinary concept development.
+
 **268 existing references now have current, image-backed captures and explicit quality/fit judgments.** The 172 remaining original records were upgraded, the 24 early pilot records reconciled, and the 72 already captured under working v0.3 audited. No new sources were admitted. The 69 teaching cases remain separate.
 
 Start with [24 retrieval directions](Directions.md), then inspect the linked source images and comparisons. [All 268 records](Index.md) provides the complete index; [Catalog.json](Catalog.json) preserves the structured captures. The directions are decision aids, not 24 new validated recipe families. Historical DLF membership/counts remain unchanged.
@@ -13,7 +15,7 @@ Start with [24 retrieval directions](Directions.md), then inspect the linked sou
 5. Write a brief with essential relationships, flexible choices and an observable failure condition. Record the closest rejected alternative and why it loses. Inspect the actual retained source, not only its prose label.
 6. Render original artwork and assess it on a shirt. Judge quality, concept/identity clarity, voice fidelity, voice-concept fit and practical reproduction separately. Among eligible, landed designs, compare how strongly each actual voice serves the idea; preserve execution success when one loses on relative fit. Try a credible local repair when worthwhile; shelf a concept when required identity still fails after bounded attempts.
 
-The [two prospective applications](../applications/LIBRARY-APPLICATION-01/README.md) test retrieval and execution on existing concepts. They do not replace approved artwork or establish customer demand. [Issue #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175) retains Printful optimization and Shopify imagery for H/T-E/B2.
+The [two prospective applications](../applications/LIBRARY-APPLICATION-01/README.md) test retrieval and execution on existing concepts. They do not replace approved artwork or establish customer demand. [Issue #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175) retains physical and size-specific checks for H/T-E/B2; their digital production derivatives and fifteen merchandise images are already prepared.
 
 The [December 17 CAR feedback](../applications/LIBRARY-APPLICATION-01/CAR-RECOMPOSE-01/Founder-feedback.md) is a comparative-fit teaching case: the revised measurement recipe lands, but the approved warm, playful execution remains preferred because it serves the joke better. This preserves the new recipe's execution success without treating every successful application as an equally strong concept pairing.
 
@@ -21,11 +23,11 @@ Conclude step 6 with the [calibrated whole-shirt quality standard](../Design-Qua
 
 ## Ordinary application feedback — December 17, 2026
 
-[LIBRARY-APPLICATION-02](../applications/LIBRARY-APPLICATION-02/README.md) uses the existing catalog for a missed-find receipt and childhood rediscovery. Its first-render assessments remain frozen. A focused C01 typography/hierarchy repair improves the receipt. N-B illustrates why visual execution and concept fit remain separate: the coherent warm illustration initially passed, but Founder feedback identified vendor-facing wording and the wrong childhood era for ages 35–45. [Current copy/object revision](../applications/LIBRARY-APPLICATION-02/Founder-feedback.md) is documented; production is paused. This is feedback for ordinary use of v0.8/working v0.3, not a new source admission or proof of general reliability.
+[LIBRARY-APPLICATION-02](../applications/LIBRARY-APPLICATION-02/README.md) uses the existing catalog for a missed-find receipt and childhood rediscovery. Its first-render assessments remain frozen. A focused C01 typography/hierarchy repair improves the receipt. N-B illustrates why visual execution and concept fit remain separate: the coherent warm illustration initially passed, but Founder feedback identified vendor-facing wording and the wrong childhood era for ages 35–45. [The original copy/object revision](../applications/LIBRARY-APPLICATION-02/Founder-feedback.md) preserves that historical pause. The subsequent CHILDHOOD-02 pair below is now approved and queued for production. This is feedback for ordinary use of v0.8/working v0.3, not a new source admission or proof of general reliability.
 
 [H/T-E/B2 production preparation](../applications/MERCH-175-01/README.md) is separately complete for digital review and physical sampling, with provider templates and image/version mappings. Physical and size-specific verification remain open in #175.
 
-The Founder subsequently authorized the new childhood copy/objects and a visual-led treatment. [CHILDHOOD-02](../applications/CHILDHOOD-02/README.md) contains two directions and one focused line-treatment repair. The Creative Director recommends B-v2 for creative review; its type/curve relationships and open cloth provide the positive quality evidence. Production remains paused. This supersedes the copy-discussion hold for creative development while preserving the previous artwork and feedback.
+The Founder subsequently authorized new childhood copy/objects and a visual-led treatment. [CHILDHOOD-02](../applications/CHILDHOOD-02/README.md) now has two Founder-approved executions: A-v2 with the requested pixel pet and B-v2, the preferred restrained line direction. [Exact approval and handoff](../applications/CHILDHOOD-02/Approval-and-Merchandising.md) are merged through PR #179; production is queued in [#180](https://github.com/kyleliaw-candoit/t-shirt/issues/180). The original artwork, initial judgments and earlier pause remain historical.
 
 ## What the library does and does not establish
 
