@@ -1,6 +1,6 @@
 # Visual methodology evaluation rubric
 
-Owner: Creative Director · Working rubric agreed by Founder · December 15, 2026
+Owner: Creative Director · Working rubric agreed by Founder · Updated December 17, 2026
 
 ## Decision being evaluated
 
@@ -20,6 +20,24 @@ The [24-source pilot](pilot-02-voice/README.md) assessed discrimination, actiona
 | **Restraint and efficiency** | Useful distinctions and better results justify preparation, calls, revision effort and complexity. | Label proliferation, unnecessary process or substantially higher effort for a negligible benefit. Record actual effort; do not invent missing costs or times. |
 
 For every criterion use **revised better / approximately equal / previous better / insufficient evidence**, with a concrete observation supporting the judgment. A blind reviewer uses **A better / approximately equal / B better / insufficient evidence** until the mapping is revealed. Do not compute a composite score; explain tradeoffs and material weaknesses. A substantial loss of concept clarity cannot be hidden by stronger decoration.
+
+## Calibrated finished-shirt quality
+
+Apply the [whole-shirt calibration](Design-Quality-Calibration.md) within the existing finished-shirt criterion: **Does the complete shirt demonstrate convincing design judgment, judged against strong, wearable examples in a relevant visual voice?** Inspect the actual garment view and relevant reference images; explain the relationships that make the execution work, rather than awarding a pass for recipe compliance or absence of obvious errors.
+
+For an individual execution, record **meets the standard / needs work / uncertain**, with visible evidence. For a method comparison, retain the comparative labels above. Both candidates can meet the standard while one is better; being the best in a weak set does not establish a pass. A material weakness requires observation → effect → credible correction, subject to the existing bounded-iteration rule. This synthesis adds no score, new craft axis or approval gate.
+
+The December 17 calibration reuses eight application artworks and three contrasting teaching sources with prior feedback known. It is not a blind test, independent expert validation, a reliability estimate or customer evidence. Preserve original assessments. Expanded stylistic range is a capability observation, not a preference for the demonstrated chair style. Do not turn quietness, minimalism, polish, irregularity or personal taste into a universal quality requirement.
+
+## Voice-concept fit within finished-shirt quality
+
+December 17 clarification: record how effectively the actual visual voice supports the concept's recognition, joke or emotional turn. Keep this observation separate from execution quality and intended-voice fidelity, using the existing qualitative comparison labels rather than a new score.
+
+- Does the design land as a coherent shirt?
+- Which visible choices create its actual voice, and how do they strengthen or weaken the intended response?
+- Among eligible, landed candidates, does another voice deliver the concept more effectively? State the cue and effect, allow ties, and preserve successful execution when a candidate loses on fit.
+
+The [Founder-reviewed CAR comparison](applications/LIBRARY-APPLICATION-01/CAR-RECOMPOSE-01/Founder-feedback.md) illustrates the distinction: the measurement-led revision lands, while the approved warm, playful version better serves the joke. This is application calibration, not a controlled method-superiority test or sales evidence. Keep voice-only diagnostics scoped to their declared fidelity/transfer question; do not retroactively turn a relative-fit loss into failed voice application. Use the [selection procedure](Voice-Selection-Procedure.md#relative-voice-concept-fit) in ordinary design work.
 
 ## Product advancement gate — adopted December 16, 2026
 

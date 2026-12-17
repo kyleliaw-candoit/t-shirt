@@ -1,6 +1,6 @@
 # Selecting a voice and recipe for a concept
 
-Creative Director · December 15, 2026 · Provisional selection procedure for calibration, not a validated new methodology version
+Creative Director · Established December 15, 2026; clarified December 17 · Working selection procedure for calibration, not a validated new methodology version
 
 ## The gap
 
@@ -10,9 +10,9 @@ Working v0.3 can describe and apply visual voices, with uneven fidelity across t
 
 1. **State the concept's job.** Write what the viewer must recognize, what creates the joke or emotional turn, and what the illustration must supply beyond the copy. State the intended response as a hypothesis when the Founder has not specified it. Separate necessary meaning from a preferred mood; more than one delivery can work.
 2. **Retrieve two or three plausible combinations.** Inspect their actual images and application evidence. Consider voice and recipe together: the layout and treatment must carry the required words, objects and relationships. Include a meaningfully different, credible alternative. Shared subject matter is a retrieval clue, not proof of fit. If the bank supplies no suitable option, develop a justified original treatment rather than force a match.
-3. **Compare the combinations.** Use the four questions below. Prefer a short explanation over numerical scores. Record the strongest alternative and what could change the choice. An intentionally contrasting voice is legitimate when it makes the concept work better; literal mood matching is not compulsory.
+3. **Compare the combinations.** Use the four questions below and the [relative voice-concept fit rule](#relative-voice-concept-fit). Prefer a short explanation over numerical scores. Record the strongest alternative and what could change the choice. An intentionally contrasting voice is legitimate when it makes the concept work better; literal mood matching is not compulsory.
 4. **Freeze the choice before generation and feedback.** Record the recommendation, confidence, evidence, expected effect and specific failure condition. In a selection trial, generate the two leading candidates with the same tool access and budget. Ordinary production need not generate every shortlisted option.
-5. **Inspect execution separately from selection.** Check whether each actual output achieved its declared voice, preserved the concept, and formed a resolved shirt. An execution miss limits what the output tells us about the suitability of the intended voice. Still record whether the actual result works; a prompt's compliance is not the outcome.
+5. **Inspect execution separately from selection.** Check whether each actual output achieved its declared voice, preserved the concept, and formed a resolved shirt. An execution miss limits what the output tells us about the suitability of the intended voice. Still record whether the actual result works; a prompt's compliance is not the outcome. Once an execution lands, evaluate how strongly its actual voice serves the concept. Suitability alone does not finish the comparative decision.
 6. **Compare predictions with feedback.** Ask which treatment helps the concept, why, and whether both or neither work. Keep personal aesthetic preference separate when it does not concern the concept's delivery. Preserve the initial ranking; append revised understanding and test it prospectively on another concept.
 
 | Selection question | Useful evidence | A warning sign |
@@ -25,6 +25,18 @@ Working v0.3 can describe and apply visual voices, with uneven fidelity across t
 These are decision questions, not a mandatory scorecard. Material loss of meaning is not offset by attractive decoration. Founder approval calibrates internal judgment; it is not customer demand.
 
 **Product advancement:** apply the [official Creative Director audience/identity gates and stopping rule](../../company/Creative-Director-Methodology.md#identity-communication). Check the copy/essential visual before generation and the actual shirt afterward. A successful voice application or the highest-ranked voice candidate does not earn advancement if identity, authenticity or credible breadth fails. Preserve the declared scope of voice-only tests and record their outcomes separately; they do not approve a product.
+
+## Relative voice-concept fit
+
+December 17 clarification, adopted in [Creative Director methodology v0.8](../../company/Creative-Director-Methodology.md#voice-concept-fit).
+
+Evaluate **execution quality**, **voice fidelity** and **voice-concept fit** separately. Before generation, state the concept's intended response and why the proposed voice should strengthen its recognition mechanism, joke or emotional turn. After generation, inspect the actual shirt: name the visible cue, the character it conveys, and how that character helps or weakens the concept. For example, a playful contour and emphatic conversational lettering may make self-mockery feel affectionate; the style label alone does not establish that effect.
+
+When choosing among eligible, landed designs, explain which voice contributes more and why, alongside the other whole-shirt qualities. A voice can be suitable yet less effective than another suitable voice. Preserve the losing candidate's successful execution and suitability where warranted; do not invent a craft defect to justify the preference. A tie or insufficient evidence is valid. Ordinary production does not need to generate extra candidates merely to complete this comparison; use available credible alternatives and mark untested forecasts as such.
+
+Deliberate contrast may serve the concept better than literal mood matching. Keep personal style preference, buyer-identity clarity and voice fidelity distinct from concept fit. Do not treat a favorite aesthetic or a source's popularity as proof of stronger delivery, and do not let fit compensate for a failed essential product criterion.
+
+**CAR calibration:** the Founder found the revised measurement design fully landed, with no obvious issue, but preferred the approved bold, playful design because its warm, tongue-in-cheek character better fits the joke. The [feedback and matched images](applications/LIBRARY-APPLICATION-01/CAR-RECOMPOSE-01/Founder-feedback.md) support this specific relative-fit judgment. They do not show that the measurement recipe failed, that playful voices always suit humor best, or that either design will sell better.
 
 ## Evaluation and next steps
 

@@ -3,7 +3,7 @@ title: Creative Director T-shirt Design Playbook
 owner: Creative Director
 status: Living Working Guide
 version: 0.8
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Creative Director T-shirt Design Playbook
@@ -465,12 +465,13 @@ Before founder review, answer:
 16. Are the selected blank, reference size, approved colorway and visible-artwork dimensions/position recorded and checked against the actual preview?
 17. Were placement and color comparisons controlled, with essential detail rechecked at the selected print size?
 18. Does the complete design leave deliberate collar clearance and sit comfortably on the chest? Check the highest ink, optical center and bottom edge; distinguish print-area offsets from measured or estimated neckline offsets.
+19. Does the actual visual voice strengthen the concept's joke or emotional turn? Which visible cues do that work, and how does its contribution compare with the strongest eligible alternative? Apply [voice-concept fit](Creative-Director-Methodology.md#voice-concept-fit) separately from execution quality and voice fidelity; a landed design can lose on relative fit.
 
 ### Short visual critique before Founder review
 
 Use four lenses without adding a separate approval gate:
 
-1. **Recipe intent:** state the qualities this application aims to convey, then judge whether the rendered shirt achieves them. A family name alone is not evidence.
+1. **Recipe intent and concept fit:** state the qualities this application aims to convey, then judge whether the rendered shirt achieves them and whether that character strengthens the concept. When comparing landed alternatives, explain the relative contribution to the intended response. A family name or compatible mood alone is not evidence.
 2. **Relationships:** inspect spacing, alignment, lettering weight, illustration detail, color and hierarchy together. Identify the specific interaction that feels unresolved and its consequence.
 3. **Two viewing scales:** inspect artwork close-up and at realistic shirt scale. Zoom can reveal a near-touch; the shirt view shows whether an intended gap, detail or semantic cue survives. Review known size/geometry limits separately.
 4. **Reference comparison:** compare relevant full references and details from the family, and useful prior applications. Identify what is less resolved without copying distinctive artwork or assuming source success proves causation. No new research quota is required.
@@ -479,7 +480,9 @@ Record a concise observation → effect on the intended character/meaning → pr
 
 Preserve useful paired images with reasons: before/after changes and contrasting executions where the same apparent trait works differently. Retain original judgments and append feedback rather than retroactively improving the assessment. This provides retrievable taste calibration; it does not guarantee future judgment or establish customer preference.
 
-Use judgment, not a numerical score.
+Finish those four lenses with the [calibrated whole-shirt standard](../creative/design-language/Design-Quality-Calibration.md): **Does the complete shirt demonstrate convincing design judgment, judged against strong, wearable examples in a relevant visual voice?** Record **meets / needs work / uncertain** and name the visible relationships supporting the verdict. These are qualitative execution dispositions, not an additional score or approval gate. A pass needs positive design evidence; a hold needs a material issue and a credible next move. Keep optional polish and comparative preference separate from the threshold.
+
+Use judgment, not a numerical score. Judge a quiet, primitive, delicate or exuberant voice on its own terms; do not make boldness, neatness, complexity, smallness or any preferred layout universal requirements. The Founder's flowing-chair praise recognizes broader stylistic range, not a directive to favor that style. Preserve the best version and stop when another change lacks worthwhile expected benefit.
 
 ---
 

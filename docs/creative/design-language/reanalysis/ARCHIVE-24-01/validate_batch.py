@@ -11,7 +11,8 @@ def read(path):return json.loads(path.read_text())
 def sha256(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 cohort=read(HERE/'Cohort.json')
 analysis=read(HERE/'Analysis.json')['records']
-progress=read(HERE.parent/'Progress.json')
+# Historical batch accounting is frozen; the cumulative ledger advances separately.
+progress=read(HERE/'Progress-at-completion.json')
 original=read(ROOT/'docs/creative/design-language/discovery-01/review-log.json')
 pilot=read(ROOT/'docs/creative/design-language/pilot-02-voice/cohort.json')['sources']
 ids=[r['id'] for r in cohort['sources']]
