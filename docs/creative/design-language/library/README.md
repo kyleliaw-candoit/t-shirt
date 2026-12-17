@@ -19,6 +19,12 @@ The [December 17 CAR feedback](../applications/LIBRARY-APPLICATION-01/CAR-RECOMP
 
 Conclude step 6 with the [calibrated whole-shirt quality standard](../Design-Quality-Calibration.md). It anchors meets / needs work / uncertain judgments to eight existing applications and three contrasting retained sources; it adds no new source admissions, generation quota or approval gate. Judge the whole garment against relevant voices, identify positive design choices, and require a material visible reason for further work. The chair application demonstrates expanded stylistic range, not a Founder preference for that style. Use this bar prospectively in normal concept work and preserve initial judgments before feedback.
 
+## Ordinary application feedback — December 17, 2026
+
+[LIBRARY-APPLICATION-02](../applications/LIBRARY-APPLICATION-02/README.md) uses the existing catalog for a missed-find receipt and childhood rediscovery. Its first-render assessments remain frozen. A focused C01 typography/hierarchy repair improves the receipt. N-B illustrates why visual execution and concept fit remain separate: the coherent warm illustration initially passed, but Founder feedback identified vendor-facing wording and the wrong childhood era for ages 35–45. [Current copy/object revision](../applications/LIBRARY-APPLICATION-02/Founder-feedback.md) is documented; production is paused. This is feedback for ordinary use of v0.8/working v0.3, not a new source admission or proof of general reliability.
+
+[H/T-E/B2 production preparation](../applications/MERCH-175-01/README.md) is separately complete for digital review and physical sampling, with provider templates and image/version mappings. Physical and size-specific verification remain open in #175.
+
 ## What the library does and does not establish
 
 Source images and source-record hashes are retained. The archive's historical commercial evidence is available from each source record; this work did not recheck current rankings, verify unit sales, or establish why a design sold. The 268 records are not 268 independent creators, 268 quality endorsements, or a representative sample of all apparel styles. Source motifs, branding and recognizable borrowed properties are not stock assets to reuse.

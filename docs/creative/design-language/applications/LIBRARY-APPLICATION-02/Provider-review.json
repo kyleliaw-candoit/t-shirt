@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "scope": "Creative placement review before N-B production pause; no saved templates, production preparation or store publication",
+  "product": "Comfort Colors 1717",
+  "technique": "DTG front",
+  "observed_canvas_inches": [
+    12,
+    16
+  ],
+  "designs": {
+    "C01": {
+      "uploaded_review_file": "layouts/C01-review-only-12x16.png",
+      "uploaded_sha256": "f58a90ffd1dab845d56bd7457e43bf02b5531c29cb4d0eb5453bf0eb767ff7c3",
+      "file_id": 1148401934,
+      "color": "Pepper",
+      "visible_width_inches": 8.5,
+      "native_effective_ppi": 91.65,
+      "provider_image": "review/C01-provider.png",
+      "provider_image_sha256": "e17ad8712b457fb1c154f1c2b7153f96304e9f93a36bc375e0d92f47657b1cf2",
+      "status": "Review only; production unprepared"
+    },
+    "NB": {
+      "uploaded_review_file": "layouts/NB-review-only-12x16.png",
+      "uploaded_sha256": "7e386f7708bdaaf102156e3ef2c86017e03dce067d339f83051ab0c7a317a04f",
+      "file_id": 1148401941,
+      "color": "Ivory",
+      "visible_width_inches": 9.5,
+      "native_effective_ppi": 131.16,
+      "provider_image": "review/NB-provider.png",
+      "provider_image_sha256": "18e6364c4fe20979ad7adf06cd0e9221c4f413efb062f61646daa67f3988393d",
+      "status": "HOLD \u2014 shopper copy and 35\u201345 cohort objects need revision; production paused"
+    }
+  },
+  "limits": [
+    "Native resolution and alpha remain unprepared.",
+    "No size-specific physical placement calibration.",
+    "N-B remains on hold after Founder feedback."
+  ]
+}

@@ -1,10 +1,16 @@
 # Design-language recipe bank
 
+## Current application and merchandise handoff — December 17, 2026
+
+PR #177 is merged. [MERCH-175-01](applications/MERCH-175-01/README.md) prepares the separately versioned H/T-E/B2 production files, saved Printful templates and fifteen Shopify images. Physical samples and size-specific placement verification remain outstanding in [#175](https://github.com/kyleliaw-candoit/t-shirt/issues/175); no store publication or purchase occurred.
+
+[LIBRARY-APPLICATION-02](applications/LIBRARY-APPLICATION-02/README.md) applies the completed library in ordinary concept work, with frozen initial judgments. C01's receipt received a typography/hierarchy repair and meets for creative review. N-B's childhood design is **on hold**: Founder feedback identifies vendor-like copy and objects too old for the intended 35–45-year-old shoppers. [The appended revision](applications/LIBRARY-APPLICATION-02/Founder-feedback.md) proposes FOUND MY CHILDHOOD. / SECONDHAND. and a 1990s-centered object group. No replacement N-B art or production work has been performed. The archive remains 268 references and teaching remains 69 cases.
+
 ## Archive completion and selection library — December 16, 2026
 
 The [268-reference selection library](library/README.md) is complete: 172 remaining original records upgraded, 24 early-pilot captures reconciled, and 72 already-current captures audited. [24 curated directions](library/Directions.md) separate composition, treatment and voice while recording quality, fit, mismatch and garment conditions. [All source images and current captures](library/Index.md) remain individually accessible. Historical DLF counts, source assets and frozen teaching judgments are preserved; there are no new admissions and the teaching total remains 69.
 
-[Two prospective applications](applications/LIBRARY-APPLICATION-01/README.md) test the library on CAR: WRONG and GOOD ANTIQUES DON'T SHOUT. Founder review is pending; existing approvals and #175 production work are unchanged. [Completion findings](reanalysis/ARCHIVE-COMPLETE-02/README.md) and [current ledger](reanalysis/Progress.json) supersede the earlier pending-172 status. The existing 268 meet the intended 240–300 archive scale; further sourcing requires a named gap.
+[Two prospective applications](applications/LIBRARY-APPLICATION-01/README.md) test the library on CAR: WRONG and GOOD ANTIQUES DON'T SHOUT. Founder feedback is appended: CAR’s measurement-led revision lands, but the warmer approved version remains preferred; the chair demonstrates expanded range rather than a preferred style. Existing approvals remain unchanged. [Completion findings](reanalysis/ARCHIVE-COMPLETE-02/README.md) and [current ledger](reanalysis/Progress.json) supersede the earlier pending-172 status. The existing 268 meet the intended 240–300 archive scale; further sourcing requires a named gap.
 
 ## Design judgment teaching checkpoint — December 16, 2026
 

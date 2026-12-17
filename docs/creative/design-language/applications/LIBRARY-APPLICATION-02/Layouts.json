@@ -1,0 +1,57 @@
+{
+  "geometry": "Inherited 17.8 px/in, origin y97, top 2 in; collar gap approx 51.6px, not physical inches.",
+  "designs": {
+    "C01": {
+      "master": "assets/C01-v2.png",
+      "sha256": "081210985ed5655dadb0fec8856573645fcd60e5d48473d77a9c1c50609633cd",
+      "pixels": [
+        1196,
+        1315
+      ],
+      "visible_bounds_alpha16": [
+        207,
+        145,
+        986,
+        1152
+      ],
+      "review_color": "Pepper",
+      "visible_width_in": 8.5,
+      "visible_height_in": 10.9878,
+      "native_effective_ppi": 91.65,
+      "left_from_12x16_origin_in": 1.75,
+      "top_from_origin_in": 2,
+      "nominal_flat_width_proportions": {
+        "S": 0.4658,
+        "L": 0.3864,
+        "2XL": 0.3269
+      },
+      "reference_size": "Unknown; local geometry not physically calibrated"
+    },
+    "NB": {
+      "master": "assets/NB-v1.png",
+      "sha256": "83e6fa9045916e572c54c64e9bece5ac7f57b14b99007f3113eb2ea82405d9b6",
+      "pixels": [
+        1247,
+        1261
+      ],
+      "visible_bounds_alpha16": [
+        1,
+        11,
+        1247,
+        1261
+      ],
+      "review_color": "Ivory",
+      "visible_width_in": 9.5,
+      "visible_height_in": 9.5305,
+      "native_effective_ppi": 131.16,
+      "left_from_12x16_origin_in": 1.25,
+      "top_from_origin_in": 2,
+      "nominal_flat_width_proportions": {
+        "S": 0.5205,
+        "L": 0.4318,
+        "2XL": 0.3654
+      },
+      "reference_size": "Unknown; local geometry not physically calibrated"
+    }
+  }
+}
