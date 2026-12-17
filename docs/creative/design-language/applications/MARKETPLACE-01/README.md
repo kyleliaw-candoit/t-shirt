@@ -16,6 +16,22 @@ The Founder identified repetitive garment color and lettering after v1. [The fee
 
 V1 remains a sound bold comparison with stronger headline emphasis. It is retained with its original assessment, not retroactively declared a bad shirt. V2 is the current Creative Director recommendation; neither execution is approved.
 
+**Subsequent Founder feedback, December 17:** agrees v2 is the better design and asks for other suitable garment colors, restating the 2–4 offered colors / one default image-color guideline. Record this as preference for the direction; it does not establish production readiness or authorize live publication. The original assessments remain frozen.
+
+## Colorway plan — December 17, 2026
+
+Recommend **three offered colors**, using the same warm-white v2 artwork at the selected footprint. **Blue Jean is the default for the main merchandising image and initial ad image.** The other two remain intended customer choices, not additional designs.
+
+| Garment color | Proposed role | Creative Director judgment |
+|---|---|---|
+| Blue Jean | Default image color and sale option | Best overall balance of relaxed conversational voice, clear lettering and useful color variety in the current assortment. |
+| Moss | Supporting sale option | Muted earthy green complements the warm-white ink and gives the same confession a grounded, softer mood. |
+| Pepper | Supporting sale option | Strongest light/dark separation of the three; a restrained dark option with clear lettering. |
+
+[Existing four-host comparison](review/Marketplace-v2-colors.png) supplies the visual evidence. Ivory is excluded for this light-ink master because contrast is weak. It could support a separately designed dark-ink colorway, but a fourth option is not necessary when these three are sound. The earlier assessment's Moss-as-reserve recommendation is superseded by this current three-color proposal; artwork and frozen judgments are preserved.
+
+These are **creative colorway recommendations**, not verified purchasable variants or finished merchandise images. The [Printful 1717 page](https://www.printful.com/custom/mens/t-shirts/unisex-garment-dyed-heavyweight-shirt-comfort-colors-1717), checked December 17, includes these names in its color/review filters; that alone does not confirm current availability for the selected size, region and printing method. Verify those combinations and the exact production file before publishing. Local mockup colors remain approximations. Production preparation is still outstanding.
+
 The Founder's later **35/50/15 female-leaning / neutral / male-leaning design target** is tracked separately from the 65/35 customer prior in the [assortment registry](../../../R012-Assortment-Registry.md). V1 is tagged neutral; v2 is tagged female-leaning with low confidence. Both remain candidates outside approved counts.
 
 The nearest alternate copy is **STUCK ON FACEBOOK MARKETPLACE. SEND HELP.** “Send a truck” is an available twist, but shifts the idea into hauling furniture and overlaps CAR: WRONG. Five wording routes were compared; only the lead wording was rendered. V1 used one generation; v2 used one generation and one targeted repair call. [Revision log](Revision-log.md).
