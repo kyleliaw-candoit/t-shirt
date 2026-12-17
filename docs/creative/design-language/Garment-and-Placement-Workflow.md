@@ -43,6 +43,8 @@ For this brand, **Comfort Colors 1717 is the design-stage default**. Evaluate th
 
 Develop artwork in the context of the selected blank's approved colors: garment color contributes contrast, negative space, mood and palette balance. Keep a separate transparent-background master and editable typography where practical. Preserve color-specific ink versions explicitly. Use image generation for artwork and visual treatment; use measured layout for placement. Once artwork is suitable, resizing its garment footprint should not require regenerating it.
 
+Read the brand's current audience hypothesis when choosing garment silhouette, color and intended wearer presentation. For R012, use the [Founder-directed working audience mix](../../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026). The 1717 remains the design-stage default, subject to actual wearer/fit needs; the audience assumption does not establish which blank or color will sell.
+
 Current trial palettes:
 
 | Blank | Four approved trial colors | Availability evidence |
@@ -75,6 +77,8 @@ The [focused nine-reference study](studies/Front-Placement-01/README.md) support
 ## 3. Compare the four approved colors locally and select one or two
 
 At the preferred footprint, compare all four approved colors using consistent local layouts or cached blank images. Preserve the same artwork and presentation so color differences can be judged clearly. If ink changes are needed, label and retain the resulting artwork/garment colorway.
+
+This comparison tests the current ink master on those hosts. If the master was designed for pale cloth, weak contrast on dark cloth does not by itself eliminate a deliberately designed light-ink/dark-garment direction. Choose ink and garment together during art direction, especially when the recent assortment is repetitive. Compare viable complete colorways and label any ink changes; no requirement to render a new master for every host is introduced.
 
 Select the strongest one or two combinations. A second color should earn its place. Judge contrast, hierarchy, audience fit, mood and willingness to wear; recheck placement if a color changes the apparent visual weight substantially.
 
@@ -157,3 +161,4 @@ At the approved visible footprint, calculate native source detail independently 
 After a footprint or font edit, recheck optical gaps and actual stroke weight at the new scale; retain the desired footprint while correcting thickness. See the [Playbook calibration](../../company/Creative-Director-Tshirt-Design-Playbook.md#october-23-calibration--footprint-spacing-and-type-weight).
 
 Complete digital preflight on the actual sample file before buying the sample. Apply the final file in Printful, confirm garment/color/size/technique and dimensions, and match the checkout to its exact filename/version or hash and provider file ID. Distinguish upload accepted, applied preview verified, ordered, physically passed and market tested. Record unresolved limits rather than treating one status as another. [Current order and version handoff](../R012-Creative-Session-Closeout-2026-10-24.md).
+

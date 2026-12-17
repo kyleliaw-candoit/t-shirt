@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "scope": "Marketplace v2, assortment calibration and Founder audience-prior clarification",
+  "checks": [
+    "All JSON parses",
+    "Relative Markdown file targets exist locally or in the verified canonical main tree",
+    "SVG image dependencies exist locally",
+    "PNG assets decode",
+    "Both saved master hashes match generation records",
+    "Both footprint/color boards and current-assortment v2 board visually inspected",
+    "V2 on-garment and detail render checked with proper alpha composition"
+  ],
+  "errors": [],
+  "production_status": "Not production-ready; no provider upload attempted in revision",
+  "audience_status": "Founder prior; 65/35, neutral designs included, female-leaning executions to outnumber male-leaning initially; not measured demand"
+}

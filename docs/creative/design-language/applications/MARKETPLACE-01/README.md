@@ -4,17 +4,31 @@ December 17, 2026 · Still a Find / R012 · **Creative candidate, pending Founde
 
 Developed from the Founder's “Pull me out of FB Marketplace” and “Stuck in FB Place. Help!” seeds. The selected wording makes returning to the hunt a warm shopper confession. It requires neither a particular purchase nor an object illustration.
 
-![Marketplace concept on an Ivory shirt](review/Marketplace-shirt.png)
+![Marketplace concept, revised handwritten direction on Blue Jean](review/Marketplace-v2-shirt.png)
 
 ## Recommendation
 
-Advance **HELP. I'M ON FACEBOOK MARKETPLACE AGAIN.** for review. Warm fitted lettering is the whole graphic: an integrated upper band, a wide MARKETPLACE, and a rust AGAIN as the final beat. Selected local treatment: Comfort Colors 1717, Ivory, 9.5 × approximately 4.61 inches of visible artwork. No brand name, business logo or app logo appears on the shirt.
+Advance **help. i'm on facebook marketplace again.**, the **v2 handwritten direction on Blue Jean**, for review. Same wording, a more conversational voice and a useful contrast beside the recent Ivory-heavy group. Selected local treatment: Comfort Colors 1717, warm-white ink, 9.5 × approximately 6.31 inches of visible artwork. No Still a Find name/logo or app logo appears on the shirt.
 
-The nearest alternate copy is **STUCK ON FACEBOOK MARKETPLACE. SEND HELP.** “Send a truck” is an available twist, but shifts the idea into hauling furniture and overlaps CAR: WRONG. Five wording routes were compared; only the lead was rendered, in one generation run.
+The Founder identified repetitive garment color and lettering after v1. [The feedback, diagnosis and revised brief](Founder-feedback-and-redirection.md) preserve that correction. [V2 assessment](Assessment-v2.md) distinguishes stand-alone quality, assortment contribution and audience assumptions. The Founder also restated a 65% female / 35% male starting audience hypothesis, now recorded in the [brand brief](../../../../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026); it is not measured demand or a rigid product quota.
+
+[Compare the two complete directions](review/Marketplace-direction-comparison.png) · [Recent assortment with v1](review/Assortment-with-Marketplace-v1.png) · [Recent assortment with v2](review/Assortment-with-Marketplace-v2.png).
+
+V1 remains a sound bold comparison with stronger headline emphasis. It is retained with its original assessment, not retroactively declared a bad shirt. V2 is the current Creative Director recommendation; neither execution is approved.
+
+The nearest alternate copy is **STUCK ON FACEBOOK MARKETPLACE. SEND HELP.** “Send a truck” is an available twist, but shifts the idea into hauling furniture and overlaps CAR: WRONG. Five wording routes were compared; only the lead wording was rendered. V1 used one generation; v2 used one generation and one targeted repair call. [Revision log](Revision-log.md).
 
 This is a shopper-recognition concept, with a smaller comic payoff than CAR: WRONG. The key review question is whether that recognition is strong enough to earn a shirt. The typography supplies desirability but cannot establish demand on its own.
 
 ## Review evidence
+
+- [V2 artwork detail](review/Marketplace-v2-detail.png)
+- [V2 footprint comparison](review/Marketplace-v2-footprints.png)
+- [V2 light-ink host comparison](review/Marketplace-v2-colors.png)
+- [V2 measured layout and limits](Layouts-v2.json)
+- [V2 generation record](Generation-record-v2.json)
+
+Original v1 evidence:
 
 - [Concept, evidence, wording comparison and direction recorded before generation](Direction-before-generation.md)
 - [Initial Creative Director judgment, before Founder feedback](Assessment.md)
@@ -29,12 +43,13 @@ Source images for the three typography references are linked directly in the dir
 
 ## Status and next action
 
-The creative candidate is ready for Founder feedback. It is **not an approved design or production file**. The generated PNG has limited native detail, partial alpha and slight tonal variation; prepare a faithful clean master only if this direction is advanced. Printful applied-preview verification remains pending after automatic approval review rejected this concept-stage upload. No sample, Shopify publication or advertising has been initiated.
+The creative candidate is ready for Founder feedback. It is **not an approved design or production file**. Both generated PNGs have limited native detail, partial alpha and slight tonal variation; prepare a faithful clean master only if a direction is advanced. Printful applied-preview verification remains pending after the earlier concept-stage upload was rejected by automatic approval review. No v2 upload was attempted. No sample, Shopify publication or advertising has been initiated.
 
 Reproduce local boards from the repository root:
 
 ```sh
 python docs/creative/design-language/applications/MARKETPLACE-01/build_reviews.py
+python docs/creative/design-language/applications/MARKETPLACE-01/build_v2_reviews.py
 ```
 
 Requires Python/Pillow and Inkscape. The script reuses the existing MERCH-175-01 SVG helpers and CAR-WRONG-04 cached blanks, preserves master bytes, and records the approximate garment geometry. It creates composited review layouts, not edits to the artwork.

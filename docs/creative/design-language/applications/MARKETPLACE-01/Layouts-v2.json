@@ -1,0 +1,31 @@
+{
+  "status": "Creative Director recommends for review; pending Founder feedback and production preparation",
+  "master": "assets/Marketplace-v2.png",
+  "sha256": "18a534c3f3f0e474094b4f7de282809a73a4464b444b9ac43abddc32ff604772",
+  "native_pixels": [
+    1536,
+    1024
+  ],
+  "visible_bounds_alpha16": [
+    59,
+    50,
+    1492,
+    1002
+  ],
+  "selected_color": "Blue-Jean",
+  "visible_width_in": 9.5,
+  "visible_height_in": 6.3112,
+  "native_effective_ppi": 150.84,
+  "left_from_12x16_origin_in": 1.25,
+  "top_from_origin_in": 2,
+  "reference_garment_size": "Unknown; inherited 17.8 image px/in is not physically calibrated",
+  "nominal_flat_width_proportions": {
+    "S": 0.5205,
+    "L": 0.4318,
+    "2XL": 0.3654
+  },
+  "size_scope": "Arithmetic only, not size-specific worn fit or provider verification",
+  "provider_status": "No v2 upload attempted; exact-file provider review pending",
+  "artwork_edits_by_layout_script": 0,
+  "source_unchanged": true
+}
