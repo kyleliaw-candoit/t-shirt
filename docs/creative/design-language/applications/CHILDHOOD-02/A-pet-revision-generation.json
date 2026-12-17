@@ -1,7 +1,0 @@
-{
-  "date": "2026-12-17",
-  "tool": "Built-in image generation",
-  "intent": "Founder-requested local screen addition; creative edit, not production cleanup",
-  "source": "assets/A-v1.png",
-  "prompt": "Precise local edit of this existing T-shirt artwork. Change ONLY the blank olive LCD screen inside the SMALL coral-and-cream egg-shaped virtual-pet keychain near the lower center. This is NOT the large rectangular handheld game console on the left.\n\nAdd one simple, adorable, ORIGINAL pixel-art pet on that small screen: a little friendly round-bodied kitten-like creature with two small ears, two clear eyes, tiny feet, and a gentle curious expression. Use only the existing dark navy LCD-pixel color with the olive screen showing through its negative spaces. A deliberately coarse, easy-to-read 8-bit sprite, about 65% of the screen's height, centered inside its tilted screen perspective. Its simple chubby silhouette and friendly face should create a little “aww” moment. No licensed character, no extra text, no heart or other symbol outside the screen. Keep the larger handheld's screen blank.\n\nEverything else is locked: preserve the exact composition, all object positions/sizes, every letter and punctuation mark of FOUND MY CHILDHOOD. / SECONDHAND. / FLEA MARKET, the headphones, CD player, keychain casing and chain, colors, outlines, shading/ink texture, transparent background, outer canvas and margins. Do not restyle, recompose, sharpen, upscale or redraw any other part. Return the complete transparent artwork with only this small screen addition."
-}
