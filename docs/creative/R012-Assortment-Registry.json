@@ -20,8 +20,8 @@
   "count_unit": "One distinct current visual execution. Sibling approved executions count separately; color, size, garment variants, production derivatives and superseded versions add no slots.",
   "policy_source": "docs/brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026",
   "coverage": {
-    "approved_pool": "17 unambiguous current creative approvals: ten MVV slots with the B2 replacement, current H and T-E, N-A, N-D-A, N-D-B, and CHILDHOOD A/B. This is an approved design pool, not a live catalog or a finalized initial-store selection.",
-    "inspection_basis": "Artwork/review images and approval records inspected against main 8a9486b736956085c49520929c10aa857163db58, plus Marketplace candidates on creative/marketplace-01.",
+    "approved_pool": "18 unambiguous current creative approvals: ten MVV slots with the B2 replacement, current H and T-E, N-A, N-D-A, N-D-B, CHILDHOOD A/B, and Marketplace v2. This is an approved design pool, not a live catalog or a finalized initial-store selection.",
+    "inspection_basis": "Artwork/review images and earlier approval records inspected against main 8a9486b736956085c49520929c10aa857163db58; Marketplace v2 artwork and four colorways explicitly approved by the Founder on December 17, 2026, with the exact-file handoff in PR #183.",
     "version_reconciliation": "CAR is tagged separately and excluded from the approved-pool denominator. Later feedback calls the TASTE-60 tall version the preferred approved lead, while the lock registry still lists older Heritage/Playful files. Reconcile the exact current merchandising lock before counting CAR executions in the selected assortment; do not count all three.",
     "excluded_history": "Older H/T-E/B2 and production derivatives do not add slots. Historical B1/C1 locks are outside the ten-design executable MVV roster and are not silently reintroduced. Shelved S/N-F and unapproved studies are excluded.",
     "initial_store_selection": "Not finalized by this classification task; null selection values must not be interpreted as published or rejected products."
@@ -270,15 +270,16 @@
       "design_id": "R012-MARKETPLACE-01-v2",
       "concept_id": "MARKETPLACE-AGAIN",
       "name": "Marketplace — handwritten",
-      "assortment_cohort": "candidate",
+      "assortment_cohort": "approved_pool",
       "style_tag": "female_leaning",
       "classification_confidence": "low",
       "classification_basis": "Flowing lowercase note, softer emphasis and muted colored ground together suggest a gentle female lean. This label is provisional and does not establish demand.",
       "artwork_or_layout": "docs/creative/design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png",
       "review_image": "docs/creative/design-language/applications/MARKETPLACE-01/review/Marketplace-v2-default-color.png",
-      "approval_or_status_record": "docs/creative/design-language/applications/MARKETPLACE-01/README.md",
+      "approval_or_status_record": "docs/creative/design-language/applications/MARKETPLACE-01/Approval-and-Merchandising.md",
       "colorway_selection_record": "docs/creative/design-language/applications/MARKETPLACE-01/Colorway-selection.json",
-      "initial_store_selection": null
+      "initial_store_selection": null,
+      "production_issue": "https://github.com/kyleliaw-candoit/t-shirt/issues/184"
     },
     {
       "design_id": "R012-TASTE60-CAR",

@@ -12,15 +12,15 @@ One distinct current visual execution. Sibling approved executions count separat
 
 ## Current counts
 
-17 unambiguous current creative approvals: ten MVV slots with the B2 replacement, current H and T-E, N-A, N-D-A, N-D-B, and CHILDHOOD A/B. This is an approved design pool, not a live catalog or a finalized initial-store selection.
+18 unambiguous current creative approvals: ten MVV slots with the B2 replacement, current H and T-E, N-A, N-D-A, N-D-B, CHILDHOOD A/B, and Marketplace v2. This is an approved design pool, not a live catalog or a finalized initial-store selection.
 
 | Intended style | Rough target | Approved count | Approved share | Difference from target |
 |---|---:|---:|---:|---:|
-| Female-leaning | 35% | 4 | 23.5% | -11.5 pp |
-| Gender-neutral | 50% | 11 | 64.7% | +14.7 pp |
-| Male-leaning | 15% | 2 | 11.8% | -3.2 pp |
+| Female-leaning | 35% | 5 | 27.8% | -7.2 pp |
+| Gender-neutral | 50% | 11 | 61.1% | +11.1 pp |
+| Male-leaning | 15% | 2 | 11.1% | -3.9 pp |
 
-Total: **17 approved executions**. These counts report provisional tags; they do not imply precision in gender preference. The target applies to the initial selected assortment. That selection has not been finalized by this task; 0 entries are explicitly selected here, and null selection values mean unrecorded, not rejected.
+Total: **18 approved executions**. These counts report provisional tags; they do not imply precision in gender preference. The target applies to the initial selected assortment. That selection has not been finalized by this task; 0 entries are explicitly selected here, and null selection values mean unrecorded, not rejected.
 
 At 20 selected executions the target corresponds to 7 / 10 / 3. In smaller sets, use sensible rounding and judge the collection as a whole. This is not an instruction to produce more designs or change approved artwork merely to satisfy arithmetic.
 
@@ -30,7 +30,7 @@ CAR is tagged separately and excluded from the approved-pool denominator. Later 
 
 Older H/T-E/B2 and production derivatives do not add slots. Historical B1/C1 locks are outside the ten-design executable MVV roster and are not silently reintroduced. Shelved S/N-F and unapproved studies are excluded.
 
-Artwork/review images and approval records inspected against main 8a9486b736956085c49520929c10aa857163db58, plus Marketplace candidates on creative/marketplace-01.
+Artwork/review images and earlier approval records inspected against main 8a9486b736956085c49520929c10aa857163db58; Marketplace v2 artwork and four colorways explicitly approved by the Founder on December 17, 2026, with the exact-file handoff in PR #183.
 
 ## Approved pool
 
@@ -53,13 +53,13 @@ Artwork/review images and approval records inspected against main 8a9486b7369560
 | R012-N-D-B — Saturday at Grandma's — framed | Gender-neutral | low | Structured illustrated frame and restrained caption have broad heritage appeal. Domestic subject matter and depicted people do not by themselves establish a female style. | [View](design-language/applications/NON-MVV-PLACEMENT-01/assets/N-D-B-comparison.jpg) · [Art/layout](design-language/applications/NON-MVV-PLACEMENT-01/layouts/N-D-B-lowered-12x16.png) · [Status](R012-Locked-Design-Registry.md) |
 | R012-CHILDHOOD-02-A — Found my childhood — playful color | Gender-neutral | moderate | Rounded objects and colorful compact arrangement read as broadly wearable nostalgic pop graphics; the digital pet is not gender-exclusive. | [View](design-language/applications/CHILDHOOD-02/review/Current-pair.png) · [Art/layout](design-language/applications/CHILDHOOD-02/assets/A-v2.png) · [Status](design-language/applications/CHILDHOOD-02/Approval-and-Merchandising.md) |
 | R012-CHILDHOOD-02-B — Found my childhood — restrained line | Gender-neutral | moderate | Open contours, restrained color and casual lettering support broad adult styling; fine drawing alone does not establish female appeal. | [View](design-language/applications/CHILDHOOD-02/review/Current-pair.png) · [Art/layout](design-language/applications/CHILDHOOD-02/assets/B-v2.png) · [Status](design-language/applications/CHILDHOOD-02/Approval-and-Merchandising.md) |
+| R012-MARKETPLACE-01-v2 — Marketplace — handwritten | Female-leaning | low | Flowing lowercase note, softer emphasis and muted colored ground together suggest a gentle female lean. This label is provisional and does not establish demand. | [View](design-language/applications/MARKETPLACE-01/review/Marketplace-v2-default-color.png) · [Art/layout](design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png) · [Status](design-language/applications/MARKETPLACE-01/Approval-and-Merchandising.md) |
 
 ## Candidates — excluded from approved counts
 
 | Execution | Style tag | Confidence | Visual basis | Evidence |
 |---|---|---|---|---|
 | R012-MARKETPLACE-01-v1 — Marketplace — bold serif | Gender-neutral | moderate | Warm fitted headline typography is broadly wearable; the treatment repeats the recent assortment. | [View](design-language/applications/MARKETPLACE-01/review/Marketplace-shirt.png) · [Art/layout](design-language/applications/MARKETPLACE-01/assets/Marketplace-v1.png) · [Status](design-language/applications/MARKETPLACE-01/README.md) |
-| R012-MARKETPLACE-01-v2 — Marketplace — handwritten | Female-leaning | low | Flowing lowercase note, softer emphasis and muted colored ground together suggest a gentle female lean. This label is provisional and does not establish demand. | [View](design-language/applications/MARKETPLACE-01/review/Marketplace-v2-default-color.png) · [Art/layout](design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png) · [Status](design-language/applications/MARKETPLACE-01/README.md) |
 
 ## Version reconciliation — excluded from approved counts
 

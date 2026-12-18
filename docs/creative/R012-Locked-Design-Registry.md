@@ -9,6 +9,14 @@ brand: Still a Find
 
 # R012 — Locked Design Registry
 
+## Marketplace approval — December 17, 2026
+
+**LOCKED — Founder-approved handwritten v2 design and four colorways. Printful optimization and Shopify merchandise images are queued in [#184](https://github.com/kyleliaw-candoit/t-shirt/issues/184).** The Founder approved the design, approved **Berry (default), Blue Jean, Pepper and Moss**, and authorized merging PR #183. Berry leads the primary product and initial ad image.
+
+Authoritative master: [Marketplace-v2.png](design-language/applications/MARKETPLACE-01/assets/Marketplace-v2.png), SHA-256 `18a534c3f3f0e474094b4f7de282809a73a4464b444b9ac43abddc32ff604772`. Preserve `help. i'm on facebook marketplace again.`, warm-white handwritten lettering, four phrase lines and the offset final `again.`. Comfort Colors 1717 / intended DTG front; presented visible width 9.5 inches and height approximately 6.3112 inches, left 1.25 / top 2 inches from the inherited 12 × 16-inch print-area origin. The review images are local simulations, not physical fit or applied-print verification.
+
+[Approval and merchandising handoff](design-language/applications/MARKETPLACE-01/Approval-and-Merchandising.md) · [Exact-file manifest](design-language/applications/MARKETPLACE-01/approved-designs.json) · [Approved colors](design-language/applications/MARKETPLACE-01/review/Marketplace-v2-selected-colors.png). This adds one approved female-leaning execution with low-confidence styling classification, not four design slots. V1 and the initial v2 repair source are historical, unapproved alternatives. Preserve source bytes and prepare production derivatives separately; native detail/alpha, exact-file provider checks, physical assessment and Shopify images remain outstanding.
+
 ## Assortment style tags — December 17, 2026
 
 The [assortment registry](R012-Assortment-Registry.md) and [JSON records](R012-Assortment-Registry.json) track intended female-leaning, gender-neutral and male-leaning styling against the Founder's rough 35/50/15 design target. The customer hypothesis remains 65/35 female/male. Style tagging does not alter artwork approvals or certify production/live-listing status. Current counts exclude superseded files and flag the CAR version mismatch: later feedback names the TASTE-60 tall design as the preferred approved lead, while this lock record still lists older Heritage/Playful masters. Do not count all of those CAR versions as current assortment slots; reconcile the exact merchandising lock separately.

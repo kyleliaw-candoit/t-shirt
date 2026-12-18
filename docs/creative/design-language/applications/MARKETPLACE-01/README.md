@@ -1,26 +1,28 @@
 # MARKETPLACE-01 — HELP. I'M ON FACEBOOK MARKETPLACE AGAIN.
 
-December 17, 2026 · Still a Find / R012 · **Creative candidate, pending Founder review**
+December 17, 2026 · Still a Find / R012 · **LOCKED — Founder-approved v2 and four colorways; production queued**
+
+The Founder approved Marketplace v2 with **Berry (default), Blue Jean, Pepper and Moss**, authorized merging PR #183, and requested Printful optimization and Shopify merchandising images. [Approval and exact-file handoff](Approval-and-Merchandising.md) · [Production queue #184](https://github.com/kyleliaw-candoit/t-shirt/issues/184).
 
 Developed from the Founder's “Pull me out of FB Marketplace” and “Stuck in FB Place. Help!” seeds. The selected wording makes returning to the hunt a warm shopper confession. It requires neither a particular purchase nor an object illustration.
 
 ![Marketplace handwritten direction on Berry, current default](review/Marketplace-v2-default-color.png)
 
-## Recommendation
+## Approved direction
 
-Advance **help. i'm on facebook marketplace again.**, the **v2 handwritten direction with Berry as the current default color**, for review. Same wording, a more conversational voice and a useful contrast beside the recent Ivory-heavy group. Selected local treatment: Comfort Colors 1717, warm-white ink, 9.5 × approximately 6.31 inches of visible artwork. Offer **Berry, Blue Jean, Pepper and Moss**. The [current color selection](Colorway-selection.md) supersedes the earlier Blue Jean default. No Still a Find name/logo or app logo appears on the shirt.
+Approved: **help. i'm on facebook marketplace again.**, the **v2 handwritten direction with Berry as the default color**. Same wording, a more conversational voice and a useful contrast beside the recent Ivory-heavy group. Selected local treatment: Comfort Colors 1717, warm-white ink, 9.5 × approximately 6.31 inches of visible artwork. Offer **Berry, Blue Jean, Pepper and Moss**. The [current color selection](Colorway-selection.md) supersedes the earlier Blue Jean default. No Still a Find name/logo or app logo appears on the shirt.
 
 The Founder identified repetitive garment color and lettering after v1. [The feedback, diagnosis and revised brief](Founder-feedback-and-redirection.md) preserve that correction. [V2 assessment](Assessment-v2.md) distinguishes stand-alone quality, assortment contribution and audience assumptions. The Founder also restated a 65% female / 35% male starting audience hypothesis, now recorded in the [brand brief](../../../../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026); it is not measured demand or a rigid product quota.
 
 [Compare the two complete directions](review/Marketplace-direction-comparison.png) · [Recent assortment with v1](review/Assortment-with-Marketplace-v1.png) · [Recent assortment with v2](review/Assortment-with-Marketplace-v2.png).
 
-V1 remains a sound bold comparison with stronger headline emphasis. It is retained with its original assessment, not retroactively declared a bad shirt. V2 is the current Creative Director recommendation; neither execution is approved.
+V1 remains a sound bold comparison with stronger headline emphasis. It is retained with its original assessment, not retroactively declared a bad shirt. **V2 is Founder-approved; v1 remains an unapproved historical alternative.**
 
 **Subsequent Founder feedback, December 17:** agrees v2 is the better design and asks for other suitable garment colors, restating the 2–4 offered colors / one default image-color guideline. Record this as preference for the direction; it does not establish production readiness or authorize live publication. The original assessments remain frozen.
 
 ## Current color selection — December 17, 2026
 
-The Founder delegated selecting 2–4 colors and one default, considering the design's gender tag. After comparing six colors, the Creative Director selected **Berry (default), Blue Jean, Pepper and Moss**. Berry supports the female-leaning handwriting with a muted, warm color presence and clear light lettering. The alternatives supply relaxed blue, dark neutral and earthy green choices. The tag remains female-leaning with low confidence; no demand result or approved-design count changes.
+The Founder delegated selecting 2–4 colors and one default, considering the design's gender tag. After comparing six colors, the Creative Director selected **Berry (default), Blue Jean, Pepper and Moss**; the Founder subsequently approved this complete selection. Berry supports the female-leaning handwriting with a muted, warm color presence and clear light lettering. The alternatives supply relaxed blue, dark neutral and earthy green choices. The tag remains female-leaning with low confidence; the design approval adds one execution to the approved pool. No customer-demand result is established.
 
 ![Current four-color selection](review/Marketplace-v2-selected-colors.png)
 
@@ -44,7 +46,7 @@ These are **creative colorway recommendations**, not verified purchasable varian
 
 **Later Founder decisions, December 17:** the Founder accepted Blue Jean, Moss and Pepper, asked for a female-leaning option, and explicitly authorized replacing the fixed four-color design pool with the full 1717 range available through Printful. The [current color policy](../../Garment-and-Placement-Workflow.md#current-color-policy--december-17-2026) governs future design selection. Existing four-host boards remain bounded comparisons, not a complete palette. Berry was subsequently tested and selected as the default in the current decision above. The palette-policy change itself did not establish production readiness.
 
-The Founder's later **35/50/15 female-leaning / neutral / male-leaning design target** is tracked separately from the 65/35 customer prior in the [assortment registry](../../../R012-Assortment-Registry.md). V1 is tagged neutral; v2 is tagged female-leaning with low confidence. Both remain candidates outside approved counts.
+The Founder's later **35/50/15 female-leaning / neutral / male-leaning design target** is tracked separately from the 65/35 customer prior in the [assortment registry](../../../R012-Assortment-Registry.md). V1 is tagged neutral and remains outside approved counts; approved v2 is tagged female-leaning with low confidence and counts once across its four colorways.
 
 The nearest alternate copy is **STUCK ON FACEBOOK MARKETPLACE. SEND HELP.** “Send a truck” is an available twist, but shifts the idea into hauling furniture and overlaps CAR: WRONG. Five wording routes were compared; only the lead wording was rendered. V1 used one generation; v2 used one generation and one targeted repair call. [Revision log](Revision-log.md).
 
@@ -75,7 +77,7 @@ Source images for the three typography references are linked directly in the dir
 
 ## Status and next action
 
-The creative candidate is ready for Founder feedback. It is **not an approved design or production file**. Both generated PNGs have limited native detail, partial alpha and slight tonal variation; prepare a faithful clean master only if a direction is advanced. Printful applied-preview verification remains pending after the earlier concept-stage upload was rejected by automatic approval review. No v2 upload was attempted. No sample, Shopify publication or advertising has been initiated.
+**V2 and its four colorways are creatively approved and locked.** Printful optimization and Shopify images are queued in [#184](https://github.com/kyleliaw-candoit/t-shirt/issues/184). The approved PNG is not yet a production-ready file: limited native detail, partial alpha and slight tonal variation require a faithful separately versioned derivative. Exact-file Printful verification, size/physical checks and final merchandise images remain outstanding. The earlier concept-stage upload boundary is retained in the historical provider record; no upload, sample, Shopify publication or advertisement is performed by this approval/queue update.
 
 Reproduce local boards from the repository root:
 

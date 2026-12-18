@@ -19,3 +19,7 @@ No deterministic artwork alteration was used. Do not claim the repair created a 
 Founder delegated selecting 2–4 garment colors and a default, considering v2's female-leaning tag. The Creative Director compared Berry, Wine, Violet, Blue Jean, Moss and Pepper through native SVG layouts, then selected **Berry (default), Blue Jean, Pepper and Moss**. [Decision and evidence](Colorway-selection.md); [current handoff](Colorway-selection.json).
 
 This is a color/composition study with unchanged artwork bytes, not another image-generation or typography iteration. The current provider swatches were observed live; a shared cached grayscale garment layer provides consistent local simulations. Frozen v2 assessment and earlier boards remain unchanged. Production preparation and exact-file Printful verification remain outstanding.
+
+## Founder approval and production queue — December 17
+
+The Founder approved the handwritten Marketplace v2 and all four colors, with Berry as default, authorized merging PR #183 and requested Printful optimization and Shopify merchandise images in the production queue. [Approval record](Approval-and-Merchandising.md) and [exact-file manifest](approved-designs.json) lock the selected source without modifying its pixels. [#184](https://github.com/kyleliaw-candoit/t-shirt/issues/184) tracks production. The approved assortment pool increases by one female-leaning execution; four colorways remain one design. Frozen evaluations and previous alternatives are preserved.

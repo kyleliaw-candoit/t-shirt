@@ -2,6 +2,8 @@
 
 December 17, 2026 · Creative Director · Color decision under delegated Founder authority
 
+**Subsequent Founder approval, December 17:** v2 and all four colors are approved, with Berry as default. [Approval and locked master](Approval-and-Merchandising.md); Printful optimization and Shopify images are queued in [#184](https://github.com/kyleliaw-candoit/t-shirt/issues/184). The selection rationale below is preserved; approval changes the creative status, not production readiness.
+
 **Offer Berry, Blue Jean, Pepper and Moss. Use Berry as the default for the primary product image and initial ad image.** This replaces the earlier Blue Jean default and adds Berry to the three previously accepted colors. Artwork, wording, scale and placement remain unchanged.
 
 ![Four selected colors, with Berry as default](review/Marketplace-v2-selected-colors.png)
@@ -43,4 +45,4 @@ The original artwork and cached shading remain byte-for-byte unchanged. The inhe
 python docs/creative/design-language/applications/MARKETPLACE-01/build_color_reviews.py
 ```
 
-Production preparation remains outstanding: clean master, exact-file provider verification, current size/market/method availability and price checks, and final merchandise images. This selection does not change the artwork approval status or publish any product.
+Production preparation remains outstanding: clean master, exact-file provider verification, current size/market/method availability and price checks, and final merchandise images. The original selection did not itself confer artwork approval; the subsequent explicit Founder approval recorded above does. No product has been published by this decision.

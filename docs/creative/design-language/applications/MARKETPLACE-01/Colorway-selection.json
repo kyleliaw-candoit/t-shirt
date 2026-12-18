@@ -2,8 +2,11 @@
   "date": "2026-12-17",
   "design_id": "R012-MARKETPLACE-01-v2",
   "decision_owner": "Creative Director, under Founder's delegated color-selection request",
-  "decision_status": "Selected for merchandising preparation; production verification outstanding",
-  "artwork_status": "Founder-preferred candidate; this color decision does not change design approval status",
+  "decision_status": "Founder-approved four colorways with Berry default; production verification outstanding",
+  "artwork_status": "Founder-approved and locked v2 creative master; production preparation queued",
+  "founder_approved_on": "2026-12-17",
+  "approval_record": "Approval-and-Merchandising.md",
+  "production_issue": 184,
   "garment": "Comfort Colors 1717",
   "print_method_intended": "DTG",
   "style_tag": "female_leaning",
@@ -35,5 +38,5 @@
     "Verify selected color/size/market/method availability and price before publication",
     "Final Shopify and advertising merchandise assets"
   ],
-  "assortment_count_effect": "One creative execution across four colorways; no approved-count or gender-tag change"
+  "assortment_count_effect": "Founder approval adds one female-leaning execution to the approved pool; four colorways do not add four slots; style tag unchanged"
 }
