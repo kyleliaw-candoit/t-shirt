@@ -1,9 +1,9 @@
 ---
 title: R012 Antiques Treasure Hunters — Brand Hypothesis Brief
 owner: Brand Manager
-status: Positioning and working customer-facing line approved; replacement naming reopened
+status: Positioning approved; current naming tracked separately; audience mix provisional
 methodology: Brand Manager Methodology v0.1
-last_updated: 2026-10-21
+last_updated: 2026-12-17
 opportunity: R012 — Antiques Treasure Hunters
 ---
 
@@ -11,7 +11,13 @@ opportunity: R012 — Antiques Treasure Hunters
 
 ## Brand Hypothesis Brief
 
-## Current decision — October 3, 2026
+## Current operating context — December 17, 2026
+
+Use **Still a Find** as the current creative brand and **For people who find stuff. And reasons to bring it home.** as its line. The [current naming decision record](R012-Naming-Feedback-Review-20261215.md) governs naming status and remaining limitations. Earlier names and lines below are historical; they do not override that record. No business name or logo belongs on the T-shirt artwork.
+
+The Founder has restated a **provisional audience mix** for creative and merchandising decisions; see [Working audience mix](#working-audience-mix--founder-direction-december-17-2026). This is a planning assumption, not measured customer demographics.
+
+## Historical decision — October 3, 2026
 
 **Founder-approved positioning hypothesis (exact wording):**
 
@@ -154,6 +160,22 @@ The stronger qualifier is:
 Behavioral signals include taking back-road or small-town detours for a promising shop or sale, arriving early at estate sales, saying “one more booth,” scanning labels / backs / bottoms / marks, knowing when patina is a feature, looking something up in the aisle, telling the story of the find, buying something impractical because it was too good to leave, and seeing potential in something another shopper dismissed.
 
 Secondary audiences may include gift buyers, dealers / resellers who genuinely identify with the hunt, restorers / rescuers, and category collectors whose expertise still centers on discovery.
+
+### Working audience mix — Founder direction, December 17, 2026
+
+**Start with approximately 65% female / 35% male potential customers.** Source: the Founder's explicit instruction, restating an earlier assumption. This ratio has not been established by research, clicks or purchases. Use it until decision-relevant evidence supports a revision.
+
+Creative Director and Brand Manager should give the female-majority audience deliberate consideration in concept/style selection, garment silhouette and fit, ink/garment color combinations, and merchandise presentation, while maintaining credible male-oriented and broadly wearable options. Review the collection's range; the ratio is not a rule that 65% of designs must look overtly feminine, a fixed SKU/color/model quota, or evidence that a particular font/color appeals to women. Individual execution judgments remain hypotheses.
+
+**Separate initial design-mix target: roughly 35% female-leaning / 50% gender-neutral / 15% male-leaning.** This is the Founder's subsequent three-way clarification, replacing the earlier directional-only instruction. The 65/35 customer hypothesis and 35/50/15 design target describe different things; neutral designs are not automatically allocated half to each customer group.
+
+Tag each distinct execution `female_leaning`, `gender_neutral` or `male_leaning`, with classification confidence and a brief visual rationale. These describe intended styling, not who may wear the shirt or measured customer preference. Judge the complete artwork and selected presentation; a color, script font, depicted object or unisex garment cut cannot determine the tag by itself. Borderline cases retain an explicit low-confidence label for review. Count an approved sibling execution separately, but never add slots for colors, sizes, garment variants, production derivatives or superseded versions.
+
+The [assortment registry](../creative/R012-Assortment-Registry.md) and its [machine-readable records](../creative/R012-Assortment-Registry.json) let Creative Director, Brand Manager and Strategy Advisor report actual counts and percentages. Identify the denominator: approved pool, selected initial assortment or live catalog. Candidates and unresolved version records remain separate. Use 35/50/15 as a rough collection-planning target, allowing sensible rounding in small assortments; at 20 executions it corresponds to 7 female-leaning, 10 neutral and 3 male-leaning. Preserve design quality and meaningful variety rather than relabeling designs or adding filler to hit percentages. This target does not set an ad-budget, model-casting or SKU/color ratio.
+
+For merchandise imagery, choose an intended wearer presentation consistent with the execution and the actual offered garment. Include female presentations deliberately across the assortment; when body contours or models are used, preserve honest garment proportions and print placement. Do not infer size-specific fit from a generic mockup. This planning direction authorizes no new garment purchase, catalog publication or ad activation.
+
+Revise the assumed mix using observed customer evidence. Distinguish impressions/exposure, clicks, purchases and, when known, purchaser versus intended wearer. An audience receiving more ad delivery may generate more clicks without having greater purchase propensity. Compare sufficiently supported engagement and conversion evidence in its exposure/offer context before changing the working mix; record the basis and date of any update.
 
 ---
 
@@ -476,3 +498,4 @@ Primary internal evidence:
 Targeted external positioning scan conducted 2026-08-12 included Etsy marketplace results for flea-market, junkin', antiquing, vintage-hunter, and related identity apparel; Antique Archaeology / “Picker Nation” customer-facing merchandise; Flea Style positioning and current brand evolution; and current enthusiast material around estate-sale / flea-market hunting and the increasingly loose practical boundary among antique, vintage, salvage, and collectible objects.
 
 Research stop rule is satisfied for the current positioning decision. No exhaustive competitor census is recommended before the first creative test.
+

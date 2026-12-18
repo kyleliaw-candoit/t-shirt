@@ -1,0 +1,20 @@
+{
+  "application": "MARKETPLACE-01-v2",
+  "date": "2026-12-17",
+  "tool": "image_gen.imagegen",
+  "model": "Tool-managed; model identifier not exposed",
+  "pre_generation_commit": "df9f0ca65719ef95f4782b01756427491fb3bda6",
+  "prompt_source": "Founder-feedback-and-redirection.md#generation-prompt",
+  "initial_asset": "assets/Marketplace-v2-initial.png",
+  "selected_asset": "assets/Marketplace-v2.png",
+  "selected_sha256": "18a534c3f3f0e474094b4f7de282809a73a4464b444b9ac43abddc32ff604772",
+  "new_generation_calls": 1,
+  "repair_calls": 1,
+  "deterministic_artwork_edits": 0,
+  "repair_prompt": "Edit this image into clean flat T-shirt lettering. Keep the exact wording, lowercase handwritten letter shapes, relative positions, line breaks and punctuation. The text must read: help. i'm on facebook marketplace again. The current image has a broad cream glow/bloom surrounding the letters; this is an error. REMOVE ALL GLOW, HALOS, BLUR, SHADOWS AND BACKGROUND COMPLETELY. Only the actual letter-shaped opaque ink strokes may remain. Every letter interior must be one uniform flat warm white #F8F2DE, with clean sharp edges. The clear spaces between letters, inside all letter counters, between the four text lines and around the composition must be fully transparent. No black or gray background, no luminous pixels, no shadow, no distress, no gradients, no translucency, no outer effects. This is solid screen-print-style ink, not a neon sign. Do not add anything or change the composition. Output an RGBA PNG on a genuinely transparent background with clean letter silhouettes.",
+  "layout_method": "Unchanged RGBA PNG embedded in SVG, rendered by Inkscape",
+  "alpha_interpretation": "See Revision-log.md. Normal garment composition is required; standalone preview is insufficient evidence of a print halo.",
+  "audience_prior_provenance": "Founder restated 65/35 after generation; applied to subsequent review and future direction, not claimed as original generation input.",
+  "approved": false,
+  "production_ready": false
+}

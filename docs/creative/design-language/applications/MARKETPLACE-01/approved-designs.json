@@ -1,0 +1,40 @@
+{
+  "approved_on": "2026-12-17",
+  "timezone": "America/Chicago",
+  "approval_source": "Explicit Founder approval in the Creative Director conversation: Marketplace design and four colors, Berry default; merge PR #183 and queue production",
+  "approval_record": "Approval-and-Merchandising.md",
+  "creative_pr": 183,
+  "production_issue": 184,
+  "designs": [
+    {
+      "design_id": "R012-MARKETPLACE-01-v2",
+      "status": "LOCKED — Founder-approved creative design; production pending",
+      "master": "assets/Marketplace-v2.png",
+      "sha256": "18a534c3f3f0e474094b4f7de282809a73a4464b444b9ac43abddc32ff604772",
+      "native_pixels": [1536, 1024],
+      "visible_bounds_alpha16": [59, 50, 1492, 1002],
+      "wording": "help. i'm on facebook marketplace again.",
+      "lines": ["help.", "i'm on facebook", "marketplace", "again."],
+      "garment": "Comfort Colors 1717",
+      "intended_method": "DTG front",
+      "colors": ["Berry", "Blue Jean", "Pepper", "Moss"],
+      "default_color": "Berry",
+      "style_tag": "female_leaning",
+      "classification_confidence": "low",
+      "visible_width_in": 9.5,
+      "visible_height_in": 6.3112,
+      "left_from_12x16_origin_in": 1.25,
+      "top_from_12x16_origin_in": 2,
+      "native_effective_ppi": 150.84,
+      "approved_color_board": "review/Marketplace-v2-selected-colors.png",
+      "approved_color_board_sha256": "694b8dabfe81845c54a4d1cc7c487771512e7b2391b4af574942f2304e08b300",
+      "default_review": "review/Marketplace-v2-default-color.png",
+      "default_review_sha256": "cac501399f23eb3c839ce8f188f11a4740372d600c464fb31b7306b84922c185",
+      "geometry_status": "Local simulation; photographed size and physical garment geometry not calibrated",
+      "production_master": null,
+      "printful_template_id": null,
+      "shopify_product_id": null,
+      "production_status": "Queued; optimization, exact-file provider checks and Shopify image preparation outstanding"
+    }
+  ]
+}

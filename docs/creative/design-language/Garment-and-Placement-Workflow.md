@@ -1,18 +1,24 @@
 # Garment, color and controlled placement workflow
 
-Owner: Creative Director · Agreed with Founder: October 21, 2026 (America/Chicago) · Status: six-step routine agreed; four-color trial palettes recorded; reusable garment geometry still needs calibration.
+Owner: Creative Director · Routine agreed: October 21, 2026; color policy superseded: December 17, 2026 (America/Chicago) · Status: full Printful color pool for Comfort Colors 1717; 2–4 offered colorways and one default image color; reusable garment geometry still needs calibration.
 
 ## Purpose and scope
 
 Turn a selected visual family and creative concept into a reproducible shirt design whose garment, colors, scale and placement are intentional. [CAR: WRONG round 02](applications/CAR-WRONG-02/README.md) showed that an image-generation prompt did not reliably control print footprint. [Round 03](applications/CAR-WRONG-03/README.md) established separate artwork and measured placement, but using Printful for every exploratory comparison made execution unnecessarily slow.
 
-This workflow implements the [Creative Director Methodology](../../company/Creative-Director-Methodology.md), [T-shirt Design Playbook](../../company/Creative-Director-Tshirt-Design-Playbook.md) and [Garment Selection Playbook](../../company/Garment-Selection-Playbook.md). Their audience, production, financial and sample responsibilities still apply. The routine is reusable; the two-blank preference and palettes below belong to the current R012 antique/vintage brand.
+This workflow implements the [Creative Director Methodology](../../company/Creative-Director-Methodology.md), [T-shirt Design Playbook](../../company/Creative-Director-Tshirt-Design-Playbook.md) and [Garment Selection Playbook](../../company/Garment-Selection-Playbook.md). Their audience, production, financial and sample responsibilities still apply. The routine is reusable; the two-blank preference and color policies below belong to the current R012 antique/vintage brand.
+
+## Current color policy — December 17, 2026
+
+**When designing for Comfort Colors 1717, consider every garment color currently available through Printful for the intended printing method and market.** The Founder explicitly overrides the earlier restriction to Pepper, Ivory, Blue Jean and Moss. Those four colors and their cached mockups are historical starting references, not an approved-color whitelist. No separate palette-expansion approval or four-/six-color exploration cap applies to 1717.
+
+Choose ink and garment together for concept/voice fit, intended audience, contrast, wearability and assortment variety. Render a small, purposeful shortlist; considering the full pool does not mean generating a mockup for every color. For each finished design, offer **2–4 strong colorways** and designate **one best color as the default for the main merchandising image and initial ad image**. Verify the chosen color/size/region/printing-method combinations and costs before sale. The full manufacturer range is not proof that Printful offers every combination.
 
 ## Agreed routine
 
 1. Choose the blank and develop transparent artwork.
 2. Compare two measured footprints using the reusable garment layout.
-3. Compare the four approved colors locally and select one or two.
+3. Shortlist suitable colors from the eligible pool, compare them locally, and select 2–4 viable sale colorways plus one default merchandising/ad color.
 4. Check comprehension, hierarchy, wearability and proportions across S/L/2XL.
 5. Verify the shortlisted execution in Printful.
 6. Save the review package.
@@ -43,16 +49,18 @@ For this brand, **Comfort Colors 1717 is the design-stage default**. Evaluate th
 
 Develop artwork in the context of the selected blank's approved colors: garment color contributes contrast, negative space, mood and palette balance. Keep a separate transparent-background master and editable typography where practical. Preserve color-specific ink versions explicitly. Use image generation for artwork and visual treatment; use measured layout for placement. Once artwork is suitable, resizing its garment footprint should not require regenerating it.
 
-Current trial palettes:
+Read the brand's current audience hypothesis when choosing garment silhouette, color and intended wearer presentation. For R012, use the [Founder-directed working audience mix](../../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026). The 1717 remains the design-stage default, subject to actual wearer/fit needs; the audience assumption does not establish which blank or color will sell.
 
-| Blank | Four approved trial colors | Availability evidence |
+Current color eligibility:
+
+| Blank | Eligible color pool | Scope and verification |
 |---|---|---|
-| Comfort Colors 1717 | Pepper, Ivory, Blue Jean, Moss | Selectable/rendered in Printful during round 03; not an audit of every size/region |
-| Gildan 64000 Softstyle | Charcoal, White, Navy, Sport Grey | Verify current Printful variants when this blank is used |
+| Comfort Colors 1717 | Full color range currently offered through Printful | Select a design-specific shortlist; verify intended method, sizes and market. Cached four-color boards do not limit eligibility. |
+| Gildan 64000 Softstyle | Existing baseline: Charcoal, White, Navy, Sport Grey | Verify current Printful variants when this alternative blank is used; the present full-pool override concerns 1717. |
 
 **October 25, 2026 — Founder-approved palette update:** Charcoal replaces Black for Gildan 64000. The Founder's hypothesis is that Charcoal may appeal both to customers who like black and to those who prefer dark grey, giving it wider appeal. This is a rationale for the choice, not validated comparative demand or a claim that those preferences necessarily overlap. Confirm the selected Printful color/size variants and assess artwork contrast before offering each colorway. Existing historical previews and sample records retain their original color facts.
 
-These are internal trial palettes. Each design puts forward **one or two** colorways. Expansion to as many as six trial colors requires a reason. If an intended color is unavailable, select the closest suitable available option, record the substitution and update the palette explicitly.
+For the initial Still a Find assortment, each design should normally offer **2–4 viable garment colors**, with **one best color designated as the default for the product's main merchandising image and initial ad image**. The default is a presentation choice, not the only purchasable color. Color/size variants do not add design slots to the assortment counts. If an intended color is unavailable, choose a suitable available alternative and record the substitution in that design's colorway record. New 1717 colors do not require changing a standing palette list.
 
 ## 2. Compare two measured footprints using the reusable garment layout
 
@@ -72,11 +80,15 @@ Inspect whether the collar has breathing room, the design sits comfortably on th
 
 The [focused nine-reference study](studies/Front-Placement-01/README.md) supports this check after Founder rejected round03's high placement. Its approximate image-space ratios are diagnostic references, not universal pass/fail thresholds or physical inches. The [round04 application](applications/CAR-WRONG-04/README.md) tests a one-inch downward shift in print-canvas coordinates. That value is application-specific. Physical neckline calibration remains open.
 
-## 3. Compare the four approved colors locally and select one or two
+## 3. Select 2–4 sale colorways and one default image color
 
-At the preferred footprint, compare all four approved colors using consistent local layouts or cached blank images. Preserve the same artwork and presentation so color differences can be judged clearly. If ink changes are needed, label and retain the resulting artwork/garment colorway.
+From the eligible pool, shortlist the colors that best suit this particular artwork and its intended role in the assortment. At the preferred footprint, compare that small set using consistent local layouts and suitable provider references or cached blank images. Do not limit the selection to whichever four blanks happen to be cached, and do not require rendering the entire available range. Preserve the same artwork and presentation when isolating garment-color differences. If ink changes are needed, label and retain the resulting artwork/garment colorway.
 
-Select the strongest one or two combinations. A second color should earn its place. Judge contrast, hierarchy, audience fit, mood and willingness to wear; recheck placement if a color changes the apparent visual weight substantially.
+This comparison tests the current ink master on those hosts. If the master was designed for pale cloth, weak contrast on dark cloth does not by itself eliminate a deliberately designed light-ink/dark-garment direction. Choose ink and garment together during art direction, especially when the recent assortment is repetitive. Compare viable complete colorways and label any ink changes; no requirement to render a new master for every host is introduced.
+
+Select **2–4** combinations that preserve the design's quality and provide worthwhile choices. Each must pass contrast, hierarchy, audience/voice fit and wearability checks; recheck placement if a color changes the apparent visual weight substantially. Do not include a poor pairing merely to reach the range. If fewer than two work with the current ink master, consider a deliberately designed alternate ink colorway or record the limitation.
+
+Designate exactly one **default garment color** for the product's main merchandising image and initial ad image. Choose the strongest complete shirt, considering its concept/voice fit, readability and contribution to the surrounding assortment. Record the other offered colors separately and provide accurate variant images so the customer sees the selected color. A later evidence-backed ad or hero-color test can change the default without removing viable sale options. This guideline does not require every ad image to use the default forever.
 
 Local color previews support shortlisting, not precise physical color matching. Use provider color references where available and label approximations. Routine exploratory color comparison does not require four separate Printful mockups.
 
@@ -118,7 +130,7 @@ Keep a concise, reproducible application record:
 |---|---|
 | Design identity | Concept/material IDs, visual family and artwork version |
 | Garment decision | Blank, reason for switching from 1717, reference size or explicit unknown, reusable setup version and calibration status |
-| Colors | Approved-palette version, four-color comparison, selected one or two provider color names and any substitutions |
+| Colors | Provider/color-pool check date and scope, design-specific shortlist/comparison, 2–4 proposed sale colors, one explicit default merchandising/ad color, supporting-color rationale, any ink changes/substitutions and per-variant provider status |
 | Artwork | Transparent master, colorway-specific ink changes and reproducible layout files |
 | Geometry | Visible width/height, units, print-area anchor, separately labeled collar clearance/landmark (measured or estimated), bottom edge and size-specific scaling |
 | Comparisons | Compact/medium board, selected footprint and reasons; S/L/2XL checks and evidence limits |
@@ -138,7 +150,11 @@ The round03 CAR: WRONG boards and assessment remain historical evidence. They us
 
 ## Decision provenance
 
-The Founder's October 21 agreements establish the garment defaults, four-color trial palettes, one or two proposed colorways, transparent artwork, measured placement, actual provider reference size when verified, and S/L/2XL checks. The subsequent efficiency discussion was explicitly approved as the six-step routine above, with the qualification that reusable garment geometry still needs calibration.
+**Historical — color limits superseded:** the October 21 agreement used the 1717 trial palette Pepper, Ivory, Blue Jean and Moss, and one or two proposed colorways. Those limits are no longer operative. Its other decisions—garment defaults, transparent artwork, measured placement, actual provider reference size when verified, and S/L/2XL checks—remain part of the routine. The subsequent efficiency discussion established the six-step process, with the qualification that reusable garment geometry still needs calibration.
+
+**December 17, 2026 — Founder clarification during Marketplace review:** offer 2–4 garment colors per design and select the best one as the default garment color for merchandising/ad images. This supersedes the earlier one-or-two-colorway selection wording. [Marketplace's three-color recommendation](applications/MARKETPLACE-01/README.md#colorway-plan--december-17-2026) applies the distinction; historical assessments remain unchanged.
+
+**December 17, 2026 — explicit full-pool override:** the Founder then instructed overriding documentation that limits 1717 design exploration to the four named colors. The current policy at the top of this document governs; it also removes the former six-trial-color expansion rule for 1717. Historical application boards, prompts and assessments show the choices made at their time and must not be treated as current palette restrictions. No approved artwork or product-specific color selection changes automatically.
 
 The simplification moves exploratory footprint/color comparison into reusable local layouts and reserves routine Printful work for the shortlist. It retains design judgment, exact artwork dimensions, size checks, provider verification and production/sample responsibilities.
 
@@ -157,3 +173,4 @@ At the approved visible footprint, calculate native source detail independently 
 After a footprint or font edit, recheck optical gaps and actual stroke weight at the new scale; retain the desired footprint while correcting thickness. See the [Playbook calibration](../../company/Creative-Director-Tshirt-Design-Playbook.md#october-23-calibration--footprint-spacing-and-type-weight).
 
 Complete digital preflight on the actual sample file before buying the sample. Apply the final file in Printful, confirm garment/color/size/technique and dimensions, and match the checkout to its exact filename/version or hash and provider file ID. Distinguish upload accepted, applied preview verified, ordered, physically passed and market tested. Record unresolved limits rather than treating one status as another. [Current order and version handoff](../R012-Creative-Session-Closeout-2026-10-24.md).
+

@@ -137,6 +137,16 @@ This is an assortment judgment, not a fixed percentage, a requirement for every 
 
 ## 7. Guardrails
 
+### Apply variety before and after execution
+
+At direction selection, inspect the actual recent approved and proposed shirts as a group. Note repeated garment tones, ink palettes, lettering character, composition, ink mass and energy. If a familiar treatment already dominates, consider a credible complementary direction before generation. At final creative review, show the candidate beside relevant neighbors at storefront/phone scale and state separately whether it is a good shirt and what it contributes to the assortment. A different font alone does not establish a different visual voice; a new color alone does not rescue a weak execution.
+
+Choose ink and garment together. A dark-ink master designed for pale cloth will often lose contrast on a dark shirt; that comparison cannot establish that pale cloth is intrinsically the best choice for the concept. Preserve designed colorways explicitly and assess their complete effect. This adds no compulsory variation count, font ban, color quota or mandate to rework locked approvals. The [Marketplace feedback and application](../creative/design-language/applications/MARKETPLACE-01/Founder-feedback-and-redirection.md) records the calibration.
+
+Use the current brand's audience hypothesis when judging the group, including the [R012 working audience mix](../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026). Preserve style variety within an audience; the hypothesis is a planning input, not measured taste or a numerical design score.
+
+For the initial Still a Find assortment, use the Founder's rough **35% female-leaning / 50% gender-neutral / 15% male-leaning design target**, separately from the **65% female / 35% male customer hypothesis**. The [brand brief](../brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026) governs these assumptions. Tag intended style appeal separately from unisex garment cut; preserve uncertainty and a short visual rationale. The [assortment registry](../creative/R012-Assortment-Registry.md) supplies counts by distinct current execution, separating approved pool, candidates and unresolved versions. Brand Manager should report the selected assortment's actual counts/percentages against the target. Do not inflate totals with size/color variants, relabel borderline designs to meet the target, or weaken quality to fill a category. Review typography, color and visual-voice variety independently of these three tags.
+
 ### One or two executions per creative concept
 
 Founder-approved working default, October 21, 2026: offer **one or two meaningfully different visual executions per creative concept**. This is a storefront assortment limit, not a requirement to generate or publish two versions of every idea. Each execution must clear the creative and production checks; do not add filler or retain an obvious defect merely to obtain data. The cap aims to keep choice useful and avoid clutter; its conversion effect is not yet measured.

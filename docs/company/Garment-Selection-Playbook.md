@@ -9,7 +9,7 @@ primary_users:
   - Finance Analyst
 status: Approved operating knowledge; garment choices remain product-specific
 version: 0.2
-last_updated: 2026-10-21
+last_updated: 2026-12-17
 reviewed_by: Founder
 ---
 
@@ -285,7 +285,9 @@ Gildan 64000 remains a plausible lower-risk comparator if the objective is a bro
 
 The Founder has now agreed to use **Comfort Colors 1717 as the design-stage default** for the current antique/vintage brand. If the proposed treatment meaningfully conflicts with its finish, silhouette, weight, available colors or intended wearer experience, use **Gildan 64000 Softstyle** and record the reason. This advances the earlier evaluation-only position for creative execution; it does not approve a production purchase or remove provider, economics and sample checks.
 
-Follow the [garment, color and controlled-placement workflow](../creative/design-language/Garment-and-Placement-Workflow.md). Each blank will have a small preselected palette of available provider colors. Designs use those palettes and finish with the strongest one or two colorways. Actual colors and the consistent reference size remain pending; no specific palette or size is approved here. Preserve those choices and their verification in product-specific records rather than turning this playbook into a live catalog.
+Follow the [garment, color and controlled-placement workflow](../creative/design-language/Garment-and-Placement-Workflow.md#current-color-policy--december-17-2026). **The Founder's December 17 override opens Comfort Colors 1717 design exploration to its full color range currently available through Printful.** The former Pepper/Ivory/Blue Jean/Moss palette and six-trial-color expansion limit are superseded for 1717. Select a small, purposeful shortlist for each concept, artwork, intended audience and assortment; choose ink with the garment instead of forcing one ink treatment onto every color. No separate palette expansion is needed to consider another available 1717 color.
+
+The initial Still a Find assortment still normally offers **2–4 viable garment colors per design**, with **one best color selected as the default for merchandising and initial ad images**. Offered variants and the default presentation color are separate decisions. Confirm current provider/color/size/region/printing-method availability and variant costs before sale; do not add a weak colorway merely to reach the range. Preserve design-specific choices and verification in product records rather than turning this playbook into a live catalog. Color/size variants do not count as additional creative designs. This change does not itself alter existing product selections or the separate Gildan 64000 baseline.
 
 ## 11. Knowledge update policy
 
@@ -305,3 +307,4 @@ Preserve:
 Sample coverage follows production risk, not whether a design originated in MVV. Non-MVV designs also need their own digital preflight; representative samples can test shared blank/print characteristics but cannot certify every unprinted illustration, thin font, footprint, garment color or size. Expand physical coverage when a material uncertainty warrants it, rather than imposing a fixed sample quota.
 
 Before payment, reconcile selected designs and exact file versions with the cart; check the account's current sample item limit, offer eligibility/expiry and final shipping/tax. Do not assume every split order receives the same discount. Record order reference, design/file IDs, garment/color/size/quantity, quoted versus paid evidence, and eventual physical findings. Keep delivery addresses and payment/authentication data outside the repo. Founder report of purchase can be recorded as such; do not label it independently receipt-verified.
+
