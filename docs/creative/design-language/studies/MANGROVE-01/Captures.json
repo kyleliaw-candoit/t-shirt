@@ -1,0 +1,90 @@
+{
+  "study": "MANGROVE-01",
+  "status": "Targeted repertoire supplement; separate from the 268-reference archive and 69 numbered teaching cases.",
+  "records": [
+    {
+      "id": "MG-01",
+      "directions": [
+        "VD-18"
+      ],
+      "composition": "Tall graphic panel: quiet garment-colored sky and an upright anchor above a rhythmic lower field; short footer type.",
+      "treatment": "Broad flat colors, heavy outlines, white beam triangles and repeated turquoise wave contours on blue-grey cloth.",
+      "voice": "Steady welcoming adventure: stable vertical/balanced beams tempered by active curved water.",
+      "quality": "Convincing shown back graphic; calm/activity hierarchy and active cloth are strengths. Dense footer and large panel limit front portability.",
+      "fit": "Scene or destination with short wording; poor fit for a multi-line verbal reversal.",
+      "direction": "Retain unequal detail density, one anchor and cloth inside the panel. Avoid a fully painted rectangle or equal detail everywhere.",
+      "placement": "Back main print; small chest mark. Front adaptation untested.",
+      "source": {
+        "title": "Lighthouse Tee",
+        "url": "https://mangrove.surf/products/lighthouse-tee",
+        "image": "../studies/MANGROVE-01/assets/lighthouse.jpg",
+        "merchant_best_seller_position": 3
+      },
+      "source_page": "../studies/MANGROVE-01/cases/MG-01.md",
+      "status": "Provisional study variant; observed source, no original application test."
+    },
+    {
+      "id": "MG-02",
+      "directions": [
+        "VD-19"
+      ],
+      "composition": "Unequal soft silhouettes below shaped type, with an outlined foreground motif crossing solid background forms.",
+      "treatment": "High-contrast monochrome; rounded irregular contours and compatible soft lettering; cloth-colored knockout.",
+      "voice": "Easygoing bold play: strong masses balanced by soft, informal curves.",
+      "quality": "Strong solid/negative depth and integrated shape vocabulary; brand name is structural, so deleting it is not an adaptation.",
+      "fit": "Related recognizable object group and short warm or mischievous copy; poor fit for exact mechanisms.",
+      "direction": "Protect silhouette, overlap and readable outline. Redraw negative/positive roles when garment color changes.",
+      "placement": "Back-led; shown worn crop limits exact placement judgment.",
+      "source": {
+        "title": "Palm Tee Black",
+        "url": "https://mangrove.surf/products/palm-tee-black",
+        "image": "../studies/MANGROVE-01/assets/palm.jpg",
+        "merchant_best_seller_position": 6
+      },
+      "source_page": "../studies/MANGROVE-01/cases/MG-02.md",
+      "status": "Provisional study variant; observed source, no original application test."
+    },
+    {
+      "id": "MG-03",
+      "directions": [
+        "VD-09"
+      ],
+      "composition": "Tonal mosaic of unequal rectangular cells: object aspect ratios preserved inside a balanced block with consistent cloth gutters.",
+      "treatment": "Brown-on-brown tile masses, pale simplified interior marks and softly irregular edges; one coherent vocabulary.",
+      "voice": "Quiet tactile collecting: orderly separation tempered by varied cells and handmade edges.",
+      "quality": "Convincing front design in flat and worn views; fine symbols and tonal contrast still need reproduction testing.",
+      "fit": "Related artifacts or discoveries with instantly readable category/identity; weak for a single staged punchline.",
+      "direction": "Vary cell proportions, retain consistent gutters and simplify all motifs consistently. Reject random icons or a tonal blur that loses identity.",
+      "placement": "Main front print; seller-specific boxy garment, not a verified 1717 equivalent.",
+      "source": {
+        "title": "Women's Boxy Icon Tee",
+        "url": "https://mangrove.surf/products/womens-boxy-icon-tee",
+        "image": "../studies/MANGROVE-01/assets/icon.jpg",
+        "merchant_best_seller_position": 19
+      },
+      "source_page": "../studies/MANGROVE-01/cases/MG-03.md",
+      "status": "Provisional study variant; observed source, no original application test."
+    },
+    {
+      "id": "MG-04",
+      "directions": [
+        "VD-03"
+      ],
+      "composition": "Curved title wraps an action vignette; diagonal board/wave crosses its envelope; light disc separates the head; local accent counters the title.",
+      "treatment": "Engraved-looking broken lines and dark cuts, broad title, light board and limited rust accent on sage cloth.",
+      "voice": "Mischievous historical adventure: antiquarian marks activated by movement; the subject/action supplies the absurdity.",
+      "quality": "Useful integrated action/type construction; dense figure detail compresses at smaller views. Front portability uncertain.",
+      "fit": "A clear comic physical action; poor fit for quiet appreciation, fine measurement or essential microdetail.",
+      "direction": "Pose/contact first, lettering fitted to silhouette, selective light separation and directional marks. Avoid universal grunge or a stiff badge.",
+      "placement": "Three-color back and small chest print according to seller; no front adaptation tested.",
+      "source": {
+        "title": "First Waves Tee",
+        "url": "https://mangrove.surf/products/first-waves-tee",
+        "image": "../studies/MANGROVE-01/assets/first-waves.jpg",
+        "merchant_best_seller_position": 2
+      },
+      "source_page": "../studies/MANGROVE-01/cases/MG-04.md",
+      "status": "Provisional study variant; observed source, no original application test."
+    }
+  ]
+}
