@@ -1,0 +1,94 @@
+{
+  "study": "HAPPY-CAT-01",
+  "status": "Four supplemental cases; excluded from archive and numbered teaching counts. Recommended order is not sales evidence.",
+  "records": [
+    {
+      "id": "HC-01",
+      "directions": [
+        "VD-03"
+      ],
+      "composition": "A broad vehicle anchors several characters under a curved title; the wheel baseline stabilizes an irregular upper silhouette.",
+      "treatment": "Clean thin dark contour, broad flat color shapes, repeated blue/orange accents and selective clothing patterns on pale blue cloth.",
+      "voice": "Sociable, affectionate exuberance: companions and jaunty curves supply warmth; a stable vehicle silhouette contains the energy.",
+      "quality": "Meets the visible craft bar in the shown front mockup. Strong grouping and repeated shapes; minor sign copy and small faces are secondary, not essential.",
+      "fit": "A shared outing or clearly depicted collecting action. Poor for a reflective solitary moment or many separate facts.",
+      "direction": "Anchor companions to one meaningful object; preserve overlap, recognizable silhouettes and quieter gaps. Avoid equal-detail character inventories.",
+      "placement": "Shown front mockup; exact print dimensions and physical fidelity unverified.",
+      "source": {
+        "title": "Cat Mom Scooter Club T-Shirt",
+        "url": "https://happy-cat-arthouse.printify.me/product/35999623",
+        "image": "../studies/HAPPY-CAT-01/assets/scooter.png",
+        "recommended_page_position": 3,
+        "merchant_best_seller_position": null
+      },
+      "source_page": "../studies/HAPPY-CAT-01/cases/HC-01.md",
+      "status": "Provisional teaching supplement; no original application or sales validation."
+    },
+    {
+      "id": "HC-02",
+      "directions": [
+        "VD-03"
+      ],
+      "composition": "Short setup over a wide canopy, fine converging cords and a smaller diagonal figure; a separated small payoff closes the vertical sequence.",
+      "treatment": "Flat saturated canopy panels, repeated decorative cat faces, thin contour and casual hand-lettered-looking copy, with open cloth around cords and legs.",
+      "voice": "Affectionate, gleeful overcommitment: an adventurous pose and excessive companionship temper the language of anxiety.",
+      "quality": "Useful sequencing relationship; needs refinement as a whole-shirt benchmark because canopy decoration can outrank the central human-cat relationship and small payoff.",
+      "fit": "An actual visual escalation with a brief verbal reversal. Poor for an abstract assertion that the scene merely decorates.",
+      "direction": "Use the supporting object shape to pace reading; preserve the actual relationship and small payoff at shirt scale before adding decorative repetition.",
+      "placement": "Shown front mockup; print scale and minimum readable copy unverified.",
+      "source": {
+        "title": "My Cat Has Separation Anxiety So Do I Funny Cat T-Shirt",
+        "url": "https://happy-cat-arthouse.printify.me/product/35629586",
+        "image": "../studies/HAPPY-CAT-01/assets/separation.png",
+        "recommended_page_position": 6,
+        "merchant_best_seller_position": null
+      },
+      "source_page": "../studies/HAPPY-CAT-01/cases/HC-02.md",
+      "status": "Provisional teaching supplement; no original application or sales validation."
+    },
+    {
+      "id": "HC-03",
+      "directions": [
+        "VD-11"
+      ],
+      "composition": "A cat face is built from broad, consistently separated maze-like paths; a tiny mouse occupies a quiet forehead opening.",
+      "treatment": "High-contrast monochrome geometry; concentric curves, deliberate path interruptions and filled eye details; cloth participates as the other half of the pattern.",
+      "voice": "Playfully cerebral and alert: disciplined paths establish order, while the small mouse adds a mischievous second reading.",
+      "quality": "Meets the visible graphic craft bar in the shown rear-view mockup. First-read silhouette and second-read surprise are distinct; maze solvability is not asserted.",
+      "fit": "Two meanings that can share structure naturally. Reject an arbitrary maze inside an unrelated object or a story requiring a caption to rescue it.",
+      "direction": "Secure the outer read first, construct its interior from the second idea, and reserve one quiet opening for the reveal. Check positive and negative forms separately.",
+      "placement": "Appears back-printed in the primary mockup; front suitability and product placement details not verified.",
+      "source": {
+        "title": "Maze-like cat face and Mouse Graphic T-Shirt",
+        "url": "https://happy-cat-arthouse.printify.me/product/34983536",
+        "image": "../studies/HAPPY-CAT-01/assets/maze-cat.png",
+        "recommended_page_position": 14,
+        "merchant_best_seller_position": null
+      },
+      "source_page": "../studies/HAPPY-CAT-01/cases/HC-03.md",
+      "status": "Provisional teaching supplement; no original application or sales validation."
+    },
+    {
+      "id": "HC-04",
+      "directions": [
+        "VD-21"
+      ],
+      "composition": "A seated figure and broad diagonal instrument form one compact open vignette; feet, tail and low support stabilize the action.",
+      "treatment": "Dark warm linework and hatching describe fur and form; the instrument body remains relatively pale and quiet, with no enclosing panel or headline.",
+      "voice": "Contented, intimate absorption: relaxed posture and closed eyes lead; selective antique-looking marks add tactile warmth rather than making the mood.",
+      "quality": "Meets the visible composition and voice bar. Detail remains a reproduction uncertainty; the flat mockup does not verify fine lines on fabric.",
+      "fit": "An immediately recognizable ritual or affectionate moment whose image can carry the meaning. Weak for copy-dependent reversals or identity that exists only in a long explanation.",
+      "direction": "Contrast descriptive texture with a broad quiet prop; make posture and contact legible without facial microdetail. Add no caption unless meaning needs it.",
+      "placement": "Shown front mockup; apparent cream garment and brown-black marks are visual observations, not verified Printful colors.",
+      "source": {
+        "title": "Cat Playing Guitar T-Shirt ",
+        "url": "https://happy-cat-arthouse.printify.me/product/28872096",
+        "image": "../studies/HAPPY-CAT-01/assets/guitar.png",
+        "recommended_page_position": 20,
+        "merchant_best_seller_position": null
+      },
+      "source_page": "../studies/HAPPY-CAT-01/cases/HC-04.md",
+      "status": "Provisional teaching supplement; no original application or sales validation."
+    }
+  ]
+}
