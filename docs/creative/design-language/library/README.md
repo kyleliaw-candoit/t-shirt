@@ -31,7 +31,7 @@ Conclude step 6 with the [calibrated whole-shirt quality standard](../Design-Qua
 
 ## Short-copy application — December 19, 2026
 
-[COPY-IMAGE-01](../applications/COPY-IMAGE-01/README.md) applies the Dadlore study to two existing shopper concepts. T-E moves the after-payment reveal into a PAID tag; C01 replaces its receipt with BOUGHT NOTHING. and a pictured lingering thought. The record preserves a semantic correction, initial assessments, shirt previews and the distinction between fewer words and clearer meaning. These are unapproved concept trials, with production work deferred; the imagery is not a provider-verified placement. No source counts, locked designs or methodology versions change.
+[COPY-IMAGE-01](../applications/COPY-IMAGE-01/README.md) applies the Dadlore study to two existing shopper concepts. The Founder approved T-E’s DO YOU DELIVER? + PAID replacement; [its production package](../applications/DELIVERY-PRODUCTION-02/README.md) now includes actual provider mockups. The Founder found BOUGHT NOTHING. unclear despite its successful visual language. The current morning-after candidate uses coffee, a remembered $10 lamp, explicit flea-market context and light lowercase handwriting; it communicates lingering attention but does not establish non-purchase. Preserved initial judgments and revisions teach why shorter copy and attractive graphics must still be checked for complete meaning. No source counts or methodology versions change.
 
 ## Ordinary application feedback — December 17, 2026
 

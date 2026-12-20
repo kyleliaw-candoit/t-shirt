@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "brand": "Still a Find",
   "opportunity": "R012",
   "owner": "Creative Director",
@@ -21,7 +21,7 @@
   "policy_source": "docs/brands/R012-Antiques-Treasure-Hunters-Brand-Hypothesis-Brief.md#working-audience-mix--founder-direction-december-17-2026",
   "coverage": {
     "approved_pool": "18 unambiguous current creative approvals: ten MVV slots with the B2 replacement, current H and T-E, N-A, N-D-A, N-D-B, CHILDHOOD A/B, and Marketplace v2. This is an approved design pool, not a live catalog or a finalized initial-store selection.",
-    "inspection_basis": "Artwork/review images and earlier approval records inspected against main 8a9486b736956085c49520929c10aa857163db58; Marketplace v2 artwork and four colorways explicitly approved by the Founder on December 17, 2026, with the exact-file handoff in PR #183.",
+    "inspection_basis": "Artwork/review images and earlier approval records inspected against main 8a9486b736956085c49520929c10aa857163db58; Marketplace v2 artwork and four colorways explicitly approved by the Founder on December 17, 2026, with the exact-file handoff in PR #183. December 19: Founder approved COPY-IMAGE-01 T1-v2 as the T-E replacement; its new artwork and provider mockups were inspected. Same concept slot and style tag; approved-pool counts do not increase. Morning-after T2 remains unapproved.",
     "version_reconciliation": "CAR is tagged separately and excluded from the approved-pool denominator. Later feedback calls the TASTE-60 tall version the preferred approved lead, while the lock registry still lists older Heritage/Playful files. Reconcile the exact current merchandising lock before counting CAR executions in the selected assortment; do not count all three.",
     "excluded_history": "Older H/T-E/B2 and production derivatives do not add slots. Historical B1/C1 locks are outside the ten-design executable MVV roster and are not silently reintroduced. Shelved S/N-F and unapproved studies are excluded.",
     "initial_store_selection": "Not finalized by this classification task; null selection values must not be interpreted as published or rejected products."
@@ -169,11 +169,12 @@
       "assortment_cohort": "approved_pool",
       "style_tag": "female_leaning",
       "classification_confidence": "low",
-      "classification_basis": "Open curving settee drawing and loose slanted lettering give the complete execution a gentle female lean; Pepper cloth itself is not the reason.",
-      "artwork_or_layout": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/TE-v2.png",
-      "review_image": "docs/creative/design-language/studies/TASTE-TARGETED-02/applications/TE-v2-shirt.png",
-      "approval_or_status_record": "docs/creative/design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md",
-      "initial_store_selection": null
+      "classification_basis": "Rounded cream lettering, curving carved sofa and restrained salmon/cream color relationships give the short execution a gentle decorative female lean. This is a provisional styling hypothesis, not inferred customer demographics.",
+      "artwork_or_layout": "docs/creative/design-language/applications/COPY-IMAGE-01/artwork/T1-v2.png",
+      "review_image": "docs/creative/design-language/applications/DELIVERY-PRODUCTION-02/merchandise/TE-short-blue-spruce-front-v1.jpg",
+      "approval_or_status_record": "docs/creative/design-language/applications/COPY-IMAGE-01/Founder-feedback.md",
+      "initial_store_selection": null,
+      "execution_version": "COPY-IMAGE-01 T1-v2"
     },
     {
       "design_id": "R012-TASTE02-B2",
