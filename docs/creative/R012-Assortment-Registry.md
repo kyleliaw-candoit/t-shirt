@@ -1,6 +1,6 @@
 # R012 — Assortment style registry
 
-Updated 2026-12-17 · Still a Find · Creative Director
+Updated 2026-12-19 · Still a Find · Creative Director
 
 **Design target: roughly 35% female-leaning / 50% gender-neutral / 15% male-leaning. Customer hypothesis: 65% female / 35% male.** These are separate planning inputs, not measured demand.
 
@@ -30,7 +30,7 @@ CAR is tagged separately and excluded from the approved-pool denominator. Later 
 
 Older H/T-E/B2 and production derivatives do not add slots. Historical B1/C1 locks are outside the ten-design executable MVV roster and are not silently reintroduced. Shelved S/N-F and unapproved studies are excluded.
 
-Artwork/review images and earlier approval records inspected against main 8a9486b736956085c49520929c10aa857163db58; Marketplace v2 artwork and four colorways explicitly approved by the Founder on December 17, 2026, with the exact-file handoff in PR #183.
+Artwork/review images and earlier approval records inspected against main 8a9486b736956085c49520929c10aa857163db58; Marketplace v2 artwork and four colorways explicitly approved by the Founder on December 17, 2026, with the exact-file handoff in PR #183. December 19: Founder approved COPY-IMAGE-01 T1-v2 as the T-E replacement; its new artwork and provider mockups were inspected. Same concept slot and style tag; approved-pool counts do not increase. Morning-after T2 remains unapproved.
 
 ## Approved pool
 
@@ -46,7 +46,7 @@ Artwork/review images and earlier approval records inspected against main 8a9486
 | R012-Type-Led-4 — Thrill of the find — script | Gender-neutral | moderate | Energetic sign-painter script with robust strokes and little ornament reads broadly; script is not automatically female-leaning. | [View](design-language/applications/MVV-PRINTFUL-04/review/whole-shirt-comparison.jpg) · [Art/layout](design-language/applications/MVV-PRINTFUL-01/assets/Type-Led-4-v1.png) · [Status](R012-Locked-Design-Registry.md) |
 | R012-C3B — Antique mall mood swings | Gender-neutral | moderate | Simple discount stickers, face icons and plain condensed heading support broad styling. | [View](design-language/applications/MVV-PRINTFUL-03/assets/C3B-above-shirt.jpg) · [Art/layout](design-language/applications/MVV-PRINTFUL-03/layouts/MVV3-C3B-above-12x16.png) · [Status](R012-Locked-Design-Registry.md) |
 | R012-TASTE02-H — I didn't need it | Gender-neutral | moderate | Strong serif text balances a fine-line lamp; neither the object nor the restrained antique treatment alone establishes a gender lean. | [View](design-language/studies/TASTE-TARGETED-02/applications/H-v2-shirt.png) · [Art/layout](design-language/studies/TASTE-TARGETED-02/applications/H-v2.png) · [Status](design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) |
-| R012-TASTE02-TE — Do you deliver? | Female-leaning | low | Open curving settee drawing and loose slanted lettering give the complete execution a gentle female lean; Pepper cloth itself is not the reason. | [View](design-language/studies/TASTE-TARGETED-02/applications/TE-v2-shirt.png) · [Art/layout](design-language/studies/TASTE-TARGETED-02/applications/TE-v2.png) · [Status](design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) |
+| R012-TASTE02-TE — Do you deliver? | Female-leaning | low | Rounded cream lettering, curving carved sofa and restrained salmon/cream color relationships give the short execution a gentle decorative female lean. This is a provisional styling hypothesis, not inferred customer demographics. | [View](design-language/applications/DELIVERY-PRODUCTION-02/merchandise/TE-short-blue-spruce-front-v1.jpg) · [Art/layout](design-language/applications/COPY-IMAGE-01/artwork/T1-v2.png) · [Status](design-language/applications/COPY-IMAGE-01/Founder-feedback.md) |
 | R012-TASTE02-B2 — No, really. Five minutes. | Gender-neutral | moderate | Roadside sign and sturdy conversational lettering form a broadly wearable vintage sign treatment. | [View](design-language/studies/TASTE-TARGETED-02/applications/B2-v1-shirt.png) · [Art/layout](design-language/studies/TASTE-TARGETED-02/applications/B2-v1.png) · [Status](design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) |
 | R012-N-A — Price: $2 — don't tell the seller | Gender-neutral | moderate | Framed valuation card, sturdy serifs and engraved bowl form a broad heritage treatment; the bowl subject does not determine gender. | [View](design-language/applications/NON-MVV-PLACEMENT-01/assets/N-A-comparison.jpg) · [Art/layout](design-language/applications/NEXT-03-2026-10-21/cue-revisions-04/assets/NA-sale2-v3.png) · [Status](R012-Locked-Design-Registry.md) |
 | R012-N-D-A — Saturday at Grandma's — open | Female-leaning | moderate | The approved lighter serif/script, flowing finale and open nostalgic illustration together give a gentle female lean. | [View](design-language/applications/NDA-TYPE-01/light-03/shirt-comparison.jpg) · [Art/layout](design-language/applications/NDA-TYPE-01/light-03/balanced-master.png) · [Status](R012-Locked-Design-Registry.md) |

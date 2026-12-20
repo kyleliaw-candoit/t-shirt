@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "source": "Authenticated Printful UI inspection and completed mockup download",
+  "template_id": 112357994,
+  "template_url": "https://www.printful.com/dashboard/product-templates/112357994",
+  "template_title": "TE SHORT v1 | Blue Spruce Berry True Navy | sample pending",
+  "product": "Unisex Garment-Dyed Heavyweight T-Shirt | Comfort Colors 1717",
+  "technique": "DTG",
+  "placement": "Front print",
+  "uploaded_file_id": 1151137596,
+  "uploaded_file_name": "TE-short-9p5in-front-12x16-v1.png",
+  "uploaded_file_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+  "uploaded_pixels": [
+    3600,
+    4800
+  ],
+  "provider_canvas_inches": [
+    12,
+    16
+  ],
+  "alignment": "Full print canvas centered horizontally and vertically in the editor; artwork offset is encoded inside that canvas",
+  "remaining_artwork_layers": 1,
+  "old_wordy_art_layer_removed": true,
+  "colors": [
+    {
+      "name": "Blue Spruce",
+      "hex": "#4c6151"
+    },
+    {
+      "name": "Berry",
+      "hex": "#8e5a7b"
+    },
+    {
+      "name": "True Navy",
+      "hex": "#1e2c4a"
+    }
+  ],
+  "observed_size_selection": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+  ],
+  "destination_context": "United States",
+  "save_confirmation": "Products saved!",
+  "mockup_export": {
+    "format": "JPG",
+    "sides": [
+      "Front"
+    ],
+    "styles": [
+      "Ghost",
+      "Flat",
+      "Women's",
+      "Zoomed in"
+    ],
+    "image_count": 12,
+    "source_archive_sha256": "755d90888f3a589bfe17db35b36267e4b4db33e8633fee89c65890d6ede539b6",
+    "image_bytes_modified": false
+  },
+  "superseded_template": {
+    "id": 112224268,
+    "title": "SUPERSEDED | TE wordy v2 | use TE SHORT 112357994",
+    "artwork_preserved": true
+  },
+  "physical_sample": false,
+  "size_specific_drape_verified": false,
+  "shopify_product_published": false,
+  "order_placed": false
+}

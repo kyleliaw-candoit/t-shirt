@@ -1,5 +1,7 @@
 # H, T-E and B2 — production derivatives and merchandising handoff
 
+> **December 19 supersession:** T-E only has been replaced by the Founder-approved short-copy execution. Use [DELIVERY-PRODUCTION-02](../DELIVERY-PRODUCTION-02/README.md) and Printful template `112357994` for future delivery-design merchandising. The T-E files, images and template below are historical. H and B2 retain their existing status.
+
 December 17, 2026 · [Issue #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175) · Approved creative masters remain unchanged
 
 **Digital preparation is complete for review and physical sampling.** Three separately versioned production derivatives have been compared with the approved artwork, applied in Printful and saved as product templates. Fifteen merchandise images are prepared. Physical print assessment and size-specific placement verification remain outstanding; no Shopify product was changed or published and no sample was purchased.

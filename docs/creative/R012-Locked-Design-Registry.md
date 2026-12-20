@@ -2,12 +2,22 @@
 title: R012 Locked Design Registry
 owner: Creative Director
 status: Working record — Founder-approved design locks
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 opportunity: R012 — Antiques Treasure Hunters
 brand: Still a Find
 ---
 
 # R012 — Locked Design Registry
+
+## T-E short-copy replacement — December 19, 2026
+
+**LOCKED — Founder-approved replacement.** DO YOU DELIVER? with the sofa's PAID tag replaces the wordy TASTE-TARGETED-02 TE-v2 execution and its MERCH-175-01 derivatives for future merchandising. Stable assortment ID `R012-TASTE02-TE` and concept `DELIVERY-AFTER-PAYING` remain one slot. Historical files and reviews are retained.
+
+Authoritative creative reference: [T1-v2.png](design-language/applications/COPY-IMAGE-01/artwork/T1-v2.png), SHA-256 `a158448c6e25a907fc886d9b2124031f91a7ab7539936ea01a79d82b93a5ecfb`; [Founder approval](design-language/applications/COPY-IMAGE-01/Founder-feedback.md). Preserve the curved cream type, salmon carved sofa and attached readable PAID tag; omit the old explanatory line.
+
+[DELIVERY-PRODUCTION-02](design-language/applications/DELIVERY-PRODUCTION-02/README.md) contains the separately prepared 9.5-inch derivative, actual Printful template `112357994`, and twelve unchanged provider merchandising images. Selected print SHA-256 `fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00`. Comfort Colors 1717 / DTG front; Creative Director color selection: **Blue Spruce default, Berry and True Navy alternatives**. The Founder approved the execution and authorized production; these color selections are not recorded as additional explicit Founder approvals.
+
+Digital preparation is complete; physical assessment, actual S/L/2XL placement and the Shopify product handoff remain open in [#175](https://github.com/kyleliaw-candoit/t-shirt/issues/175). Old provider template `112224268` is labeled superseded. H, B2 and other approvals are unchanged. The separate C01/T2 lingering-find concept is [shelved by Founder decision, December 19](design-language/applications/COPY-IMAGE-01/Shelving-decision.md); it was never an additional lock and has no further design or production work planned.
 
 ## Marketplace approval — December 17, 2026
 
@@ -32,14 +42,14 @@ The [assortment registry](R012-Assortment-Registry.md) and [JSON records](R012-A
 
 [Approval and production handoff](design-language/applications/CHILDHOOD-02/Approval-and-Merchandising.md) · [Exact-file approval manifest](design-language/applications/CHILDHOOD-02/approved-designs.json). Preserve `FOUND MY CHILDHOOD. / SECONDHAND.`, the FLEA MARKET tag, A's pixel pet and colorful compact treatment, and B's open drawing and exposed cloth. The approved artwork is authoritative. Save production derivatives separately. Left/top values in the handoff use the print origin, not the collar; the local simulations are not Printful or physical verification. A-v1/B-v1 and the older vendor-facing CHILDHOOD design are historical. Existing locks below are unchanged.
 
-## Current replacements — December 16, 2026
+## December 16 replacements — H/B2 current; T-E superseded December 19
 
-**LOCKED — Founder-approved creative designs. December 17: production derivatives and Shopify image package prepared; physical assessment and size-specific verification remain pending.** This current section supersedes the older H, T-E A/B and B2 directions below for future merchandising. Historical masters, derivatives, reviews and sample records remain intact.
+**H and B2 remain current; the T-E row below is historical and superseded by the December 19 short-copy lock above.** The Founder approved these three executions on December 16; December 17 production assets are retained as evidence. Physical assessment and size-specific verification remain pending. Historical masters, derivatives, reviews and sample records remain intact.
 
 | Concept | Current authoritative artwork | Exact SHA-256 | Review presentation |
 |---|---|---|---|
 | R012-TASTE02-H — I didn't need it | [H-v2.png](design-language/studies/TASTE-TARGETED-02/applications/H-v2.png) | `15c1d896cbce509cc4c4611a74bf3a33ab4d98af528b76a2673e34c047f1eeee` | Ivory, 9.5 × 8.0016 in |
-| R012-TASTE02-TE — Do you deliver? | [TE-v2.png](design-language/studies/TASTE-TARGETED-02/applications/TE-v2.png) | `620dc25da458c7fc04c018bd9e26ac81a2317a1c54fdea6a10a975fcb2ce364f` | Pepper, 9.5 × 9.2521 in |
+| R012-TASTE02-TE — Do you deliver? (**superseded December 19**) | [TE-v2.png](design-language/studies/TASTE-TARGETED-02/applications/TE-v2.png) | `620dc25da458c7fc04c018bd9e26ac81a2317a1c54fdea6a10a975fcb2ce364f` | Pepper, 9.5 × 9.2521 in |
 | R012-TASTE02-B2 — No, really. Five minutes. | [B2-v1.png](design-language/studies/TASTE-TARGETED-02/applications/B2-v1.png) | `0a91081973b2e223b08212a1736ec1d490f09f26033ad92d008fcbbafd6f6975` | Ivory, 9.5 × 8.2508 in |
 
 [Approval, preserved design relationships and merchandising handoff](design-language/studies/TASTE-TARGETED-02/Approval-and-Merchandising.md) · [Exact-file manifest](design-language/studies/TASTE-TARGETED-02/approved-designs.json) · [Merchandising work #175](https://github.com/kyleliaw-candoit/t-shirt/issues/175).

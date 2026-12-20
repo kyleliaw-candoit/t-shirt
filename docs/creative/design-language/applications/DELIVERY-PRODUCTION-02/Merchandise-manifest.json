@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "concept_id": "DELIVERY-AFTER-PAYING",
+  "assortment_design_id": "R012-TASTE02-TE",
+  "execution": "COPY-IMAGE-01 T1-v2 / TE-short-production-v1",
+  "status": "Digital image package prepared; no Shopify product published",
+  "default_color": "Blue Spruce",
+  "offered_colors": [
+    {
+      "name": "Blue Spruce",
+      "observed_provider_swatch_hex": "#4c6151"
+    },
+    {
+      "name": "Berry",
+      "observed_provider_swatch_hex": "#8e5a7b"
+    },
+    {
+      "name": "True Navy",
+      "observed_provider_swatch_hex": "#1e2c4a"
+    }
+  ],
+  "garment": "Comfort Colors 1717",
+  "technique": "DTG",
+  "placement": "front",
+  "provider_template_id": 112357994,
+  "provider_template_url": "https://www.printful.com/dashboard/product-templates/112357994",
+  "provider_file_id": 1151137596,
+  "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+  "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+  "source_archive_sha256": "755d90888f3a589bfe17db35b36267e4b4db33e8633fee89c65890d6ede539b6",
+  "shopify_product_id": null,
+  "shopify_variant_ids": [],
+  "images": [
+    {
+      "file": "merchandise/TE-short-blue-spruce-front-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-blue-spruce-front-6b2749e11a247.jpg",
+      "sha256": "f91eeafee811c25febe90e8058d97461b08bb3b1f404473cee630878b2214b92",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Blue Spruce",
+      "view": "front",
+      "suggested_gallery_position": 1,
+      "is_default": true,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Front product view of a Blue Spruce Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-blue-spruce-women-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-blue-spruce-front-6b2749e119db9.jpg",
+      "sha256": "bf20ab141e34615dd649d1b3ae880c444e84be82b7c2dd6e3e9065d5aea59437",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Blue Spruce",
+      "view": "women",
+      "suggested_gallery_position": 2,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Provider female-model front view of a Blue Spruce Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-blue-spruce-detail-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-blue-spruce-front-6b2749e11a697.jpg",
+      "sha256": "81e7af317edfe20723d209c2c49bb3227d8b8f9212d40b0238e1214f7f38d3ae",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Blue Spruce",
+      "view": "detail",
+      "suggested_gallery_position": 3,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Print detail of a Blue Spruce Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-berry-front-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-berry-front-6b2749e11a1a9.jpg",
+      "sha256": "2df392f6ac4bf3c6e50404f06d573ef7569335853807f05032b441ff6da36ed0",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Berry",
+      "view": "front",
+      "suggested_gallery_position": 4,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Front product view of a Berry Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-true-navy-front-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-true-navy-front-6b2749e11a283.jpg",
+      "sha256": "0d26e2692971a613275ea1875f4b235892cb753521ca132f53b8b4cbef951338",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "True Navy",
+      "view": "front",
+      "suggested_gallery_position": 5,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Front product view of a True Navy Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-blue-spruce-flat-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-blue-spruce-front-6b2749e11998f.jpg",
+      "sha256": "10868139bad805ad8bd1089f8dee2c94b861d56e066e8abf245d1a869b13d00e",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Blue Spruce",
+      "view": "flat",
+      "suggested_gallery_position": 6,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Flat front view of a Blue Spruce Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-berry-women-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-berry-front-6b2749e119d6b.jpg",
+      "sha256": "9913dbe5318d90900ba6493a67c5b7e143e6c160aae1d2b833e42c99b90feaa0",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Berry",
+      "view": "women",
+      "suggested_gallery_position": 7,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Provider female-model front view of a Berry Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-true-navy-women-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-true-navy-front-6b2749e119def.jpg",
+      "sha256": "129fcebed3916485dd5162048d55c5a044cbf9dfde1349be86647923db3e944b",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "True Navy",
+      "view": "women",
+      "suggested_gallery_position": 8,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Provider female-model front view of a True Navy Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-berry-detail-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-berry-front-6b2749e11a642.jpg",
+      "sha256": "5e331eaf08c0ce30ec45ecca1f3474a2f8b88f8d7089bc82bca00ac35dc43ecb",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Berry",
+      "view": "detail",
+      "suggested_gallery_position": 9,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Print detail of a Berry Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-true-navy-detail-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-true-navy-front-6b2749e11a6c5.jpg",
+      "sha256": "e7a0aea7eb9a380be27343d161a62f3e83c48ee8bade3db04edcaa16dd383315",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "True Navy",
+      "view": "detail",
+      "suggested_gallery_position": 10,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Print detail of a True Navy Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-berry-flat-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-berry-front-6b2749e119849.jpg",
+      "sha256": "f351f42d10bcc2720e964aa6e29cdae541ee243fa01a0d821a73df967cab82f5",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "Berry",
+      "view": "flat",
+      "suggested_gallery_position": 11,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Flat front view of a Berry Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    },
+    {
+      "file": "merchandise/TE-short-true-navy-flat-v1.jpg",
+      "source_filename": "unisex-garment-dyed-heavyweight-t-shirt-true-navy-front-6b2749e1199cb.jpg",
+      "sha256": "6fa08358816498790762ada3bbf86b293b2505eefd4530fcdf6b78ff65bf3913",
+      "pixels": [
+        2000,
+        2000
+      ],
+      "color": "True Navy",
+      "view": "flat",
+      "suggested_gallery_position": 12,
+      "is_default": false,
+      "source": "Unchanged Printful template mockup export",
+      "print_file": "production/TE-short-9p5in-front-12x16-v1.png",
+      "print_sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "template_id": 112357994,
+      "alt_text": "Flat front view of a True Navy Comfort Colors 1717 shirt with cream Do you deliver? lettering, a salmon antique sofa and PAID tag."
+    }
+  ],
+  "limits": [
+    "Provider mockups are simulations, not sample photographs.",
+    "Color, ink hand, wash result and actual size-specific drape are not physically verified.",
+    "Blue Spruce is the intended storefront hero even if Printful displays another variant first.",
+    "Stock and fulfillment must be rechecked at commerce handoff."
+  ]
+}

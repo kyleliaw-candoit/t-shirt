@@ -6,7 +6,7 @@ The completed library and calibrated whole-shirt standard were applied to two ex
 
 | Candidate | Current decision | Evidence |
 |---|---|---|
-| C01 — non-purchase receipt | v2 meets for creative review; moderate confidence. Production unprepared. | [Provider placement preview](review/C01-provider.png) · [first vs selected local shirts](Final-assessment.md) |
+| C01 — non-purchase receipt | Shelved by Founder, December 19, after the subsequent lingering-find trials. No further design or production work. | [Shelving decision](../COPY-IMAGE-01/Shelving-decision.md) · [Historical provider preview](review/C01-provider.png) · [retained assessment](Final-assessment.md) |
 | N-B — childhood rediscovery | HOLD: revise shopper-facing copy and objects for ages 35–45. Current artwork is historical review evidence, not an approved merchandise direction. | [Founder feedback and proposed direction](Founder-feedback.md) · [historical provider placement](review/NB-provider.png) |
 
 ![C01 v2, actual provider placement preview; not production-prepared](review/C01-provider.png)
@@ -30,6 +30,6 @@ Both shortlist files were placed in Printful for creative-scale review before th
 
 ## Current next actions
 
-The Founder subsequently authorized the revised **FOUND MY CHILDHOOD. / SECONDHAND.** copy and proposed 1990s-centered objects, with a visual/fashion-led design approach. [CHILDHOOD-02](../CHILDHOOD-02/README.md) now contains that creative revision. The old N-B artwork remains held and production remains paused; no new execution has merchandise approval. C01 remains available for ordinary creative review. S/N-F remains shelved and is unrelated to this N-B revision.
+The Founder subsequently authorized the revised **FOUND MY CHILDHOOD. / SECONDHAND.** copy and proposed 1990s-centered objects, with a visual/fashion-led design approach. [CHILDHOOD-02](../CHILDHOOD-02/README.md) now contains that creative revision. The old N-B artwork remains held and production remains paused; no new execution has merchandise approval. C01 and its subsequent lingering-find variations are [shelved by Founder decision](../COPY-IMAGE-01/Shelving-decision.md); no further work or automatic fallback to the receipt is planned. S/N-F remains shelved and is unrelated to this N-B revision.
 
 For reproduction, run the sibling `MERCH-175-01/build_reviews.py --applications-only` for local boards. `prepare_review_layouts.py` can reconstruct the two historical placement files using their retained profile snapshots; it is not permission to resume N-B production. The large resampled review canvases and browser UI screenshots are omitted from the repository package; exact uploaded hashes, original art, pixel hashes, placement parameters and actual provider images are retained. A later profile-only regeneration was reconciled to the original uploaded files: pixel arrays matched; profile creation timestamps differed. The retained profiles remove that source of byte variation.

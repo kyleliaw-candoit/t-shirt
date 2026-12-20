@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "status": "Build record; provider and physical judgments are recorded separately",
+  "source": "../COPY-IMAGE-01/artwork/T1-v2.png",
+  "source_sha256": "a158448c6e25a907fc886d9b2124031f91a7ab7539936ea01a79d82b93a5ecfb",
+  "source_pixels": [
+    1285,
+    1224
+  ],
+  "vector_visible_bounds": [
+    12,
+    21,
+    1271,
+    1217
+  ],
+  "cleanup": "Remove alpha <=32, restore opacity at >=224, interpolate edges; trace into an eight-color SVG",
+  "vtracer_version": "1.0.0",
+  "vector_sha256": "58cb73c4683ea0b32b9d980d9305d1e87f4b767d9b1478f47b642718dc659b22",
+  "native_ink_silhouette_iou": 0.977173,
+  "source_effective_ppi_at_9p5in": 132.53,
+  "layouts": {
+    "8.5": {
+      "svg": "production/TE-short-8p5in-front-12x16-v1.svg",
+      "png": "production/TE-short-8p5in-front-12x16-v1.png",
+      "sha256": "046458e80998fe3b20ccb1a7a8c3a7cf9e737b2b3e7f47cbd862695abe7fc50b",
+      "svg_sha256": "155d8b043c982e55a37bb432ae7d5e1fd65c178828bffbd78c29c7b2da0ed9ff",
+      "canvas_inches": [
+        12,
+        16
+      ],
+      "pixels": [
+        3600,
+        4800
+      ],
+      "visible_inches": [
+        8.5,
+        8.074662
+      ],
+      "left_from_print_origin_inches": 1.75,
+      "top_from_print_origin_inches": 2.0,
+      "visible_bounds_alpha16_px": [
+        526,
+        601,
+        3074,
+        3021
+      ],
+      "nominal_flat_width_ratios": {
+        "S": 0.4658,
+        "L": 0.3864,
+        "2XL": 0.3269
+      }
+    },
+    "9.5": {
+      "svg": "production/TE-short-9p5in-front-12x16-v1.svg",
+      "png": "production/TE-short-9p5in-front-12x16-v1.png",
+      "sha256": "fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00",
+      "svg_sha256": "ec7198dc69ac8c5df6a6500c9c3d4462d713e4d602b06fe88dedefeee6f4f16a",
+      "canvas_inches": [
+        12,
+        16
+      ],
+      "pixels": [
+        3600,
+        4800
+      ],
+      "visible_inches": [
+        9.5,
+        9.024623
+      ],
+      "left_from_print_origin_inches": 1.25,
+      "top_from_print_origin_inches": 2.0,
+      "visible_bounds_alpha16_px": [
+        376,
+        601,
+        3224,
+        3306
+      ],
+      "nominal_flat_width_ratios": {
+        "S": 0.5205,
+        "L": 0.4318,
+        "2XL": 0.3654
+      }
+    }
+  },
+  "limits": [
+    "No recovery of unknown source detail.",
+    "No physical print, neckline or size-specific drape verification.",
+    "Nominal width ratios are size-chart calculations, not photos of those sizes."
+  ]
+}

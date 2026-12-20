@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "status": "T2 revisions for Founder review; no approval implied",
+  "tool": "image_gen",
+  "calls": [
+    {
+      "id": "T2-v3",
+      "file": "artwork/T2-v3.png",
+      "prompt": "Revise the supplied artwork into a new, original T-shirt illustration that keeps its accomplished editorial drawing language and navy/cream/terracotta palette, but communicates regret after leaving an antique find unbought MUCH more clearly. Transparent background outside the intentionally filled illustrated shapes. No shirt or mockup in this output.\nExact caption, set on two well-spaced lines beneath the vignette: \"SHOULD’VE\" / \"BOUGHT IT.\" Use confident upright hand-lettered navy capitals in the same warm human style as the source, not a stock retro serif or cursive. The only other text is \"$20\" on a tag attached to the lamp.\nReplace the WALKING shopper with the same recognizable adult woman, now at home in bed at night: one compact relaxed half-body pose, head resting sideways on a cream pillow, one bent arm beside her cheek, dark bobbed hair, simple unbranded sleep shirt, a plain navy blanket from chest down. Her eyes are visibly OPEN and looking toward her thought bubble with an understated rueful expression. She is thinking, not crying, not sleeping. Use anatomically believable hands and shoulder; no duplicate limbs. The bed is suggested with just pillow and blanket contours, not a room illustration, no headboard, no furniture clutter, no clock. A tiny simple crescent above-left may signal night without making this a cute star pattern.\nAbove-right of the pillow, a generous cream-filled thought bubble connected to HER HEAD by TWO small navy-outlined dots contains the same strongly vintage floral ceramic lamp, scalloped pleated shade and ornate base, with the large clear $20 tag. The lamp must be recognizably a tagged antique-shop/flea-market find, not a bedside lamp physically installed beside her. Keep the thought bubble separate from the bedding silhouette.\nArrange the low horizontal pillow-and-blanket form below-left and the lamp thought bubble above-right in an intentional balanced diagonal, with the two-line caption fitting naturally beneath. Much less tall than the walking figure. The lamp is the specific object she passed up; at home, she is still thinking about it. Do not put the lamp physically on a bedside table. No shopping bags, no SOLD wording, no extra explanation.\nRetain the experienced-illustrator quality: restrained but assured navy contour, selective large navy masses, cream negative shapes, one floral motif and tiny terracotta price/tag accent. Designed to print on pale muted Chambray-blue cloth. Keep overall composition approximately square, ample open cloth around it, large readable words, clean edges, no sticker border, no gradient haze, no fine etching. Affectionate, mature, rueful humor that a 35–45-year-old vintage shopper could wear. This is a new conceptual delivery using the previous visual language, not merely changing the old caption.",
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-8ff93544-5abc-4fd1-8d9c-341466eb3b36.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "references": [
+        "artwork/T2-v2.png"
+      ],
+      "sha256": "ee8cdcfcde1331fc01fa4ba678b6c7d273ace367149188e6bbcd362a82102b1d",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "T2-v4-morning",
+      "file": "artwork/T2-v4-morning.png",
+      "prompt": "Revise the supplied illustration in the same sophisticated hand-drawn editorial language. New scene: a vintage shopper the morning AFTER a flea market trip, holding morning coffee but mentally preoccupied with a particular inexpensive antique lamp. Retain the familiar adult woman with dark chin-length hair, confident navy contours, warm cream forms, small terracotta accents and one large connected thought bubble. No shirt or mockup; transparent external background.\nReplace the bed, pillow, blanket and moon completely. Draw a relaxed adult woman seated at a very small implied breakfast surface, three-quarter waist-up view, wearing a simple loose short-sleeve top with rolled sleeve. One elbow rests naturally on the surface, her cheek rests on that hand; her other hand holds a simple steaming coffee mug near the surface. Both hands anatomically credible, no extra limbs. Her eyes look wistfully toward her thought bubble, a tiny knowing almost-smile. She is distracted rather than distraught or glamorous. The breakfast surface is only a short gently irregular navy line beneath the mug and elbow, not a large table or scene border. No kitchen appliances, no clock, no decorative objects.\nA large warm cream thought bubble above-right is connected to her HEAD by two small outlined dots. Inside it retain the distinctive OLD floral ceramic table lamp with scalloped pleated shade and ornate base, drawn in restrained navy with one terracotta flower. The tag clearly reads \"$10\", bold terracotta, no other tag words. It is an antique find she remembers, not a real lamp sitting in her home. This lamp occupies more of the upper composition than her mug, making mental preoccupation visually evident.\nExact main caption UNDER the entire vignette: line 1 \"MORNING AFTER\"; line 2 \"THE FLEA MARKET.\" Five words total. Use original upright navy hand lettering with the mature, easy confidence of the source, optical spacing, and enough line separation. Do not use SHOULD'VE BOUGHT IT or BOUGHT NOTHING anywhere. The caption supplies the time jump and specific market setting; the illustration provides the object still on her mind. Do not add an explanatory third line.\nKeep composition compact, approximately square. Head/shoulders and warm mug below-left balance the larger lamp thought bubble above-right, with connected negative space. Cream/navy masses should be lighter and airier than the previous blanket scene. This is for pale muted Chambray-blue fabric; retain crisp dark outlines and mature fashion illustration quality. A clear, affectionate observation of a vintage shopper, not a children's cartoon or a poster. Transparent outside intentional illustration shapes, no distressed dust or haze.",
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-69ff0642-39dd-49bb-85e1-c30b8d734478.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "references": [
+        "artwork/T2-v3.png"
+      ],
+      "sha256": "c72814dc6efa6e4012f660bcc6cbd429ec1ecc2bb97e5a36c8b39eefc4c30408",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "T2-v4-morning-shirt",
+      "file": "review/T2-v4-morning-shirt.png",
+      "prompt": "Create a clean photorealistic flat-lay T-shirt concept-review image. Use the first reference as the exact printed artwork, and the second reference only for the pale muted Chambray-blue heavyweight relaxed crewneck garment and neutral white-studio presentation. Replace the old walking shopper graphic completely with the new coffee-shopper thought-bubble illustration. Preserve the exact new copy \"MORNING AFTER / THE FLEA MARKET.\", the \"$10\" lamp tag, the navy/cream/terracotta colors, the woman's mug and thoughtful expression, and both thought-connector dots. Do not add any wording or change the composition.\nShow the whole shirt, sleeves naturally spread, collar and hem visible, soft natural shadow, no model, no hanger or surrounding props. Center the print on the upper torso with generous collar breathing room, around 9.5-inch visible-width intent on a medium-large relaxed shirt, bottom safely above the belly. The artwork occupies roughly 44 percent of the laid-flat torso width, not a giant full-body poster. Shirt texture subtly interacts with ink; no sticker rectangle, glossy decal, bevel or white halo around the external artwork. This is an illustrative review mockup, not a technical size or provider-color verification.",
+      "transparent_background": false,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-bc97e3a1-e09d-4c81-bfa9-6fa863604183.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "references": [
+        "artwork/T2-v4-morning.png",
+        "review/T2-shirt.png"
+      ],
+      "sha256": "a5c8460204236361caeca77135c14a155aad2ba57e317c076f0b55eca5d42ae9",
+      "pixels": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "id": "T2-v5-elegant",
+      "file": "artwork/T2-v5-elegant.png",
+      "prompt": "Refine the supplied morning-coffee illustration into a simpler, more elegant original T-shirt graphic. Retain the same woman, coffee gesture, antique lamp in a thought bubble with $10 tag, and the gentle female-leaning editorial voice. Do not change the conceptual scene.\nMOST IMPORTANT TYPOGRAPHY: replace the heavy uppercase caption with exactly two lines of relaxed, natural LOWERCASE handwriting:\n\"morning after\"\n\"the flea market.\"\nUse the easy handwritten character of an experienced illustrator's small caption: medium-light confident strokes, slight irregular human rhythm, unconnected or only lightly connected letters, generous spacing, and clean readability. Not calligraphic wedding script, not brush lettering, not a mechanical sans font, not all capitals, not chunky rounded cartoon letters. The second line may be slightly longer; make the lettering quietly integrated beneath the image rather than shouting as a headline.\nSIMPLIFY THE DRAWING: let the pale garment become most of the interior shapes. Remove the big cream fill from the thought bubble and from the blouse. Use one thin but confident navy irregular outline for the thought bubble, with the same TWO connected thought dots so the lamp clearly remains a remembered object. No cloud scallops repeated around the entire border; use one restrained soft organic oval with just a few gentle bends. Keep the lamp substantial and recognizable: old scalloped shade, small floral ceramic base, short feet; reduce the shade folds and base embellishment by about half. Keep one small terracotta flower and the readable \"$10\" on the tag, all other marks navy. No cream-filled oval or sticker effect.\nMake the woman's face and clothing more economical and assured: retain her dark hair mass and arm/hand relationship, but fewer hair strands, shirt wrinkles and face marks. The blouse is predominantly transparent garment space, with just neckline/sleeve contours. Keep a light warm-cream skin fill on face and hands only if needed for legibility; avoid large cream masses elsewhere. The mug is a simple navy contour with one small terracotta steam gesture; the short tabletop stroke is light and minimal.\nPreserve mature proportions and believable hands. She should look gently distracted and knowing, not tired, sad or cartoon-cute. Keep total composition airy and balanced, approximately square, figure below-left and remembered lamp above-right. This will sit on pale muted Chambray-blue fabric. External background and open unprinted regions MUST be truly transparent, no extra background or texture. Clean navy contours of usable print weight, not hairlines. No extra words, no borders, no new props. This is a refinement in economy, not a new style or a new joke.",
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-93df2d72-1709-49e3-8612-9a8752b24327.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "references": [
+        "artwork/T2-v4-morning.png"
+      ],
+      "sha256": "e84028b3806f1c38f3309122c7c12340984e104a17d57461e815df27ecc8023e",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "T2-v5-elegant-shirt",
+      "file": "review/T2-v5-elegant-shirt.png",
+      "prompt": "Update the pale Chambray-blue T-shirt in the SECOND reference by replacing its printed design with the exact refined artwork in the FIRST reference. Preserve the whole-shirt flat-lay presentation, garment color, fabric texture, white backdrop and similar compact upper-chest placement. The new print uses airy navy linework with transparent interiors in the blouse, lamp and thought bubble, cream skin on the face and arms, and small terracotta accents. Let the blue fabric show through ALL of those intentionally open regions; do not fill the thought bubble or blouse with cream. Preserve the thin organic thought outline and both small connector dots. Preserve \"$10\" on the old floral lamp's tag.\nThe exact main copy must be LOWERCASE relaxed handwriting, two lines: \"morning after\" / \"the flea market.\". Match the supplied light, human handwriting rather than heavy capitals or a bold font. Keep sufficient navy ink contrast for readability at shirt scale; do not make the letters microscopic. Artwork about 44 percent of laid-flat torso width, comfortable gap below the collar, centered on the upper torso, whole shirt visible. No extra elements, no sticker border, no added background rectangle or halo. This is an illustrative concept-review mockup; retain the refined print's elegance and economy.",
+      "transparent_background": false,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-47b882d3-af3c-4a76-8715-eea5bd67042d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "references": [
+        "artwork/T2-v5-elegant.png",
+        "review/T2-v4-morning-shirt.png"
+      ],
+      "sha256": "d790a86cb263dcff937513df195c52140e1e3a7d443dcc11210dcab03192431f",
+      "pixels": [
+        1122,
+        1402
+      ]
+    }
+  ],
+  "limits": [
+    "The image-generated shirt previews interpret supplied artwork; placement, fabric color and print quality are not provider or physical verification.",
+    "The morning-after direction conveys continued attention after a flea market; it does not explicitly establish non-purchase."
+  ]
+}
