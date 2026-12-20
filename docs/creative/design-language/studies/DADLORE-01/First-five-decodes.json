@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "reviewer": "Creative Director",
+  "status": "Initial source interpretations before sixth decode and grouping",
+  "records": [
+    {
+      "id": "DL-01",
+      "source": "looked-smaller",
+      "observed": "Two-word caption below a decorated tree whose tip bends into a drawn ceiling. A smaller armchair establishes scale. Flat dark greens, rust accents, angular cuts and a stout serif caption on a yellow garment.",
+      "interpretation": "The mild retrospective admission invites the viewer to reconstruct an overconfident purchase from its visible consequence. Two words work because the ceiling contact supplies the missing problem.",
+      "alternative": "General holiday decoration or a seasonal misjudgment; not uniquely a father experience. No claim about an actual buyer story.",
+      "confidence": "High for copy/image relationship; audience recurrence and commercial cause unverified.",
+      "quality": "Meets visible craft bar: necessary room lines double as frame; chair balances tree and calibrates size; gentle distress and sturdy caption agree.",
+      "copying_boundary": "Study scale/contact/understatement; do not reuse the bent Christmas tree scene or its exact caption."
+    },
+    {
+      "id": "DL-02",
+      "source": "please-hold",
+      "observed": "Small one-color contour figure viewed from behind/three-quarter rear, arms loaded with draped garments and hanging containers; short informal caption below. Broad empty cloth on green garment.",
+      "interpretation": "A routine polite request becomes an accumulated family job. Holding means both waiting and physically carrying, but recognition of the everyday carrier role is sufficient without catching both readings.",
+      "alternative": "A shopper carrying personal belongings; the garment alone does not prove the items belong to children. Seller describes Dad becoming the family coat rack.",
+      "confidence": "High for literal carrying and accumulated load; medium for unaided father specificity.",
+      "quality": "Meets as restrained contour vignette, with a legibility limit: the carrying silhouette must survive fine lines and small footprint.",
+      "copying_boundary": "Do not reproduce the figure, its prop arrangement, the pose/caption combination or merely swap those props for antique objects."
+    },
+    {
+      "id": "DL-03",
+      "source": "nothing-to-prove",
+      "observed": "NOTHING in large upright capitals above smaller italic to prove; left alignment, near-joined line rhythm, short rust underline under the lower left. Dark green-black type on yellow cloth.",
+      "interpretation": "Self-possessed attitude carried by phrase cadence and upright/italic contrast. A confident assertion followed by a softer spoken continuation.",
+      "alternative": "Broad life attitude rather than dad-specific insider humor. No necessary comic reveal.",
+      "confidence": "High for typography; no deep joke or dad-specific prevalence claimed.",
+      "quality": "Meets visible craft bar: controlled family resemblance, meaningful case/slant contrast, economical accent and open torso.",
+      "copying_boundary": "Retain the role contrast, not the same wording/font/color/underline combination. Actual font identity unverified."
+    },
+    {
+      "id": "DL-04",
+      "source": "grace-period",
+      "observed": "Large uppercase GRACE followed by a dot isolated on a rust vertical block; smaller PERIOD. below, with a thin rule extending right. Tall high-contrast serif forms on yellow cloth.",
+      "interpretation": "The familiar compound can be resegmented into a declaration of grace with finality. Punctuation is visible semantic evidence; the secondary line reads as an emphatic stop.",
+      "alternative": "The phrase may retain a literal interval meaning or religious reading. The shirt does not establish a specific doctrine or uniformly humorous response.",
+      "confidence": "High for visible punctuation/cadence; medium for the exact audience interpretation.",
+      "quality": "Meets: the accent singles out the meaning-changing mark; secondary line/rule balances the short lower phrase rather than adding a token illustration.",
+      "copying_boundary": "Do not reuse this phrase and distinctive dot-block layout together; require a different naturally recoverable linguistic turn."
+    },
+    {
+      "id": "DL-05",
+      "source": "father-knows-best",
+      "observed": "Three large stacked words in narrow high-contrast cream serif capitals on dark navy; closely fitted lines, similar upper widths, shorter bottom word with a large terminal dot.",
+      "interpretation": "A familiar paternal assertion is delivered as an oversized authoritative declaration. It can be worn sincerely or with affectionate swagger; the typography makes the attitude conspicuous.",
+      "alternative": "No explicit visual contradiction establishes irony. Religious or old-television interpretations are not demonstrated by the image; no franchise-specific cue observed.",
+      "confidence": "High for graphic structure; ironic intention uncertain.",
+      "quality": "Meets a deliberate large-type direction: disciplined silhouette, narrow letter proportions and open counters support the scale. A source mockup does not certify size-specific Printful fit.",
+      "copying_boundary": "Do not imitate the exact phrase/lettering arrangement; adapt phrase rhythm and silhouette to original wording."
+    }
+  ]
+}

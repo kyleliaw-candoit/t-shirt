@@ -81,6 +81,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Teaching links.** [TC-040](../studies/TASTE-60-01/cases/TC-040.md), [TC-064](../studies/TASTE-TARGETED-02/cases/TC-064.md)
 
 
+**Supplemental variant.** [DL-02: quiet behavioral vignette](../studies/DADLORE-01/cases/DL-02.md) makes posture and accumulated load tell an everyday story with a conversational caption. It extends the job beyond appreciation; fine lines need readable host contrast. [Color comparison](../studies/DADLORE-01/Color-judgment.md#dl-02).
+
 <a id="vd-03"></a>
 ## VD-03 — Action held between short copy groups
 
@@ -162,6 +164,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-007](../studies/TASTE-60-01/cases/TC-007.md), [TC-033](../studies/TASTE-60-01/cases/TC-033.md)
 
+
+**Supplemental variant.** [DL-01: a physical limit becomes the frame](../studies/DADLORE-01/cases/DL-01.md) makes ceiling contact explain the mishap. The perimeter participates in the narrative instead of merely containing ornament; preserve the consequence, not the source room/tree.
 
 <a id="vd-06"></a>
 ## VD-06 — Dark ornamental portrait with controlled irregularity
@@ -375,6 +379,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Teaching links.** [TC-031](../studies/TASTE-60-01/cases/TC-031.md), [TC-032](../studies/TASTE-60-01/cases/TC-032.md), [TC-062](../studies/TASTE-TARGETED-02/cases/TC-062.md)
 
 
+**Supplemental comparisons.** [DL-05: large editorial declaration](../studies/DADLORE-01/cases/DL-05.md) and [DL-06: widening reply block](../studies/DADLORE-01/cases/DL-06.md) retain word-responsive fitting but use sharper serif voices than the warm anchor. These are contrasting voices/footprints, not automatic warm-lettering members. [Color and scale relationships](../studies/DADLORE-01/Color-judgment.md#dl-05).
+
 <a id="vd-14"></a>
 ## VD-14 — Editorial assertion with a quieter consequence
 
@@ -400,6 +406,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-060](../studies/TASTE-60-01/cases/TC-060.md), [TC-062](../studies/TASTE-TARGETED-02/cases/TC-062.md), [TC-043](../studies/TASTE-60-01/cases/TC-043.md)
 
+
+**Supplemental variants.** [DL-03: upright assertion/italic continuation](../studies/DADLORE-01/cases/DL-03.md) performs sentence cadence. [DL-04: punctuation carries the turn](../studies/DADLORE-01/cases/DL-04.md) gives an accent a semantic job; preserve its hinge, not a decorative color block. [Color comparison](../studies/DADLORE-01/Color-judgment.md#dl-04).
 
 <a id="vd-15"></a>
 ## VD-15 — Personal note versus brisk sign script
@@ -665,4 +673,3 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Comparisons and counterexamples.** [DLS-CS-006](sources/CS.md#dls-cs-006), [DLS-RB-024](sources/RB.md#dls-rb-024)
 
 **Teaching links.** [TC-037](../studies/TASTE-60-01/cases/TC-037.md), [TC-039](../studies/TASTE-60-01/cases/TC-039.md), [TC-048](../studies/TASTE-60-01/cases/TC-048.md)
-

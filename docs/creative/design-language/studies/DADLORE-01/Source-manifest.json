@@ -1,0 +1,971 @@
+{
+  "study": "DADLORE-01",
+  "retrieved_date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "source": "Official Dad Lore Club storefront HTML, embedded product cards and public product JSON.",
+  "commercial_limit": "Best selling selected in merchant collection HTML. Order is unaudited, not unit sales or color-specific demand.",
+  "collection_sort_evidence": "<option value=\"best-selling\" selected>Best selling</option>",
+  "source_pages": [
+    {
+      "url": "https://dadloreclub.com/collections/the-club-collection?sort_by=best-selling&page=1",
+      "bytes": 1040292,
+      "sha256": "21cbbc09c6bfe5e73159ccf89903f435195141ac28e287dd56b77fc1147bc6c6",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/collections/the-club-collection?sort_by=best-selling&page=2",
+      "bytes": 1116342,
+      "sha256": "16517e9772c67d86bbdb179626203f3efebb6a47ad82a388e63aedd8f5b2202b",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/looked-smaller",
+      "bytes": 367585,
+      "sha256": "535f66b90976e4436efb5d48542c28e04a58be3170bd95eab203901d8b484747",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/please-hold",
+      "bytes": 372989,
+      "sha256": "8ae662faea39457ca5584ba1c2e01426bc3238e14909e420ba7938e4da322ee3",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/nothing-to-prove",
+      "bytes": 357697,
+      "sha256": "c0f12699df288b6f6c99759142a3dafe690e7c5ac9518728fea49e62513c2803",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/grace-period",
+      "bytes": 356386,
+      "sha256": "0e3527884b2124994ce745fd1db9cc88bfa30589eb1896ab654c0edda70a75ab",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/father-knows-best",
+      "bytes": 432813,
+      "sha256": "26f3036ef991f4ea8d69b18ae28a0675623fd0fd84c149aaf133d348dd4b8bec",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/ask-your-mother",
+      "bytes": 372558,
+      "sha256": "70dbe3abad5bab22c6e1a88e028fab381f9d6ebf9b917bd79ef66fea3e757ba7",
+      "retention": "Page hash and selected factual fields; full storefront HTML not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/father-knows-best.js",
+      "bytes": 74307,
+      "sha256": "4cf394e1cbd33a95f3aa880dc3ed36c9e0384fe3f5de38baaa3d396916ba6cea",
+      "retention": "Hash and factual color-to-image mappings retained; full product JSON not included."
+    },
+    {
+      "url": "https://dadloreclub.com/products/ask-your-mother.js",
+      "bytes": 47374,
+      "sha256": "254dcc49f59e737d65dce1398391b155a83cafcebd5b409966c2313ab6a9f7ac",
+      "retention": "Hash and factual color-to-image mappings retained; full product JSON not included."
+    }
+  ],
+  "selection": [
+    {
+      "title": "Blessed and Highly Flavored",
+      "handle": "blessed-and-highly-flavored",
+      "product_url": "https://dadloreclub.com/products/blessed-and-highly-flavored",
+      "collection_page": 1,
+      "page_position": 1,
+      "merchant_order": 1,
+      "screen_image": "assets/scan-01.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Size Matters",
+      "handle": "size-matters",
+      "product_url": "https://dadloreclub.com/products/size-matters",
+      "collection_page": 1,
+      "page_position": 2,
+      "merchant_order": 2,
+      "screen_image": "assets/scan-02.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Blossom",
+        "Chambray",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Looked Smaller",
+      "handle": "looked-smaller",
+      "product_url": "https://dadloreclub.com/products/looked-smaller",
+      "collection_page": 1,
+      "page_position": 3,
+      "merchant_order": 3,
+      "screen_image": "assets/scan-03.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Blossom",
+        "Chambray",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Please Hold",
+      "handle": "please-hold",
+      "product_url": "https://dadloreclub.com/products/please-hold",
+      "collection_page": 1,
+      "page_position": 4,
+      "merchant_order": 4,
+      "screen_image": "assets/scan-04.jpg",
+      "screen_color": "Brick",
+      "offered_color_names": [
+        "Bay",
+        "Blossom",
+        "Brick",
+        "Chambray",
+        "Ivory"
+      ],
+      "card_featured_color": "Bay",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Good Company",
+      "handle": "good-company",
+      "product_url": "https://dadloreclub.com/products/good-company",
+      "collection_page": 1,
+      "page_position": 5,
+      "merchant_order": 5,
+      "screen_image": "assets/scan-05.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Nothing to Prove",
+      "handle": "nothing-to-prove",
+      "product_url": "https://dadloreclub.com/products/nothing-to-prove",
+      "collection_page": 1,
+      "page_position": 6,
+      "merchant_order": 6,
+      "screen_image": "assets/scan-06.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Easy Does It",
+      "handle": "easy-does-it",
+      "product_url": "https://dadloreclub.com/products/easy-does-it",
+      "collection_page": 1,
+      "page_position": 7,
+      "merchant_order": 7,
+      "screen_image": "assets/scan-07.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "The Coast Is Clear",
+      "handle": "the-coast-is-clear",
+      "product_url": "https://dadloreclub.com/products/the-coast-is-clear",
+      "collection_page": 1,
+      "page_position": 8,
+      "merchant_order": 8,
+      "screen_image": "assets/scan-08.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Small Talk Big Fish",
+      "handle": "small-talk-big-fish",
+      "product_url": "https://dadloreclub.com/products/small-talk-big-fish",
+      "collection_page": 1,
+      "page_position": 9,
+      "merchant_order": 9,
+      "screen_image": "assets/scan-09.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Chambray",
+        "Grey",
+        "Ivory",
+        "Bay"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Walk It Off",
+      "handle": "walk-it-off",
+      "product_url": "https://dadloreclub.com/products/walk-it-off",
+      "collection_page": 1,
+      "page_position": 10,
+      "merchant_order": 10,
+      "screen_image": "assets/scan-10.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "White",
+        "Butter",
+        "Chambray",
+        "Ivory"
+      ],
+      "card_featured_color": "White",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Open Water",
+      "handle": "open-water",
+      "product_url": "https://dadloreclub.com/products/open-water",
+      "collection_page": 1,
+      "page_position": 11,
+      "merchant_order": 11,
+      "screen_image": "assets/scan-11.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Slow Burn",
+      "handle": "slow-burn",
+      "product_url": "https://dadloreclub.com/products/slow-burn",
+      "collection_page": 1,
+      "page_position": 12,
+      "merchant_order": 12,
+      "screen_image": "assets/scan-12.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Good Things Take Time",
+      "handle": "good-things-take-time",
+      "product_url": "https://dadloreclub.com/products/good-things-take-time",
+      "collection_page": 1,
+      "page_position": 13,
+      "merchant_order": 13,
+      "screen_image": "assets/scan-13.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "White",
+        "Butter",
+        "Chambray",
+        "Ivory"
+      ],
+      "card_featured_color": "White",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Sunday Driver",
+      "handle": "sunday-driver",
+      "product_url": "https://dadloreclub.com/products/sunday-driver",
+      "collection_page": 1,
+      "page_position": 14,
+      "merchant_order": 14,
+      "screen_image": "assets/scan-14.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Deep Cuts - Records",
+      "handle": "deep-cuts-records",
+      "product_url": "https://dadloreclub.com/products/deep-cuts-records",
+      "collection_page": 1,
+      "page_position": 15,
+      "merchant_order": 15,
+      "screen_image": "assets/scan-15.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Deep Cuts - Sunset",
+      "handle": "deep-cuts-sunset",
+      "product_url": "https://dadloreclub.com/products/deep-cuts-sunset",
+      "collection_page": 1,
+      "page_position": 16,
+      "merchant_order": 16,
+      "screen_image": "assets/scan-16.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Grace Period",
+      "handle": "grace-period",
+      "product_url": "https://dadloreclub.com/products/grace-period",
+      "collection_page": 1,
+      "page_position": 17,
+      "merchant_order": 17,
+      "screen_image": "assets/scan-17.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Grace Period - Light Ink",
+      "handle": "grace-period-light-ink",
+      "product_url": "https://dadloreclub.com/products/grace-period-light-ink",
+      "collection_page": 1,
+      "page_position": 18,
+      "merchant_order": 18,
+      "screen_image": "assets/scan-18.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Unavailable - Dock",
+      "handle": "unavailable-dock",
+      "product_url": "https://dadloreclub.com/products/unavailable-dock",
+      "collection_page": 1,
+      "page_position": 19,
+      "merchant_order": 19,
+      "screen_image": "assets/scan-19.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Currently Unavailable",
+      "handle": "currently-unavailable",
+      "product_url": "https://dadloreclub.com/products/currently-unavailable",
+      "collection_page": 1,
+      "page_position": 20,
+      "merchant_order": 20,
+      "screen_image": "assets/scan-20.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Rough Estimate",
+      "handle": "rough-estimate",
+      "product_url": "https://dadloreclub.com/products/rough-estimate",
+      "collection_page": 1,
+      "page_position": 21,
+      "merchant_order": 21,
+      "screen_image": "assets/scan-21.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Well Seasoned",
+      "handle": "well-seasoned",
+      "product_url": "https://dadloreclub.com/products/well-seasoned",
+      "collection_page": 1,
+      "page_position": 22,
+      "merchant_order": 22,
+      "screen_image": "assets/scan-22.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Mercy Every Morning",
+      "handle": "mercy-every-morning",
+      "product_url": "https://dadloreclub.com/products/mercy-every-morning",
+      "collection_page": 1,
+      "page_position": 23,
+      "merchant_order": 23,
+      "screen_image": "assets/scan-23.jpg",
+      "screen_color": "Ivory",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": "Butter",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Recovery Specialist",
+      "handle": "recovery-specialist",
+      "product_url": "https://dadloreclub.com/products/recovery-specialist",
+      "collection_page": 1,
+      "page_position": 24,
+      "merchant_order": 24,
+      "screen_image": "assets/scan-24.jpg",
+      "screen_color": "Espresso",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": "Navy",
+      "note": "First gallery rendition, not necessarily the card featured rendition."
+    },
+    {
+      "title": "Father Knows Best",
+      "handle": "father-knows-best",
+      "product_url": "https://dadloreclub.com/products/father-knows-best",
+      "collection_page": 2,
+      "page_position": 13,
+      "merchant_order": 37,
+      "screen_image": "assets/father-knows-best-detail-1.jpg",
+      "screen_color": "Navy",
+      "offered_color_names": [
+        "Navy",
+        "Berry",
+        "Blue Jean",
+        "Blue Spruce",
+        "Crimson",
+        "Moss",
+        "Pepper",
+        "Espresso"
+      ],
+      "card_featured_color": null,
+      "note": "Targeted addition outside page-1 screen; no full page-2 visual scan."
+    },
+    {
+      "title": "Ask Your Mother",
+      "handle": "ask-your-mother",
+      "product_url": "https://dadloreclub.com/products/ask-your-mother",
+      "collection_page": null,
+      "page_position": null,
+      "merchant_order": null,
+      "screen_image": "assets/ask-your-mother-detail-1.jpg",
+      "screen_color": "Butter",
+      "offered_color_names": [
+        "Butter",
+        "Bay",
+        "Chambray",
+        "Grey",
+        "Ivory"
+      ],
+      "card_featured_color": null,
+      "note": "Targeted addition outside page-1 screen; no full page-2 visual scan."
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/scan-01.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/2485606820818925943_2048_gpu.jpg?v=1796395081&width=800",
+      "product_url": "https://dadloreclub.com/products/blessed-and-highly-flavored",
+      "color": "Espresso",
+      "bytes": 34946,
+      "sha256": "77a2239cc7d1db480a5a27162292f131957889c741289832af0e457a5dca8d34",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-02.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/7974355867460739178_2048.jpg?v=1794940933&width=800",
+      "product_url": "https://dadloreclub.com/products/size-matters",
+      "color": "Ivory",
+      "bytes": 27786,
+      "sha256": "1c54487c1972b96d2bacaaad10ede16bf946a1349213cdb7bb72dda4b1f69435",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-03.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/818054365619480096_2048.jpg?v=1794940603&width=800",
+      "product_url": "https://dadloreclub.com/products/looked-smaller",
+      "color": "Ivory",
+      "bytes": 32775,
+      "sha256": "862c7822711d8eef1477769eecf97218cc5bbb1c9ce3c9d6f21ab73a41249fa5",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-04.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/8361480867282590349_2048.jpg?v=1794250357&width=800",
+      "product_url": "https://dadloreclub.com/products/please-hold",
+      "color": "Brick",
+      "bytes": 25236,
+      "sha256": "23c96aba2573a1b8f8443f1a384d5cf0878b17ddbfd9cd82bb48732f810df150",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-05.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/4025972393661576231_2048.jpg?v=1793988052&width=800",
+      "product_url": "https://dadloreclub.com/products/good-company",
+      "color": "Ivory",
+      "bytes": 25859,
+      "sha256": "5726dbae583b93bc831950d639da13140f1794f49c751ab5433e0dffae7233e1",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-06.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/1879473054574335902_2048.jpg?v=1793988674&width=800",
+      "product_url": "https://dadloreclub.com/products/nothing-to-prove",
+      "color": "Ivory",
+      "bytes": 23430,
+      "sha256": "fe905478e4531f517a3506c373d29fe018c773e4aaa9ed966b3a5645250aeaa7",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-07.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/4123924008767224074_2048.jpg?v=1793994492&width=800",
+      "product_url": "https://dadloreclub.com/products/easy-does-it",
+      "color": "Espresso",
+      "bytes": 29257,
+      "sha256": "914dcc16d4f7e3f7ea5f89522bff1ca3be8667064e3ee11759abe68ed534e246",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-08.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/10422301759979498895_2048.jpg?v=1793989630&width=800",
+      "product_url": "https://dadloreclub.com/products/the-coast-is-clear",
+      "color": "Ivory",
+      "bytes": 23731,
+      "sha256": "a47fcb8d0045a46b8dc8db8f24526b34f60366fae8c73c7fb487325231c1c79a",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-09.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/11180393584254281507_2048.jpg?v=1793990533&width=800",
+      "product_url": "https://dadloreclub.com/products/small-talk-big-fish",
+      "color": "Ivory",
+      "bytes": 26287,
+      "sha256": "4f5f2a3d4e71646104a24fe699168782e51c2c1e7c30b0def66112a7b4691f61",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-10.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/12496613749029829099_2048.jpg?v=1793992885&width=800",
+      "product_url": "https://dadloreclub.com/products/walk-it-off",
+      "color": "Ivory",
+      "bytes": 26194,
+      "sha256": "e86a6c0de47cb0428dafc76a15ac89f4e9431f0e314f18e0f8b186e376088c17",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-11.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/13072532887912695990_2048.jpg?v=1793991035&width=800",
+      "product_url": "https://dadloreclub.com/products/open-water",
+      "color": "Ivory",
+      "bytes": 24069,
+      "sha256": "0262052ce3d5394ab50180f25d4b50be7349d454fe94691198a16463d721cb90",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-12.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/17842634095286017569_2048.jpg?v=1793991800&width=800",
+      "product_url": "https://dadloreclub.com/products/slow-burn",
+      "color": "Ivory",
+      "bytes": 31087,
+      "sha256": "314082714f96db2e2053774c03db13dd79c5741ec54705b02fe16232262a254e",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-13.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/11067570936504932454_2048.jpg?v=1793993624&width=800",
+      "product_url": "https://dadloreclub.com/products/good-things-take-time",
+      "color": "Ivory",
+      "bytes": 30433,
+      "sha256": "7995c1238201a22b90a3c42f3279e439883a60edeb34b49490f182cbabd62ac6",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-14.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/5840153559889962538_2048.jpg?v=1793997839&width=800",
+      "product_url": "https://dadloreclub.com/products/sunday-driver",
+      "color": "Ivory",
+      "bytes": 29366,
+      "sha256": "20ec1856a4e9f453315625cba3fbafc8b9280631d288b55c56c19d3a832ba0bb",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-15.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/15869016295958672659_2048.jpg?v=1793995422&width=800",
+      "product_url": "https://dadloreclub.com/products/deep-cuts-records",
+      "color": "Ivory",
+      "bytes": 26662,
+      "sha256": "3432edb647a0c2f63bb08e58e3c4b743892273afbe8a168ca4165764066dca4b",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-16.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/16009650961200965200_2048.jpg?v=1793998403&width=800",
+      "product_url": "https://dadloreclub.com/products/deep-cuts-sunset",
+      "color": "Espresso",
+      "bytes": 29741,
+      "sha256": "ae44b7345e51582a84b957400ee0837899289c8509e241256ebb672e5673cae0",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-17.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/4607114167508289830_2048.jpg?v=1793998307&width=800",
+      "product_url": "https://dadloreclub.com/products/grace-period",
+      "color": "Ivory",
+      "bytes": 24497,
+      "sha256": "c92159773db80e1b5aa315b6164ca33c2573d216b4b6e274d3af3b78cac9e4bb",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-18.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/5633628922600516304_2048.jpg?v=1793998194&width=800",
+      "product_url": "https://dadloreclub.com/products/grace-period-light-ink",
+      "color": "Espresso",
+      "bytes": 28103,
+      "sha256": "4529ffaaad6fc445d9d18063cdc453d26fcc63fdbdd1ef9a1e7d92212d9da00f",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-19.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/6988840941624049394_2048.jpg?v=1793997308&width=800",
+      "product_url": "https://dadloreclub.com/products/unavailable-dock",
+      "color": "Ivory",
+      "bytes": 24446,
+      "sha256": "a71db61d6417c114faaa71d0be3d3edb1de6aedacafa9d25ff75d3b29d385f8f",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-20.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/17788581858237727014_2048.jpg?v=1793997657&width=800",
+      "product_url": "https://dadloreclub.com/products/currently-unavailable",
+      "color": "Espresso",
+      "bytes": 24789,
+      "sha256": "cb079396e610348e9d2a913a58ad09cab392730e28e493c0be32c6a1ba616926",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-21.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/3121141687044338923_2048.jpg?v=1793998774&width=800",
+      "product_url": "https://dadloreclub.com/products/rough-estimate",
+      "color": "Espresso",
+      "bytes": 31309,
+      "sha256": "efb26f49b57e61d1aea809e31fc6518d6255017aef826951cf08df9487b85ef8",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-22.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/16353590231004853470_2048.jpg?v=1793999014&width=800",
+      "product_url": "https://dadloreclub.com/products/well-seasoned",
+      "color": "Ivory",
+      "bytes": 26143,
+      "sha256": "73329e1bb4be40016e4d960bbe020faf610dc9e6f1163bb6769d93feeb9a18ef",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-23.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/11610276026530576669_2048.jpg?v=1793999627&width=800",
+      "product_url": "https://dadloreclub.com/products/mercy-every-morning",
+      "color": "Ivory",
+      "bytes": 30286,
+      "sha256": "ae43fc305f5c17ce1db6ba7cba129596d973fb495a9dceee31fc208a22735590",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/scan-24.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/2200863253326143378_2048.jpg?v=1794000108&width=800",
+      "product_url": "https://dadloreclub.com/products/recovery-specialist",
+      "color": "Espresso",
+      "bytes": 31586,
+      "sha256": "85e4425c8e0f6832b47d3c1aa9ea18d169f03db6ff80032c35092fcfcf5ad4dc",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/looked-smaller-detail-1.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/11131542117978434221_2048.jpg?v=1794940607&width=1200",
+      "product_url": "https://dadloreclub.com/products/looked-smaller",
+      "color": "Butter",
+      "bytes": 64874,
+      "sha256": "7e0d437ae8531dda246ce954704ab00a735e2454311e90e8f42c4902491b1f8d",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/please-hold-detail-1.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/16315120004308605471_2048.jpg?v=1794250358&width=1200",
+      "product_url": "https://dadloreclub.com/products/please-hold",
+      "color": "Bay",
+      "bytes": 46386,
+      "sha256": "8b3738dd1cded543a5edf0f8333743ef13bd85215f531981221b56cec3c3daa0",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/nothing-to-prove-detail-1.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/9792210709185317471_2048.jpg?v=1793988677&width=1200",
+      "product_url": "https://dadloreclub.com/products/nothing-to-prove",
+      "color": "Butter",
+      "bytes": 49082,
+      "sha256": "73d8fdf4a110be8af6b484a43a34845facd1e62e1d07a8e9f7195755c70da193",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/grace-period-detail-1.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/14027627696049788520_2048.jpg?v=1793998308&width=1200",
+      "product_url": "https://dadloreclub.com/products/grace-period",
+      "color": "Butter",
+      "bytes": 49668,
+      "sha256": "6e10e76e2b8c45a8b0b7ef192f275e7cbc07baa492bfc5f31734fa2cb4687bb3",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/father-knows-best-detail-1.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/9579367129982910290_2048.jpg?v=1794004147&width=1200",
+      "product_url": "https://dadloreclub.com/products/father-knows-best",
+      "color": "Navy",
+      "bytes": 65532,
+      "sha256": "b94e83719abfd643ed396793c9df1ef8103dec6438aceae6b15edcf011939dd3",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/ask-your-mother-detail-1.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/1220573857842172358_2048.jpg?v=1793985235&width=1200",
+      "product_url": "https://dadloreclub.com/products/ask-your-mother",
+      "color": "Butter",
+      "bytes": 50827,
+      "sha256": "797207e3f178c8a5a6b17952a9ea9252672276d017ad8fe763174fec54e35248",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/looked-smaller-bay.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/6166343766716678560_2048.jpg?v=1794940605&width=800",
+      "product_url": "https://dadloreclub.com/products/looked-smaller",
+      "color": "Bay",
+      "bytes": 41060,
+      "sha256": "a63e6b4d8d3d2d28b80bca545a5a3c4e173ac58d2a2d05503378d540b584568c",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/looked-smaller-blossom.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/16799773282545077894_2048.jpg?v=1794940606&width=800",
+      "product_url": "https://dadloreclub.com/products/looked-smaller",
+      "color": "Blossom",
+      "bytes": 34467,
+      "sha256": "3a253b56a22280ba68bfc3bab34104f504433bde735b96ad3d42a676ae5d432a",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/please-hold-chambray.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/4777351162308427317_2048.jpg?v=1794250359&width=800",
+      "product_url": "https://dadloreclub.com/products/please-hold",
+      "color": "Chambray",
+      "bytes": 22523,
+      "sha256": "36ca86ac31f7475ed791e8b12736aee50abe4024cf2fd8982c176130869ca47b",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/please-hold-blossom.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/18063008609979789039_2048.jpg?v=1794250360&width=800",
+      "product_url": "https://dadloreclub.com/products/please-hold",
+      "color": "Blossom",
+      "bytes": 22355,
+      "sha256": "c2e691ca293a22886e74dc67665e07d103b5de4e9a1b3d355f217f4aa4d07406",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/nothing-to-prove-bay.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/14222637024199148401_2048.jpg?v=1793988676&width=800",
+      "product_url": "https://dadloreclub.com/products/nothing-to-prove",
+      "color": "Bay",
+      "bytes": 26912,
+      "sha256": "ffa1e8554c3ba0ff90d4229d87ca8bafd7808a60f6f662bcbb39b9d83eecf0ee",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/nothing-to-prove-grey.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/3847841530147161434_2048.jpg?v=1793988678&width=800",
+      "product_url": "https://dadloreclub.com/products/nothing-to-prove",
+      "color": "Grey",
+      "bytes": 26169,
+      "sha256": "4b7030a4451f10746cc4b28b9bd7b16bbfb70ed238749a08dcbecfac722922c9",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/grace-period-chambray.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/121117636582808811_2048.jpg?v=1793998308&width=800",
+      "product_url": "https://dadloreclub.com/products/grace-period",
+      "color": "Chambray",
+      "bytes": 24355,
+      "sha256": "3b6f493f7afb0b809451e4819566ca3d80eb4c3f701aa7c5e366e1a4374d2f0f",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/grace-period-grey.jpg",
+      "source_url": "https://dadloreclub.com/cdn/shop/files/579794417131744402_2048.jpg?v=1793998309&width=800",
+      "product_url": "https://dadloreclub.com/products/grace-period",
+      "color": "Grey",
+      "bytes": 26987,
+      "sha256": "24df53eb11093ad3fe5cea319a616d65e47044ed555f0788e19f1be04262d59e",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/father-knows-best-berry.jpg",
+      "source_url": "https://cdn.shopify.com/s/files/1/0730/7971/7976/files/5275065150777103169_2048.jpg?v=1794004148&width=800",
+      "product_url": "https://dadloreclub.com/products/father-knows-best",
+      "color": "Berry",
+      "bytes": 38902,
+      "sha256": "2b1a92030058373de97969aef8c515a63709cb4c7440828aa558e90883813d2c",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/father-knows-best-espresso.jpg",
+      "source_url": "https://cdn.shopify.com/s/files/1/0730/7971/7976/files/11064794645096181009_2048.jpg?v=1794004143&width=800",
+      "product_url": "https://dadloreclub.com/products/father-knows-best",
+      "color": "Espresso",
+      "bytes": 36378,
+      "sha256": "370b6f99deafe001bd048db0db69bb75272c299bcca5897e18cd8f711f35ccfd",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/ask-your-mother-bay.jpg",
+      "source_url": "https://cdn.shopify.com/s/files/1/0730/7971/7976/files/10602364769923855925_2048.jpg?v=1793985234&width=800",
+      "product_url": "https://dadloreclub.com/products/ask-your-mother",
+      "color": "Bay",
+      "bytes": 26388,
+      "sha256": "dc5ee4cce610821c87300cf9e799dd1ab113e60653f0543e8116735d8e492841",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    },
+    {
+      "file": "assets/ask-your-mother-chambray.jpg",
+      "source_url": "https://cdn.shopify.com/s/files/1/0730/7971/7976/files/825140912535644074_2048.jpg?v=1793985235&width=800",
+      "product_url": "https://dadloreclub.com/products/ask-your-mother",
+      "color": "Chambray",
+      "bytes": 24713,
+      "sha256": "d03ceb744c0a9e79fd287f381d5114776352a2de3d25079def34c487935f2bb4",
+      "inspection": "Visually inspected; source rendition retained without editing."
+    }
+  ],
+  "counting": "24 ordered page-1 listings plus 2 targeted listings; six deep cases. 42 retained image renditions, including 22 garment/artwork pairings across the six deep cases. Images/colors do not add designs.",
+  "color_source_limit": "Color names are merchant variant labels. Mockup appearance is not a physical color reference or Printful availability check. The card featured field, first gallery image and first selected product variant can differ. No universal/default or best-selling-color claim.",
+  "deduplication": "No exact Dadlore URL/title match in the 268-record catalog or the two existing teaching directories searched. This is textual duplicate checking, not global visual originality clearance. Related-copy listing pairs are recorded in Scan-log.md; do not count them as independent mechanisms."
+}
