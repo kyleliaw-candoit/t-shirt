@@ -1,5 +1,13 @@
 # Validation and review limits
 
+## Subsequent apparel-redirection checkpoint — December 19, 2026
+
+- Founder feedback now accepts V5's lingering-attachment meaning and rejects its cartoon-panel arrangement. That distinction is recorded without erasing the prior Creative Director judgment.
+- Three new artwork outputs and one concept blank are preserved with prompts and exact hashes. The profile branch is explicitly rejected. The selected lettering branch received one focused repair.
+- The same unchanged artwork/blank/anchor are used for 9.5- and 10.5-inch SVG layouts; V5 and V7 are also compared at equal width on the same blank. Source pixels are not recolored or reconstructed for these boards.
+- The new relative links and JSON records are checked. The 10.5-inch preference is a provisional review choice; no actual garment size, provider availability or physical print is certified.
+- T-E approval/production, assortment counts and #175 scope are unchanged. No new approval, merge or publication is implied by saving this candidate.
+
 ## Current approval, revision and production checkpoint — December 19, 2026
 
 - Founder approval is recorded only for the T-E short-copy replacement. Morning-after T2 remains unapproved; its non-purchase meaning is explicitly unresolved.

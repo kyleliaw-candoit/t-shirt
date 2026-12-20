@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "tool": "image_gen",
+  "status": "Creative candidates and concept-review blank, not approved or production-certified",
+  "calls": [
+    {
+      "id": "T2-v6-lettering",
+      "file": "artwork/T2-v6-lettering.png",
+      "prompt": "Create an original, sophisticated T-shirt GRAPHIC, transparent background, no shirt in this output. This is for an approachable design-led vintage-shopping brand aimed at adults 35–45 with a gentle female lean. The idea is being unable to stop thinking about an inexpensive flea-market find. Make the lettering and object ONE intentionally composed apparel graphic, rather than a cartoon scene with a caption.\nExact main wording: \"still thinking\" and \"about it.\" All lowercase. This is the only main phrase. On a single attached price tag, the only small wording is \"flea market\" and \"$10\", all clearly readable.\n\nArt direction: an asymmetric, compact near-square composition with expressive custom hand-lettering and ONE beautiful old ceramic table lamp. \"still\" is a fluent medium-weight handwritten word near the upper-left, slightly rising. \"thinking\" is the main wide word, its gentle baseline and letter heights optically fitted into the upper and left shape of the composition. \"about it.\" is a smaller intimate handwritten phrase in a deliberate lower-left pocket. The lamp occupies the right half and extends upward into the open space beside the wording; its scalloped lampshade has a strong graceful contour, its small pear-shaped base carries one terracotta flower and a few navy leaves. The upper shade and long hand-lettered words should create a balanced, interlocking silhouette with purposeful gaps, not a rigid left text-column/right clip-art grid. Let the lamp form and type share a rhythm. Every word must be readable without a letter substituted by an object. Use optical shaping, not arbitrary wavy distortion. Keep all essential copy visibly separated from the lamp contours.\n\nDrawing treatment: confident, somewhat irregular dark navy outlines, economical flat shapes, a few warm cream accents and a muted terracotta accent on the flower and price. Mostly open interiors so pale washed-blue fabric will show through. A few well-chosen shade folds only; no old-fashioned engraving, comic shading, gradients, photographic rendering or distressed dust. The lamp should feel charmingly secondhand and characterful but elegantly drawn, not cute nursery clip art. The attached flea market / $10 tag should hang naturally at lower right and be large enough to read, without becoming the principal focal point.\nLettering should be casual, distinctive and lightly connected, with the intelligence of fashion illustration lettering: not wedding calligraphy, not chunky bubbly 1970s retro serif, not all caps, not a generic italic font. Vary size and rhythm purposefully. There should be no woman, face, coffee cup, table, thought bubble, border, scenic environment, badge, stars or decorative filler.\nDesign a flowing silhouette with open cloth between components, robust enough to be attractive at a medium front print. Approximately 1.15 width to 1 height. Let the sentence and the memorable object supply the emotion. High-quality flat printable artwork on genuinely transparent background, with no hidden fog or shadow outside ink.",
+      "references": [],
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-dba0dcc7-ae26-48fe-b26d-d4e659ab7972.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "sha256": "1dffa433115a6717aa701b46fc085ca2be9ab40325a3d2b40287459ded17ae49",
+      "pixels": [
+        1345,
+        1169
+      ]
+    },
+    {
+      "id": "T2-v6-profile-rejected",
+      "file": "artwork/T2-v6-profile-rejected.png",
+      "prompt": "Create a NEW original, sophisticated front T-shirt graphic about a flea-market find still occupying the shopper's mind. Transparent background; no shirt or scene. A quiet, feminine-leaning fashion/editorial direction for adults, not high fashion, not a comic panel, not a beauty salon logo.\nMain exact copy: \"still on\" / \"my mind.\" in intimate lowercase handwriting. A single object tag must read \"flea market\" / \"$10\". No other text.\n\nBuild a compact shared-contour image rather than three separate clip-art elements. An elegantly simplified adult woman's head in right-facing profile is indicated by a few assured deep navy strokes: a graceful forehead-nose-lips-chin contour and an open sweeping back-of-head/hair curve. No shoulder scene, no eyes looking toward a bubble, no realism. Within the open head shape, one memorable vintage ceramic lamp occupies the space of her thoughts. The lamp's scalloped shade and the sweep of the hair/back-of-head should echo and almost share an outer boundary; use intentional broad openings so it is NOT a lamp pasted into a complete outlined head container. The face and the lamp should emerge as two readings of one composition. Keep the lamp immediately identifiable, with a scalloped shade, a narrow neck and a small floral pear-shaped ceramic base. One muted rust flower and a clearly attached $10 flea market tag provide the only small accents. No price stickers elsewhere. Do not create a brain illustration, skull, puzzle, maze, light bulb, glow rays, moon, star or thought bubble.\n\nLet the two handwritten words \"still on\" sit in the upper-left opening and \"my mind.\" continue along the lower-left open contour, with an easy confident rhythm and useful readability. Typography should feel placed by an illustrator, but must not be a generic caption centered beneath the complete symbol. Maintain enough open cloth to separate every stroke and word. Human handwriting: light-to-medium weight, restrained connecting strokes, neither heavy brush script nor ornate wedding calligraphy.\n\nUse deep ink-blue as the main line color, subtle warm cream in a SMALL portion of lamp/face only if essential, and tiny muted terracotta accents. Large interiors remain transparent so a soft washed rose-pink fabric can complete the palette. Medium-print-weight lines rather than hairlines. Asymmetric but optically stable, broader than a tall portrait, no framing circle or rectangle. The result should feel like considered, slightly poetic apparel graphic design, emotionally affectionate and self-aware. The antique lamp is mentally present, not a physical object she is wearing as a hat. One coherent visual idea, no detailed storytelling environment. Clean genuinely transparent outside and open regions, no digital haze or generic grunge.",
+      "references": [],
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-40ffc7b3-df40-4991-aa80-974df1b63c99.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "sha256": "314ea84d0acb4646b4a57ef57c16159198f27288f523f445f5ae699a06dc375d",
+      "pixels": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "T2-v7-lettering",
+      "file": "artwork/T2-v7-lettering.png",
+      "prompt": "Refine this supplied original T-shirt graphic. Keep its precise conceptual content and general asymmetric fitted arrangement: large lowercase \"still\" above \"thinking\", smaller \"about it.\" below-left, and one charming vintage floral ceramic lamp at right with an attached tag reading \"flea market\" and \"$10\". No person, scene, thought bubble, badge or frame.\nMake it feel more considered, graceful and apparel-native:\n1. Preserve the expressive flowing handwriting but reduce its stroke weight modestly, around 15–20%, especially the thickest downstrokes. Keep medium-weight readability and the confident shape of each word; do not make it spindly, mechanical or all capitals. More open counters and less bulky joins. No ornate calligraphic extra flourishes.\n2. Carefully separate the terminal g of \"thinking\" from the lamp stem and base. Shift the lamp right a little and, if useful, refine the g's long returning stroke. Maintain one deliberate open gap of roughly a normal thick letter stroke; no accidental contact, no hairline gaps, no word obscured by the lamp. Keep the meaningful interlocking shapes and avoid turning it into two rigid columns.\n3. Simplify the lamp and soften its visual mass. Use fewer, cleaner navy contour strokes and roughly 15% lighter outer stroke. Keep a sculptural cream scalloped shade, narrow neck, small floral ceramic base and the natural price-tag tie. Make colors flat: deep navy, warm cream, muted earthy terracotta. No gradient, dirty cream noise, shadows, haze, airbrush, fake distress or glossy effects. Do not add more lamp ornament. The cream shape should be refined, not enlarged.\n4. Keep the attached tag readable with flea market on two small lines and $10 below; its message is essential. Match its handwriting rhythm to the main words while keeping scale clearly secondary.\n5. Preserve the approximately square/broad overall silhouette, with deliberate negative space at the left of the lamp base and through the script. This will be printed on washed pale rose-pink or pale blue garment fabric. All exterior and unprinted spaces truly transparent, no background shadow. Return only the refined print graphic, no mockup, no border, no background panel.",
+      "references": [
+        "artwork/T2-v6-lettering.png"
+      ],
+      "transparent_background": true,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-da19e3d3-309f-4e33-9b8b-3d14e61bd144.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "sha256": "80352988078f40dc31f4b25f9a74e53eb5f20ef05689d245c84c3c42a5aee717",
+      "pixels": [
+        1345,
+        1169
+      ]
+    },
+    {
+      "id": "Blossom-concept-blank",
+      "file": "review/Blossom-concept-blank.png",
+      "prompt": "Create an ORIGINAL neutral front flat-lay product photograph of a completely BLANK, relaxed unisex garment-dyed heavyweight crewneck T-shirt. Use the supplied shirt only as a reference for the muted pale rose-pink color direction and general familiar heavyweight crewneck shape. The intended color direction is Comfort Colors 1717 Blossom, but this is a design-review blank, not an exact provider-color proof.\nThere must be NO print, lettering, illustration, embroidery, pocket, visible logo, brand label or decorative graphic anywhere on the shirt. Remove the source's figure and caption entirely. No props, hanger, mannequin or person. White studio background, whole shirt visible including neckline, both sleeves and hem, soft natural shadow. Front-facing, symmetrical, straight-on, sleeves spread naturally, minimal smooth folds and an unobscured flat chest suitable for laying out artwork. Muted pale pink, not saturated bubblegum, peach or white. Fine realistic cotton texture; no wrinkles across the central printing area. Square image, generous white margin. The shirt itself occupies approximately 86% of image width including sleeves and 88% of image height. Give its torso a normal relaxed unisex proportion, not a tailored waist or oversized dress. Produce only this single unprinted garment.",
+      "references": [
+        "../../studies/DADLORE-01/assets/please-hold-blossom.jpg"
+      ],
+      "transparent_background": false,
+      "output_hint": "Generated images are saved to /workspace/scratch/df2632c891d3/generated_images as /workspace/scratch/df2632c891d3/generated_images/exec-648a8199-c2c7-409b-ae78-146c490bebee.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "sha256": "dad7c2f49659e44bb384690419df3281faf815279b33917d2ec5a61b18b0eda0",
+      "pixels": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "presentation": {
+    "method": "Unchanged artwork and concept blank composed with measured SVG transforms via build_apparel_reviews.py",
+    "geometry_record": "Apparel-layouts.json",
+    "garment_projection": "Approximate, uncalibrated; no exact Printful color or physical fit claim"
+  },
+  "limits": [
+    "The rejected profile output has visible background haze; no production cleanup was attempted.",
+    "Selected lettering artwork still needs native-detail/transparency preparation if approved.",
+    "No claim about purchase likelihood follows from this review."
+  ]
+}

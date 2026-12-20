@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "status": "Creative review only; no production or physical calibration",
+  "artwork": "artwork/T2-v7-lettering.png",
+  "artwork_sha256": "80352988078f40dc31f4b25f9a74e53eb5f20ef05689d245c84c3c42a5aee717",
+  "blank": "review/Blossom-concept-blank.png",
+  "blank_sha256": "dad7c2f49659e44bb384690419df3281faf815279b33917d2ec5a61b18b0eda0",
+  "blank_provenance": "Image-generated design-review blank informed by retained Blossom source photograph; not a Printful export",
+  "projection": {
+    "pixels_per_artwork_inch": 27.5,
+    "print_origin_y_px": 290,
+    "top_from_origin_in": 2,
+    "highest_ink_y_px": 345.0,
+    "estimated_lower_front_collar_rib_y_px": 258,
+    "estimated_collar_gap_px": 87,
+    "reference_garment_size": "Unknown",
+    "physical_collar_gap": "Unverified; pixel estimate is not a measured inch distance"
+  },
+  "candidates": [
+    {
+      "visible_width_in": 9.5,
+      "visible_height_in": 7.939649,
+      "left_from_12in_canvas_in": 1.25,
+      "top_from_canvas_origin_in": 2,
+      "native_effective_ppi": 137.79,
+      "nominal_flat_width_ratios": {
+        "S": 0.5205,
+        "L": 0.4318,
+        "2XL": 0.3654
+      },
+      "review_image": "review/T2-v7-Blossom-9p5.png"
+    },
+    {
+      "visible_width_in": 10.5,
+      "visible_height_in": 8.775401,
+      "left_from_12in_canvas_in": 0.75,
+      "top_from_canvas_origin_in": 2,
+      "native_effective_ppi": 124.67,
+      "nominal_flat_width_ratios": {
+        "S": 0.5753,
+        "L": 0.4773,
+        "2XL": 0.4038
+      },
+      "review_image": "review/T2-v7-Blossom-10p5.png"
+    }
+  ],
+  "sale_colorways": [],
+  "provider_verified": false,
+  "selected_width_in": 10.5,
+  "review_color_hypothesis": "Blossom",
+  "selection_basis": "More useful tag and small-phrase reading while retaining surrounding cloth; internal Creative Director review only."
+}

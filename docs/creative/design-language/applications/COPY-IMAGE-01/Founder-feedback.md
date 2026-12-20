@@ -25,3 +25,9 @@ Try SHOULD'VE BOUGHT IT. with the shopper at home, awake on a pillow while the o
 The price remains contextual, not a claim about typical antique prices. Protect the lamp's antique cues and the thought connector. Reject a generic longing-for-a-new-retail-item reading or a pretty illustration that still needs our explanation. One new delivery, followed by a local correction only if necessary; no claim that three words must be sufficient.
 
 The Founder also reports improved visual and color judgment. This is encouraging qualitative feedback on these outputs, not independent customer-demand validation or evidence of model-weight training.
+
+## Subsequent V5 review — concept lands, apparel execution does not
+
+The Founder confirms that the handwritten morning-after version communicates lingering attachment well. The remaining problem is visual: the figure, thought bubble and caption read as a single-frame cartoon printed on a shirt rather than a designer-led T-shirt. The Founder authorizes changing any design element. This accepts the broader emotional concept but does not approve V5's visual execution. The earlier non-purchase limitation remains historical context; do not keep treating it as a required meaning after this clarification.
+
+[Apparel redirection](Apparel-redirection-brief.md) and [current V7 review](Apparel-review.md) follow that feedback. The Creative Director selects a fitted lettering-and-lamp composition, with still thinking / about it. and a flea market / $10 tag. V7 remains a candidate; only T1 is Founder-approved in this application package.
