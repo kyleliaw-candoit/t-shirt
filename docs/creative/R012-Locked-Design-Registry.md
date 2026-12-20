@@ -17,7 +17,7 @@ Authoritative creative reference: [T1-v2.png](design-language/applications/COPY-
 
 [DELIVERY-PRODUCTION-02](design-language/applications/DELIVERY-PRODUCTION-02/README.md) contains the separately prepared 9.5-inch derivative, actual Printful template `112357994`, and twelve unchanged provider merchandising images. Selected print SHA-256 `fc851a15efe094264dc86d9886486d71ca1564099eacb24a9520a43f77e7fb00`. Comfort Colors 1717 / DTG front; Creative Director color selection: **Blue Spruce default, Berry and True Navy alternatives**. The Founder approved the execution and authorized production; these color selections are not recorded as additional explicit Founder approvals.
 
-Digital preparation is complete; physical assessment, actual S/L/2XL placement and the Shopify product handoff remain open in [#175](https://github.com/kyleliaw-candoit/t-shirt/issues/175). Old provider template `112224268` is labeled superseded. H, B2 and other approvals are unchanged. The morning-after lamp revision is an unapproved candidate, not an additional lock.
+Digital preparation is complete; physical assessment, actual S/L/2XL placement and the Shopify product handoff remain open in [#175](https://github.com/kyleliaw-candoit/t-shirt/issues/175). Old provider template `112224268` is labeled superseded. H, B2 and other approvals are unchanged. The separate C01/T2 lingering-find concept is [shelved by Founder decision, December 19](design-language/applications/COPY-IMAGE-01/Shelving-decision.md); it was never an additional lock and has no further design or production work planned.
 
 ## Marketplace approval — December 17, 2026
 

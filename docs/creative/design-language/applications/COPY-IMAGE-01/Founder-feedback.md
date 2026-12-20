@@ -31,3 +31,9 @@ The Founder also reports improved visual and color judgment. This is encouraging
 The Founder confirms that the handwritten morning-after version communicates lingering attachment well. The remaining problem is visual: the figure, thought bubble and caption read as a single-frame cartoon printed on a shirt rather than a designer-led T-shirt. The Founder authorizes changing any design element. This accepts the broader emotional concept but does not approve V5's visual execution. The earlier non-purchase limitation remains historical context; do not keep treating it as a required meaning after this clarification.
 
 [Apparel redirection](Apparel-redirection-brief.md) and [current V7 review](Apparel-review.md) follow that feedback. The Creative Director selects a fitted lettering-and-lamp composition, with still thinking / about it. and a flea market / $10 tag. V7 remains a candidate; only T1 is Founder-approved in this application package.
+
+## Final Founder decision — shelve C01/T2
+
+The Founder finds the latest version incomplete: it could communicate being hesitant to buy, or finding the lamp insufficiently desirable despite its cheap price. After the accumulated attempts, the Founder directs passing on the concept. Stop further design and production work; do not automatically return to the receipt or another earlier version.
+
+[Shelving-decision.md](Shelving-decision.md) is the current disposition and supersedes all candidate/review recommendations above. Preserve the earlier feedback and Creative Director judgments for calibration. T1's replacement approval and production package are unaffected; T2 was never approved and creates no assortment slot.

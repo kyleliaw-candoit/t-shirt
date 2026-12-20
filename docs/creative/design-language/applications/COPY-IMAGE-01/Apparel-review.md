@@ -1,6 +1,8 @@
 # Still thinking about it — apparel redirection
 
-December 19, 2026 · Creative Director · **Selected candidate for Founder review; not approved**
+December 19, 2026 · Creative Director · **Historical review; concept subsequently shelved**
+
+**Current disposition:** The Founder finds the latest design's emotional meaning incomplete and directs passing on this concept. It may read as purchase hesitation or insufficient desire despite a low price. [The shelving decision](Shelving-decision.md) supersedes the recommendations below. The original assessment is preserved to show the distinction between the Creative Director's visual judgment and the subsequent concept-delivery failure.
 
 ![Selected Blossom concept presentation](review/T2-v7-Blossom-10p5.png)
 

@@ -2,7 +2,7 @@
 
 December 19, 2026 · Still a Find · Creative Director
 
-**T1 is Founder-approved as the replacement for the wordy T-E. T2 remains a review candidate, now “still thinking / about it.” in a fitted lettering-and-lamp composition. The Founder accepted the earlier morning-after concept delivery but rejected its cartoon-panel arrangement.**
+**T1 is Founder-approved as the replacement for the wordy T-E. T2/C01 is shelved by the Founder: the latest revision leaves the intended lingering attachment ambiguous. No further design or production work is planned for that concept.** [Shelving decision](Shelving-decision.md).
 
 ## T1 — approved Do you deliver?
 
@@ -14,15 +14,15 @@ The question and PAID tag replace the explanatory “I asked, after paying.” l
 
 This replaces the existing delivery execution rather than adding an assortment slot. It is approval of the complete design, not controlled evidence that four words sell better than eight or that every viewer notices the timing cue.
 
-## T2 — current apparel candidate: Still thinking about it
+## T2 — shelved: lingering-find concept
 
 <img src="review/T2-v7-Blossom-10p5.png" width="540" alt="Muted pink shirt with flowing navy still thinking about it lettering fitted around a cream antique floral lamp and flea market ten-dollar tag" />
 
-[Current apparel review](Apparel-review.md) · [Current artwork](artwork/T2-v7-lettering.png) · [Same-blank V5/V7 comparison](review/T2-v5-v7-shirt-comparison.png) · [Footprint comparison](review/T2-v7-footprints.png)
+[Final disposition](Shelving-decision.md) · [Retained apparel review](Apparel-review.md) · [Last artwork, not approved](artwork/T2-v7-lettering.png) · [Same-blank V5/V7 comparison](review/T2-v5-v7-shirt-comparison.png) · [Footprint comparison](review/T2-v7-footprints.png)
 
-The Founder confirms that V5 communicated lingering attachment but found its arrangement too much like a single-frame cartoon. V7 removes the person, coffee scene and thought bubble. Its shorter sentence and tall lamp shape one asymmetric graphic; the attached tag preserves explicit flea-market context. It gives up the morning-specific setup while retaining continuing attachment. The old V5 assessment remains [preserved](Revision-review.md).
+The Founder confirmed that V5 communicated lingering attachment but found its arrangement too much like a single-frame cartoon. V7 removed the person, coffee scene and thought bubble, fitting shorter lettering around a tagged lamp. The Founder finds that this revision can mean hesitation to buy, or insufficient desire despite the cheap price. It does not fully deliver the intended emotional moment. The concept is therefore shelved, including the earlier receipt direction, rather than returned to another refinement cycle. The old V5 assessment remains [preserved](Revision-review.md).
 
-The Creative Director recommends the 10.5-inch candidate on a muted Blossom color hypothesis for review. The source art is placed unchanged through SVG transforms on a generated blank; garment projection, physical color and provider fit remain unverified. This is an unapproved candidate, creates no assortment slot and has no production work queued.
+The image above is the last historical candidate, not a current review request. The Creative Director's provisional 10.5-inch/Blossom preference is retained in the assessment but superseded by the shelving decision. Its garment projection, physical color and provider fit remain unverified. No assortment slot or production work was created.
 
 ## Evidence and retained history
 

@@ -1,5 +1,14 @@
 # Validation and review limits
 
+## Final disposition — December 19, 2026
+
+- The Founder shelves C01/T2 because the latest revision does not distinguish lingering attachment from hesitation or insufficient desire. [Shelving-decision.md](Shelving-decision.md) closes further design and production work on this concept.
+- Application navigation, the earlier receipt's status, library navigation and the locked-design registry now identify the shelved concept. Earlier assessments remain historical evidence, not advancement instructions.
+- This is a documentation-only closure. Artwork, production assets, provider settings and approval counts are unchanged. The approved T-E replacement remains in place.
+- Relative links are checked against the complete branch tree and the new decision record. The publishing patch is restricted to these eight documentation files.
+
+The checkpoints below preserve their status at the time; the final disposition above controls current work.
+
 ## Subsequent apparel-redirection checkpoint — December 19, 2026
 
 - Founder feedback now accepts V5's lingering-attachment meaning and rejects its cartoon-panel arrangement. That distinction is recorded without erasing the prior Creative Director judgment.
@@ -8,7 +17,7 @@
 - The new relative links and JSON records are checked. The 10.5-inch preference is a provisional review choice; no actual garment size, provider availability or physical print is certified.
 - T-E approval/production, assortment counts and #175 scope are unchanged. No new approval, merge or publication is implied by saving this candidate.
 
-## Current approval, revision and production checkpoint — December 19, 2026
+## Earlier approval, revision and production checkpoint — December 19, 2026
 
 - Founder approval is recorded only for the T-E short-copy replacement. Morning-after T2 remains unapproved; its non-purchase meaning is explicitly unresolved.
 - Approved T1 source SHA-256 is unchanged. Existing initial assessment, prompts and generated originals are retained; the initial README is preserved byte-for-byte as Initial-review.md.
