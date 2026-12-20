@@ -29,6 +29,10 @@ The [December 17 CAR feedback](../applications/LIBRARY-APPLICATION-01/CAR-RECOMP
 
 Conclude step 6 with the [calibrated whole-shirt quality standard](../Design-Quality-Calibration.md). It anchors meets / needs work / uncertain judgments to eight existing applications and three contrasting retained sources; it adds no new source admissions, generation quota or approval gate. Judge the whole garment against relevant voices, identify positive design choices, and require a material visible reason for further work. The chair application demonstrates expanded stylistic range, not a Founder preference for that style. Use this bar prospectively in normal concept work and preserve initial judgments before feedback.
 
+## Short-copy application — December 19, 2026
+
+[COPY-IMAGE-01](../applications/COPY-IMAGE-01/README.md) applies the Dadlore study to two existing shopper concepts. T-E moves the after-payment reveal into a PAID tag; C01 replaces its receipt with BOUGHT NOTHING. and a pictured lingering thought. The record preserves a semantic correction, initial assessments, shirt previews and the distinction between fewer words and clearer meaning. These are unapproved concept trials, with production work deferred; the imagery is not a provider-verified placement. No source counts, locked designs or methodology versions change.
+
 ## Ordinary application feedback — December 17, 2026
 
 [LIBRARY-APPLICATION-02](../applications/LIBRARY-APPLICATION-02/README.md) uses the existing catalog for a missed-find receipt and childhood rediscovery. Its first-render assessments remain frozen. A focused C01 typography/hierarchy repair improves the receipt. N-B illustrates why visual execution and concept fit remain separate: the coherent warm illustration initially passed, but Founder feedback identified vendor-facing wording and the wrong childhood era for ages 35–45. [Current copy/object revision](../applications/LIBRARY-APPLICATION-02/Founder-feedback.md) is documented; production is paused. This is feedback for ordinary use of v0.8/working v0.3, not a new source admission or proof of general reliability.
