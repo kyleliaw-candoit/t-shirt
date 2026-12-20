@@ -1,0 +1,26 @@
+{
+  "status": "Supplemental teaching captures; never counted as archive admissions or validated recipe families.",
+  "studies": [
+    {
+      "id": "MANGROVE-01",
+      "path": "../studies/MANGROVE-01/Captures.json",
+      "overview": "../studies/MANGROVE-01/README.md",
+      "date": "2026-12-19",
+      "case_count": 4
+    },
+    {
+      "id": "HAPPY-CAT-01",
+      "path": "../studies/HAPPY-CAT-01/Captures.json",
+      "overview": "../studies/HAPPY-CAT-01/README.md",
+      "date": "2026-12-19",
+      "case_count": 4
+    },
+    {
+      "id": "DADLORE-01",
+      "path": "../studies/DADLORE-01/Captures.json",
+      "overview": "../studies/DADLORE-01/README.md",
+      "date": "2026-12-19",
+      "case_count": 6
+    }
+  ]
+}

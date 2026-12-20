@@ -61,6 +61,8 @@ v1.1 · CANDIDATE · Families: F03
 
 Seller-controlled collection placement only; no unit-sales, cross-seller independence or maturity upgrade claimed. Do not reuse the linked source captions, artwork or distinctive combinations. Existing Etsy scores remain unchanged. [Study and retained evidence](../brand-studies/HISTOREE-002-Humor-Study-2026-10-19.md).
 
+**December 19, 2026 source supplement — conditions/version unchanged:** [DL-02, Please Hold](../brand-studies/DADLORE-001-Concept-Study.md#dl-02) preserves a natural waiting request while a visibly loaded figure activates literal carrying. This is a secondary dual-reading interpretation; recognition of the everyday carrier role does not require catching both meanings. The family framing is merchant-supplied, not fully proven by the picture. Merchant position 4, no audited sales or independence claim. Historical scores and maturity are unchanged; avoid the source figure/prop/pose/caption combination.
+
 <a id="trm-005"></a>
 
 ## TRM-005 — Phonetic reinterpretation resolved by context
@@ -789,4 +791,3 @@ v1.0 · CANDIDATE · Families: F03, F08
 **Separate assessments:** the cited observations support this proposed relationship; grouping and portability remain interpretive. Commercial support is limited to source listing signals and the [credited pairs](../pilots/TRACE-Etsy-120-Evidence.json); there is no sales-causality claim. Independent review assessed the documented conditions and source fit; no rendered concept test or new marketplace inspection was performed. See the [review record](../pilots/TRACE-Etsy-120-Independent-Review.md).
 
 **Revision:** v1.0, 2026-10-06 — extracted from individual source decodes; concrete conditions and failure boundary recorded. Score and coverage are maintained separately so another offer does not silently upgrade creative maturity.
-

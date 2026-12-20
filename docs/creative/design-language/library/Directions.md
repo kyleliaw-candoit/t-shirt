@@ -81,6 +81,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Teaching links.** [TC-040](../studies/TASTE-60-01/cases/TC-040.md), [TC-064](../studies/TASTE-TARGETED-02/cases/TC-064.md)
 
 
+**Supplemental variant.** [DL-02: quiet behavioral vignette](../studies/DADLORE-01/cases/DL-02.md) makes posture and accumulated load tell an everyday story with a conversational caption. It extends the job beyond appreciation; fine lines need readable host contrast. [Color comparison](../studies/DADLORE-01/Color-judgment.md#dl-02).
+
 <a id="vd-03"></a>
 ## VD-03 — Action held between short copy groups
 
@@ -106,6 +108,10 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-036](../studies/TASTE-60-01/cases/TC-036.md), [TC-037](../studies/TASTE-60-01/cases/TC-037.md), [TC-039](../studies/TASTE-60-01/cases/TC-039.md)
 
+**Supplemental variant.** [MG-04: engraved action vignette](../studies/MANGROVE-01/cases/MG-04.md) uses shaped type and a diagonal action with selective light separation. Large back-print evidence; fine detail at front scale remains untested.
+
+
+**Supplemental variants.** [HC-01: shared carrier](../studies/HAPPY-CAT-01/cases/HC-01.md) organizes several companions around one broad object; [HC-02: staged reading](../studies/HAPPY-CAT-01/cases/HC-02.md) paces setup, unequal image masses and a small response. The latter is a useful relationship with density/legibility reservations.
 
 <a id="vd-04"></a>
 ## VD-04 — Object diagram with meaningful annotations
@@ -158,6 +164,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-007](../studies/TASTE-60-01/cases/TC-007.md), [TC-033](../studies/TASTE-60-01/cases/TC-033.md)
 
+
+**Supplemental variant.** [DL-01: a physical limit becomes the frame](../studies/DADLORE-01/cases/DL-01.md) makes ceiling contact explain the mishap. The perimeter participates in the narrative instead of merely containing ornament; preserve the consequence, not the source room/tree.
 
 <a id="vd-06"></a>
 ## VD-06 — Dark ornamental portrait with controlled irregularity
@@ -262,6 +270,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-042](../studies/TASTE-60-01/cases/TC-042.md)
 
+**Supplemental variant.** [MG-03: tonal mosaic](../studies/MANGROVE-01/cases/MG-03.md) gives unlike objects unequal cells while retaining consistent gutters and one drawing vocabulary. Use a mosaic when equal specimen cells would distort or strand the forms; low contrast must still preserve identity.
+
 
 <a id="vd-10"></a>
 ## VD-10 — Repeated poses or word-action cells
@@ -315,6 +325,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Teaching links.** [TC-005](../studies/TASTE-60-01/cases/TC-005.md), [TC-045](../studies/TASTE-60-01/cases/TC-045.md), [TC-057](../studies/TASTE-60-01/cases/TC-057.md)
 
 
+**Supplemental variant.** [HC-03: path-built silhouette](../studies/HAPPY-CAT-01/cases/HC-03.md) makes the second idea determine the interior geometry and isolates a small reveal. Rear-view evidence; front adaptation untested.
+
 <a id="vd-12"></a>
 ## VD-12 — Type and object complete each other
 
@@ -367,6 +379,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Teaching links.** [TC-031](../studies/TASTE-60-01/cases/TC-031.md), [TC-032](../studies/TASTE-60-01/cases/TC-032.md), [TC-062](../studies/TASTE-TARGETED-02/cases/TC-062.md)
 
 
+**Supplemental comparisons.** [DL-05: large editorial declaration](../studies/DADLORE-01/cases/DL-05.md) and [DL-06: widening reply block](../studies/DADLORE-01/cases/DL-06.md) retain word-responsive fitting but use sharper serif voices than the warm anchor. These are contrasting voices/footprints, not automatic warm-lettering members. [Color and scale relationships](../studies/DADLORE-01/Color-judgment.md#dl-05).
+
 <a id="vd-14"></a>
 ## VD-14 — Editorial assertion with a quieter consequence
 
@@ -392,6 +406,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-060](../studies/TASTE-60-01/cases/TC-060.md), [TC-062](../studies/TASTE-TARGETED-02/cases/TC-062.md), [TC-043](../studies/TASTE-60-01/cases/TC-043.md)
 
+
+**Supplemental variants.** [DL-03: upright assertion/italic continuation](../studies/DADLORE-01/cases/DL-03.md) performs sentence cadence. [DL-04: punctuation carries the turn](../studies/DADLORE-01/cases/DL-04.md) gives an accent a semantic job; preserve its hinge, not a decorative color block. [Color comparison](../studies/DADLORE-01/Color-judgment.md#dl-04).
 
 <a id="vd-15"></a>
 ## VD-15 — Personal note versus brisk sign script
@@ -496,6 +512,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-008](../studies/TASTE-60-01/cases/TC-008.md), [TC-059](../studies/TASTE-60-01/cases/TC-059.md)
 
+**Supplemental variant.** [MG-01: calm graphic panel](../studies/MANGROVE-01/cases/MG-01.md) makes a quiet upper scene and patterned lower field carry the hierarchy, with type subordinate at the base. This back-print reference broadens the delivery beyond emphatic event lettering; front portability is untested.
+
 
 <a id="vd-19"></a>
 ## VD-19 — Open folk or geometric motif rhythm
@@ -521,6 +539,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Comparisons and counterexamples.** [DLS-CS-021](sources/CS.md#dls-cs-021), [DLS-LIG-011](sources/LIG.md#dls-lig-011)
 
 **Teaching links.** [TC-044](../studies/TASTE-60-01/cases/TC-044.md), [TC-058](../studies/TASTE-60-01/cases/TC-058.md), [TC-065](../studies/TASTE-TARGETED-02/cases/TC-065.md)
+
+**Supplemental variant.** [MG-02: soft silhouettes with a foreground knockout](../studies/MANGROVE-01/cases/MG-02.md) creates overlap and breathing room by contrasting solid background forms with a cloth-colored, outlined foreground form. The brand-heavy source needs recomposition for our original message.
 
 
 <a id="vd-20"></a>
@@ -574,6 +594,8 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 
 **Teaching links.** [TC-003](../studies/TASTE-60-01/cases/TC-003.md), [TC-064](../studies/TASTE-TARGETED-02/cases/TC-064.md)
 
+
+**Supplemental variant.** [HC-04: quiet character ritual](../studies/HAPPY-CAT-01/cases/HC-04.md) concentrates descriptive marks in one figure against a quieter prop. Posture supplies absorbed warmth; fine detail needs reproduction checks.
 
 <a id="vd-22"></a>
 ## VD-22 — Garment completes the concept
@@ -651,4 +673,3 @@ These 24 routes support selection; they are not 24 new validated families. [How 
 **Comparisons and counterexamples.** [DLS-CS-006](sources/CS.md#dls-cs-006), [DLS-RB-024](sources/RB.md#dls-rb-024)
 
 **Teaching links.** [TC-037](../studies/TASTE-60-01/cases/TC-037.md), [TC-039](../studies/TASTE-60-01/cases/TC-039.md), [TC-048](../studies/TASTE-60-01/cases/TC-048.md)
-

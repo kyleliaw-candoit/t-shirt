@@ -1,0 +1,288 @@
+{
+  "study": "HAPPY-CAT-01",
+  "date": "2026-12-19",
+  "collection": "https://happy-cat-arthouse.printify.me/collection/main-collection",
+  "observed_sort": "Recommended",
+  "visible_sort_options": [
+    "Recommended",
+    "Newest arrivals",
+    "Price low to high",
+    "Price high to low",
+    "Top rated products"
+  ],
+  "commercial_evidence": "No bestseller sort, unit sales, or sales ranks verified. Recommended and Top rated are not sales evidence.",
+  "scope": "24 primary images from first main-collection page; not a full scan of the 99-product main catalog. Seasonal collection excluded.",
+  "deduplication": {
+    "listings": 24,
+    "design_groups_for_screening": 23,
+    "relationship": "Positions 14 and 15 share the same maze-face composition; color inversion is not independent design evidence.",
+    "archive_check": "No matching brand/domain or selected product URLs in Catalog.json or retained TASTE study text. No automated image-wide duplicate search claimed."
+  },
+  "retention": "Five unaltered source images retained: four deep cases and one copy-QA counterexample. Other inspected images have original URLs and hashes but are not embedded repo assets.",
+  "records": [
+    {
+      "position": 1,
+      "title": "Stay Home Pet Cats Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/36125637",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261214151158-1f1f7d0b-4abc-63de-bf72-ea5411870bdf.png?revision=1797261192310",
+      "bytes": 2122938,
+      "sha256": "87b84eaabfc9ddef5064bc5685d1c4149d562edb2f34134593ff85cccd23c519",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Dense framed domestic scene; related to a lifestyle panel. Strong localized narrative but many competing patterns. Screening only."
+    },
+    {
+      "position": 2,
+      "title": "Yes, He Is on a Leash Funny Cat Walking T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/36000510",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261212141319-1f1f6362-ec40-6cc2-9b03-c67fd896486e.png?revision=1797167004264",
+      "bytes": 2447908,
+      "sha256": "d3f99799f3a6e6509cb33ee3da2f330df1ac14bb224515f92c90a9c729f02463",
+      "retained_image": "assets/leash-copy-check.png",
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Open diagonal chase is useful. Artwork reads “LEACH” while listing title says Leash; retain as a copy-QA counterexample, not a finished benchmark."
+    },
+    {
+      "position": 3,
+      "title": "Cat Mom Scooter Club T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35999623",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261212135445-1f1f6339-66ee-6e58-b4f3-3af44ad8f61d.png?revision=1797167187534",
+      "bytes": 2459274,
+      "sha256": "1c805890c830bcbe0f57ea06141dac8ae32fd4c4bb70b05e789e7e64ee3ea52f",
+      "retained_image": "assets/scooter.png",
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Deep case HC-01: shared vehicle organizes companions and shaped title."
+    },
+    {
+      "position": 4,
+      "title": "Nine Lives Zero Seatbelts Retro roller-coaster Cat T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35696350",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261207113030-1f1f2319-b8a4-62b2-a6ed-3e4c1fbe74b8.png?revision=1796643159759",
+      "bytes": 2410832,
+      "sha256": "f741f8f6d16346df6a4594d987e6bd4843f8d895f601c143241c373973ddb7b7",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Strong descending track and broad background arcs; bounded scene panel. Useful screening example, not a new family."
+    },
+    {
+      "position": 5,
+      "title": "Salty & Sweet Beach Vacation with cats Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35695594",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261207112246-1f1f2308-7127-612a-877f-96e4f9672c76.png?revision=1796642670359",
+      "bytes": 2427782,
+      "sha256": "66eb6d8f715578c81054ebcafddbd83ce46292309071cf9688a09cab5e85c968",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Saturated beach panel with several competing activities and patterns; clarity depends on large footprint. Screening only."
+    },
+    {
+      "position": 6,
+      "title": "My Cat Has Separation Anxiety So Do I Funny Cat T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35629586",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261206103613-1f1f160d-c42f-6d52-b740-9e4884de1b10.png?revision=1796553922539",
+      "bytes": 2491944,
+      "sha256": "1748d434ec7558082720a7abaf320dc0a8e1d6463c36817723f56f36681c0440",
+      "retained_image": "assets/separation.png",
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Deep case HC-02: setup/canopy/figure/payoff sequence; relationship capture with density reservations."
+    },
+    {
+      "position": 7,
+      "title": "I Like Cats and Trips Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35628327",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261206095951-1f1f15bc-71cf-6504-a259-3638df0007db.png?revision=1796551262916",
+      "bytes": 2181495,
+      "sha256": "f62f9f6ab7adf75383869854e16884fa00f2c38074d51d1dfc9b9357a1f01a2d",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Broad car silhouette and contained patterns; close relative of HC-01, not independent voice evidence."
+    },
+    {
+      "position": 8,
+      "title": "Cat Walking Graphic T-Shirt – “Stay calm and take your  Cat for a Walk!”",
+      "url": "https://happy-cat-arthouse.printify.me/product/35512638",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261204142935-1f1efef2-0eae-67ee-a403-0a79cf5ca377.png?revision=1796394737089",
+      "bytes": 2536659,
+      "sha256": "149f8093db05d5889148b6c484c8b3ddabd840df6d513dd4c62f37c85d39aa8d",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Open walking scene; leash diagonals organize companions but loose text line paths weaken the envelope. Screening only."
+    },
+    {
+      "position": 9,
+      "title": "Cat Mom T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35458659",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261203144610-1f1ef284-7cdf-67ec-b166-e6c3925d0178.png?revision=1796309254575",
+      "bytes": 2393018,
+      "sha256": "07b5298fa30cccfbe15be9285468e148a14cf18816ed25002635ea0f3b26f0cd",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Tall basket/character stack without copy; clear repetition and playful overload, but unusually tall footprint. Screening only."
+    },
+    {
+      "position": 10,
+      "title": "Jump With My Cat Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35457751",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261203141437-1f1ef23d-f87f-6812-b6e3-72b125c56ea9.png?revision=1796307347405",
+      "bytes": 2483881,
+      "sha256": "0d6356da8cfccc86753b9758af4a2daaada468ef0c980ed9fe78fd2163bf2fc1",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Paired rope arcs and complementary poses; copy nested on depicted shirt is small. Useful relationship, not selected."
+    },
+    {
+      "position": 11,
+      "title": "Chase Your Dreams Cat and Birds Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35391391",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/12/20261202105648-1f1ee3f1-2a98-6ea8-b5cc-8a6b508f021a.png?revision=1796209073905",
+      "bytes": 1762176,
+      "sha256": "8c57b40fda15ad043613acec9969e15757fa0375ab628b80fdda50e7b5b9f509",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Symmetric cat/bird/thistle ornament, fine lines and curved copy. Overlaps established ornamental routes; no new family."
+    },
+    {
+      "position": 12,
+      "title": "Celestial Floral Cat T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35218839",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/11/20261129102308-1f1ebded-f393-6990-8fab-d692df80e827.jpg?revision=1795947895005",
+      "bytes": 1140118,
+      "sha256": "522f3ed23c374e7911e9b9abb2e6d4672734b4ba2fa99619234ba767078d1a00",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Fine central cat inside heavier floral/key frame; decorative density can outweigh the subject. Screening only."
+    },
+    {
+      "position": 13,
+      "title": "Born Wild Cat Paws Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/35027047",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/11/20261125143808-1f1e8ddd-512d-666e-91da-32bbcd8a24e2.png?revision=1795617600563",
+      "bytes": 1797538,
+      "sha256": "29eed2ec3e63e27a00c180c6aa39dbe5f5f4eba5d6fdfc0649d4c39b3f80ce31",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Paws/chains inside thistle wreath; conceptual contrast is clear, with dense ornament. Screening only."
+    },
+    {
+      "position": 14,
+      "title": "Maze-like cat face and Mouse Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/34983536",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/11/20261124151947-1f1e81a7-c35f-64d6-963b-eeecd605dbef.png?revision=1795533765360",
+      "bytes": 2200562,
+      "sha256": "af972fb2e812780be804a64754b07b0b3c57399fb142698aa23aa4d23ad13098",
+      "retained_image": "assets/maze-cat.png",
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Deep case HC-03: maze-like face and small mouse reveal. Rear-view primary mockup."
+    },
+    {
+      "position": 15,
+      "title": "Cat and Mouse Graphic T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/34981127",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/11/20261124143204-1f1e813d-1b20-6dc0-8430-56a6fba77075.png?revision=1795531173296",
+      "bytes": 2428696,
+      "sha256": "471d2af5c55ffd44ac27c6c941702e1ac10e71760cde0754b041bf714c447f88",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Same underlying geometry as position 14 with inverted color roles; one design group."
+    },
+    {
+      "position": 16,
+      "title": "Cute Cat Donut Coffee Graphic Tee",
+      "url": "https://happy-cat-arthouse.printify.me/product/31964320",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260914112041-1f1b02e5-1ec5-6c52-841e-7699615d8856.jpg?revision=1789385163346",
+      "bytes": 1165923,
+      "sha256": "f6998e48da23c79a0d4848381668fae0301c772e6db76aa8b6402f2b639716e5",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Illustrated cat/donut with script and curved block type; fitted relationships useful, copy phrasing is awkward. Screening only."
+    },
+    {
+      "position": 17,
+      "title": " Vintage Cat Playing Drums Tee",
+      "url": "https://happy-cat-arthouse.printify.me/product/30852509",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260912083600-1f1ae84f-bb8d-6608-a123-1aed8d8b8c49.jpg?revision=1789202324399",
+      "bytes": 1064894,
+      "sha256": "cb10d1a711d5d24c272e38fd8c6ff728826be0fe4cad99603481ad68564c7f39",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Energetic engraved-looking drummer, open sticks and broad bass drum; dense detail. Contrast to HC-04, not retained deep case."
+    },
+    {
+      "position": 18,
+      "title": "Scotish Cat Graphic T-Shirt ",
+      "url": "https://happy-cat-arthouse.printify.me/product/29376071",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260911151525-1f1adf39-d949-65ee-bcd2-1e9a2210a173.jpg?revision=1791110197686",
+      "bytes": 982821,
+      "sha256": "dd21d0bba252f8a0a5386fb8dceee96ed8a1f0b94db381a35a7f4f37aba00d17",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Illustrated bagpipe character and arced motto; detail/footprint limits. Screening only; no new historical or cultural claims."
+    },
+    {
+      "position": 19,
+      "title": " Japanese Maneki-Neko Cat  Back Design T-shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/31871303",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260912074149-1f1ae7d6-9c16-6820-bcca-6629dd1e02fd.jpg?revision=1789199119991",
+      "bytes": 1097531,
+      "sha256": "47f81f6c3039a839f694e6c8fff57ab33c3f8de824d48cada252fa756968ee3b",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Punk-styled beckoning cat, back mockup; broad expression and selective purple/orange. Screening only."
+    },
+    {
+      "position": 20,
+      "title": "Cat Playing Guitar T-Shirt ",
+      "url": "https://happy-cat-arthouse.printify.me/product/28872096",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260902133616-1f1a6d34-48c5-663e-8ce1-e66da2991a46.png?revision=1791110194353",
+      "bytes": 1605704,
+      "sha256": "e8281713e950635eeb2e74be97538642082e42486b2ab21ff1b9cd5bf5805a89",
+      "retained_image": "assets/guitar.png",
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Deep case HC-04: quiet character ritual with selective hatching and broad pale prop."
+    },
+    {
+      "position": 21,
+      "title": "I Am Happily Owned By My Cat T-Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/30484737",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260915130027-1f1b1056-c3b0-636a-94cf-765385a97d80.jpg?revision=1791110310685",
+      "bytes": 898255,
+      "sha256": "c3d637404558c7f6b5d024bae76ec9c66c9d9997520f6aa7cbc838f1b82e253f",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Type-only stacked declaration with mixed distress/block treatments; readable, limited new learning beyond existing type routes."
+    },
+    {
+      "position": 22,
+      "title": "Cat and Wine T‑Shirt",
+      "url": "https://happy-cat-arthouse.printify.me/product/31636200",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260905052545-1f1a8ea3-f025-62f4-b137-fa53e4e43c25.jpg?revision=1788586917369",
+      "bytes": 1089711,
+      "sha256": "fdf132ce35818709592cdae284fa651e92712d10a0d06e6632f53a437faf5c8b",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Upright shopping cat, grocery bag and bottle; clear props with even fine hatching. Screening only."
+    },
+    {
+      "position": 23,
+      "title": "Fishing Cat & Coffee T-Shirt ",
+      "url": "https://happy-cat-arthouse.printify.me/product/31252595",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260906102717-1f1a9dd8-8b4f-6d40-8070-ce413536860d.jpg?revision=1788690585299",
+      "bytes": 1069826,
+      "sha256": "d7bb04de1721a5a8037ca171fdf3cb441a21881a598879dc1c85c1113fd7e794",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Compact fishing scene between curved copy; familiar action badge with limited palette. Screening only."
+    },
+    {
+      "position": 24,
+      "title": " \"Real Men Like Cats\" Graphic Tee",
+      "url": "https://happy-cat-arthouse.printify.me/product/30658084",
+      "image_url": "https://d123s6f1z9g2wk.cloudfront.net/files/2026/09/20260912080953-1f1ae815-5762-6db6-add2-9207b62d0bc3.jpg?revision=1791110313849",
+      "bytes": 1198966,
+      "sha256": "2bd4dde381685c242b5a6bbc0dacbdc578686183664ea8f30cf7aed228554a2c",
+      "retained_image": null,
+      "visual_inspection": "Full primary garment image viewed",
+      "disposition": "Simple two-line stencil-like declaration; clear, but no distinctive new relationship requiring a deep case."
+    }
+  ]
+}

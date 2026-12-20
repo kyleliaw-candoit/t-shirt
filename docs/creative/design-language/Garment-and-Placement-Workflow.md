@@ -92,6 +92,8 @@ Designate exactly one **default garment color** for the product's main merchandi
 
 Local color previews support shortlisting, not precise physical color matching. Use provider color references where available and label approximations. Routine exploratory color comparison does not require four separate Printful mockups.
 
+**Color-judgment teaching references (December 19).** The [DADLORE-01 comparisons](studies/DADLORE-01/Color-judgment.md) show how garment hue, light/dark separation, saturation, warm/cool balance and ink area affect complete-shirt voice and hierarchy. They retain preferred pairings and weak alternatives, including fine dark lines on Brick and softened type on Bay. Use these source-linked comparisons to improve the existing selection judgment; they are not a fixed palette, a required extra generation batch or provider-verified colors.
+
 ## 4. Check comprehension, hierarchy, wearability and proportions across S/L/2XL
 
 For the shortlisted combinations, assess:
@@ -173,4 +175,3 @@ At the approved visible footprint, calculate native source detail independently 
 After a footprint or font edit, recheck optical gaps and actual stroke weight at the new scale; retain the desired footprint while correcting thickness. See the [Playbook calibration](../../company/Creative-Director-Tshirt-Design-Playbook.md#october-23-calibration--footprint-spacing-and-type-weight).
 
 Complete digital preflight on the actual sample file before buying the sample. Apply the final file in Printful, confirm garment/color/size/technique and dimensions, and match the checkout to its exact filename/version or hash and provider file ID. Distinguish upload accepted, applied preview verified, ordered, physically passed and market tested. Record unresolved limits rather than treating one status as another. [Current order and version handoff](../R012-Creative-Session-Closeout-2026-10-24.md).
-

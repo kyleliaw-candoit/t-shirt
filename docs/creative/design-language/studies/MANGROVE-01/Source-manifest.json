@@ -1,0 +1,488 @@
+{
+  "study": "MANGROVE-01",
+  "captured_date": "2026-12-19",
+  "timezone": "America/Chicago",
+  "source_brand": "Mangrove Surf Co.",
+  "collection_url": "https://mangrove.surf/collections/tees?sort_by=best-selling",
+  "sort_evidence": "Visible Sort control selected Best sellers; collection order agreed with store WebMCP browse_store sort_by=best-selling. The default page before selection was Featured.",
+  "commercial_limits": "Merchant order only; no audited volume, period, rank-gap or causal sales evidence.",
+  "scope": {
+    "product_cards": 20,
+    "adult_listings": 18,
+    "adult_design_groups_after_shop_color_pair": 17,
+    "deep_cases": 4,
+    "archive_admissions": 0,
+    "new_validated_families": 0
+  },
+  "dedupe": {
+    "existing_catalog": "No Mangrove source URL/brand match in retained catalog/teaching records; comparisons inspect nearby image anchors. Not an exhaustive perceptual duplicate audit of the internet.",
+    "within_scan": {
+      "8": "Same composition as 7, color variant",
+      "15": "Rooted child variant of 13",
+      "16": "Skeleton child variant of 11",
+      "18": "Related emblem to 13; different composition/placement retained as format study"
+    }
+  },
+  "products": [
+    {
+      "rank": 1,
+      "title": "La Florida Tee",
+      "url": "https://mangrove.surf/products/la-florida-tee",
+      "image": "assets/rank-01.jpg",
+      "disposition": "screened",
+      "screening_note": "Dense flora and coastline-like vertical group on mustard. Useful related engraved treatment; MG-04 provides the deeper action/composition contrast."
+    },
+    {
+      "rank": 2,
+      "title": "First Waves Tee",
+      "url": "https://mangrove.surf/products/first-waves-tee",
+      "image": "assets/rank-02.jpg",
+      "disposition": "deep_case_MG-04",
+      "screening_note": "Curved title, engraved action and a diagonal wave; high position plus distinct narrative construction."
+    },
+    {
+      "rank": 3,
+      "title": "Lighthouse Tee",
+      "url": "https://mangrove.surf/products/lighthouse-tee",
+      "image": "assets/rank-03.jpg",
+      "disposition": "deep_case_MG-01",
+      "screening_note": "Flat graphic panel, quiet sky and rhythmic lower waves; inspect alongside its small front mark."
+    },
+    {
+      "rank": 4,
+      "title": "Mushroom Tee",
+      "url": "https://mangrove.surf/products/mangrove-surf-company-mushroom-tee",
+      "image": "assets/rank-04.jpg",
+      "disposition": "hold_source_conflict",
+      "screening_note": "Title and seller description say Mushroom; viewed gallery shows a small board chest mark and a large Surf Company graphic. No mushroom treatment inferred; excluded from deep teaching selection."
+    },
+    {
+      "rank": 5,
+      "title": "I Have This Hope Tee",
+      "url": "https://mangrove.surf/products/i-have-this-hope-tee",
+      "image": "assets/rank-05.jpg",
+      "disposition": "screened",
+      "screening_note": "Dark dramatic framed serpent/anchor scene, lightning and colored water. Close to existing ornamental/dark directions; detailed back artwork not preferred for this bounded extension."
+    },
+    {
+      "rank": 6,
+      "title": "Palm Tee Black",
+      "url": "https://mangrove.surf/products/palm-tee-black",
+      "image": "assets/rank-06.jpg",
+      "disposition": "deep_case_MG-02",
+      "screening_note": "Soft monochrome silhouette group with an outlined foreground interruption; useful distinct solid/negative balance."
+    },
+    {
+      "rank": 7,
+      "title": "Shop Tee White",
+      "url": "https://mangrove.surf/products/shop-tee-white",
+      "image": "assets/rank-07.jpg",
+      "disposition": "screened_color_pair",
+      "screening_note": "Open round typographic shop emblem. Straightforward brand-led composition; one design group with position 8."
+    },
+    {
+      "rank": 8,
+      "title": "Shop Tee Black",
+      "url": "https://mangrove.surf/products/shop-tee",
+      "image": "assets/rank-08.jpg",
+      "disposition": "duplicate_composition_color_variant",
+      "screening_note": "Same Shop emblem construction as position 7, with dark garment and different accent. Color-role comparison only; no independent recipe count."
+    },
+    {
+      "rank": 9,
+      "title": "Wave Tee",
+      "url": "https://mangrove.surf/products/wave-tee",
+      "image": "assets/rank-09.jpg",
+      "disposition": "screened",
+      "screening_note": "Single curling wave formed by long broken pale strokes on grey. Strong mark-direction lesson near VD-23; retained as a concise contrast, not a fifth deep case."
+    },
+    {
+      "rank": 10,
+      "title": "Women's Ancient City Beach Club Tee",
+      "url": "https://mangrove.surf/products/ancient-city-beach-club-womens",
+      "image": "assets/rank-10.jpg",
+      "disposition": "screened",
+      "screening_note": "Front shell row between script headline/caption groups. Relevant wearable typography/illustration relationship, close to existing collection and script routes."
+    },
+    {
+      "rank": 11,
+      "title": "Skeleton Tee",
+      "url": "https://mangrove.surf/products/skeleton-tee",
+      "image": "assets/rank-11.jpg",
+      "disposition": "screened",
+      "screening_note": "Skeleton striding with a surfboard; loose script and open scenic strokes. Related action/pose route; no extra deep case needed."
+    },
+    {
+      "rank": 12,
+      "title": "Come To Life Tee",
+      "url": "https://mangrove.surf/products/come-to-life-tee",
+      "image": "assets/rank-12.jpg",
+      "disposition": "screened",
+      "screening_note": "Large orange/cream narrative panel with upper-left title and directional water lines. Useful dense-panel contrast to Lighthouse, not assumed inferior because lower-ranked."
+    },
+    {
+      "rank": 13,
+      "title": "Rooted Tee",
+      "url": "https://mangrove.surf/products/rooted-tee",
+      "image": "assets/rank-13.jpg",
+      "disposition": "screened",
+      "screening_note": "Upright board emblem inside open curved type on brown. Brand/world identity does substantial work; related emblem route."
+    },
+    {
+      "rank": 14,
+      "title": "Polynesian Tee",
+      "url": "https://mangrove.surf/products/polynesian-tee",
+      "image": "assets/rank-14.jpg",
+      "disposition": "screened",
+      "screening_note": "Paired top/bottom orange and cream ornamental forms around fitted brand lettering on olive. Observe symmetry and shared curves; do not import named cultural style as a generic pattern preset."
+    },
+    {
+      "rank": 15,
+      "title": "Kids Rooted Tee",
+      "url": "https://mangrove.surf/products/kids-rooted-tee",
+      "image": "assets/rank-15.jpg",
+      "disposition": "duplicate_childrens_variant",
+      "screening_note": "Child garment repeats Rooted construction at position 13. Garment-size variant, not independent design evidence."
+    },
+    {
+      "rank": 16,
+      "title": "Kids Skeleton Tee",
+      "url": "https://mangrove.surf/products/kids-skeleton-tee",
+      "image": "assets/rank-16.jpg",
+      "disposition": "duplicate_childrens_variant",
+      "screening_note": "Child garment repeats Skeleton construction at position 11. Garment-size variant, not independent design evidence."
+    },
+    {
+      "rank": 17,
+      "title": "Women's Boxy Waves Tee",
+      "url": "https://mangrove.surf/products/womens-boxy-waves-tee",
+      "image": "assets/rank-17.jpg",
+      "disposition": "screened",
+      "screening_note": "Framed looping waves, limited red accents and script below on light blue. A flowing line-field contrast to the quieter tonal Icon front."
+    },
+    {
+      "rank": 18,
+      "title": "Women's Boxy Tree Tee",
+      "url": "https://mangrove.surf/products/womens-boxy-tree-tee",
+      "image": "assets/rank-18.jpg",
+      "disposition": "screened_related_emblem",
+      "screening_note": "Small upright front emblem on cream. Shares the Rooted emblem vocabulary, but changes composition/placement; useful format comparison, not an independent creator."
+    },
+    {
+      "rank": 19,
+      "title": "Women's Boxy Icon Tee",
+      "url": "https://mangrove.surf/products/womens-boxy-icon-tee",
+      "image": "assets/rank-19.jpg",
+      "disposition": "deep_case_MG-03",
+      "screening_note": "Tonal front mosaic, unlike object proportions and variable tiles. Chosen for range/front relevance, not top-rank status."
+    },
+    {
+      "rank": 20,
+      "title": "Anastasis Tee",
+      "url": "https://mangrove.surf/products/anastasis-tee",
+      "image": "assets/rank-20.jpg",
+      "disposition": "screened",
+      "screening_note": "Primary card shows a small Greek-letter chest mark. Additional back image shows an emerging skeleton with script; action/pose and detail lesson, not a type-only shirt."
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/anastasis-back.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/anastasis-tee-2.jpg?v=1794856804",
+      "sha256": "02d844d4020a4d7ce42373c8b7e39ccfd5f21b9c6e02691a4b513b2d9836c148",
+      "bytes": 212723,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/first-waves.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/mangrove_firstWavesTee-5.jpg?v=1764119227",
+      "sha256": "4bc8f5296619b9a8fb81664c20bbe210dd1cd2d41212f04410d6dddcc6a69e2a",
+      "bytes": 366350,
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/icon.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/womens-boxy-icon-tee-2.jpg?v=1794857538",
+      "sha256": "d616d794c498f0fecf186ea7ced0a3c8ad4172b9d7ecad2e7275aa03bc2243d0",
+      "bytes": 298046,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/lighthouse-front.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/mangrove_lighthouseShirt-2.jpg?v=1761845344",
+      "sha256": "53d98a11c527c466ef70952aa2acfc053b13aaa977ef78c971690a8220f73ab5",
+      "bytes": 112513,
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/lighthouse.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/mangrove_LighthouseTee-1.jpg?v=1763931392",
+      "sha256": "d5ffbf5673f8d0c9ca42cac677a8df1c693cf2e22efb17dec3b3df363f5314f8",
+      "bytes": 809463,
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/mushroom-gallery-conflict.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/mangrove_mushroomShirt-2.jpg?v=1763931382",
+      "sha256": "40e01d25c7b7cd626e89e5a65a7cfa798c1727fcb0dbf0b93fe8db9746a081b6",
+      "bytes": 116823,
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/palm.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0635/1162/5841/files/mangrove_Palm-2.jpg?v=1763933181",
+      "sha256": "b463b2c4ffd49b06095dac8ef2d7aba28ad22f232cb5d9e53c534197d5bb07ca",
+      "bytes": 430388,
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-01.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-9540.jpg?v=1795634816&width=480",
+      "sha256": "c8be9762c0dede8fbfaa65b039668cabbe8a44e69405701de2abf8542b99cfed",
+      "bytes": 52717,
+      "dimensions": [
+        480,
+        720
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-02.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-9561.jpg?v=1795634830&width=480",
+      "sha256": "c772bc3f75f0f76bfd561839cfbe940ad19fddf80e52a1fbfd796cfffadff662",
+      "bytes": 55036,
+      "dimensions": [
+        480,
+        704
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-03.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/mangrove_LighthouseTee-1.jpg?v=1763931392&width=480",
+      "sha256": "1cc05e2fd3621a6a5b82309d6866369d507927e8a0bba495a2799b0cae6680a1",
+      "bytes": 64390,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-04.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/mangrove_MushroomTee-1.jpg?v=1763931382&width=480",
+      "sha256": "88f980108cd74e476f6c23510b8a7d7f00d7c2981e6e1e165640b08a6a1374de",
+      "bytes": 52335,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-05.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-9582.jpg?v=1795634808&width=480",
+      "sha256": "f0fa7d8436433737f805ed5e3bc59c17013a29447354671a517718ebe4f9afc1",
+      "bytes": 52002,
+      "dimensions": [
+        480,
+        748
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-06.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/mangrove_Palm-5.jpg?v=1763933181&width=480",
+      "sha256": "050a256c355248dd141ccc7b1d39c8599beebdb7dc65bcb5ca0b6d9e63a6c2b3",
+      "bytes": 34142,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-07.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-9580.jpg?v=1795634842&width=480",
+      "sha256": "ac8bfb8bf998449753e03f5c29e85417781e7477fc106f08b5dd32edfd864651",
+      "bytes": 41795,
+      "dimensions": [
+        480,
+        748
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-08.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-9573.jpg?v=1795634836&width=480",
+      "sha256": "2d1158d1d2a31ca17a9e733e8a335598eb71421c46c0df45a29a40b84261fe7a",
+      "bytes": 36503,
+      "dimensions": [
+        480,
+        676
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-09.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/mangrove_WaveTee-3.jpg?v=1763931410&width=480",
+      "sha256": "2c87dc8b694553eee2249c7e01626c5b2b956189fee1236c24463d4f9276016e",
+      "bytes": 38252,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-10.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/mangrove_ShellShirt-1.jpg?v=1763931421&width=480",
+      "sha256": "34b206aaf63b3b2cad22b3a632434eddf1a2602c333a077c5bb9df6ba1b55543",
+      "bytes": 49574,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-11.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-2090.jpg?v=1795634717&width=480",
+      "sha256": "24a98af7f5dded80bdff294eb6eb59a84d01cfdb22d4441a361e4c393d6554ab",
+      "bytes": 40099,
+      "dimensions": [
+        480,
+        720
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-12.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-1852.jpg?v=1795634689&width=480",
+      "sha256": "25ecd21e427f42a794c1f3e02e13aad370c27529691e85aa061ebfc6868272dd",
+      "bytes": 59787,
+      "dimensions": [
+        480,
+        735
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-13.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-2243.jpg?v=1795634726&width=480",
+      "sha256": "03ef6923222b9b0ad3e3f8cc4281d7df22307bbd29e12a2cb652eb80e237ac6e",
+      "bytes": 40600,
+      "dimensions": [
+        480,
+        731
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-14.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-9552.jpg?v=1795634732&width=480",
+      "sha256": "519aff6142de123d4de579b49a3ecc69ddcd844af4af00d813e73c33ed821df1",
+      "bytes": 54846,
+      "dimensions": [
+        480,
+        704
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-15.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/kids-rooted-tee-1.jpg?v=1794859342&width=720",
+      "sha256": "c905ae57f58b5203862d9b4c95b128baadaf12df825de7db1491ba13b556f167",
+      "bytes": 21136,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-16.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/kids-rooted-in-waves-tee-1.jpg?v=1794859346&width=720",
+      "sha256": "948caa022b687938b4f5ee92642efc387d4bbc8820ef7964c837d780a770a5a1",
+      "bytes": 21263,
+      "dimensions": [
+        480,
+        480
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-17.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-2020.jpg?v=1795634756&width=720",
+      "sha256": "82d9d9dae4a571e97ca3c72455fdceeb8737a467ac67374259ea8d5c76cde07a",
+      "bytes": 58383,
+      "dimensions": [
+        480,
+        753
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-18.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-2156.jpg?v=1795634747&width=720",
+      "sha256": "45c3292d9c2781f9ad227246b7e82f08f5ab14895d3db743b17e93744ee137b2",
+      "bytes": 36015,
+      "dimensions": [
+        480,
+        726
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-19.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-1918.jpg?v=1795634739&width=720",
+      "sha256": "de6a315ea5d3df90f9f312c10a50cac28eb03f2bd5ce1504421f1af8772224fe",
+      "bytes": 49646,
+      "dimensions": [
+        480,
+        751
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    },
+    {
+      "path": "assets/rank-20.jpg",
+      "url": "https://mangrove.surf/cdn/shop/files/nat-drop-1781.jpg?v=1795634699&width=720",
+      "sha256": "d82dbccfa79d3d3da623f35232258bd431f60f47d99ebf4faacdef93e78faeb4",
+      "bytes": 38601,
+      "dimensions": [
+        480,
+        720
+      ],
+      "transformation": "None; original downloaded bytes. Browser rendition may be resized by the source CDN."
+    }
+  ],
+  "evidence_limits": "Product images are merchant-provided, with crops, folds and lighting. No physical sample inspected. Exact fonts, dimensions, print color fidelity and image authorship unverified. Do not reuse source art or branding."
+}

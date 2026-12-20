@@ -4,6 +4,12 @@ Owner: Creative Director. Updated: 2026-10-06. Shared handoff release: 1.2 (inde
 
 This is the **platform-independent home** for reusable mechanisms. Etsy, Amazon and DTC scans supply evidence to this library; their source records remain in their scan files. Platform names do not appear in recipe IDs.
 
+## Dad Lore Club concept supplement — December 19, 2026
+
+The [six-source Dadlore study](../brand-studies/DADLORE-001-Concept-Study.md) separates short-copy mechanisms from attitude and typography. It proposes [TRM-093–095](TRM-Catalog-093-095.md): earlier judgment exposed by a visible consequence, punctuation turning a phrase into a stance, and a familiar reply reconstructing an absent interaction. Please Hold adds a scoped secondary dual-reading source to TRM-004; Nothing to Prove and Father Knows Best add no forced humor mechanism. The proposed catalog becomes **92 candidates** (the prior 89 plus three), with historical rankings and scores unchanged.
+
+These are operator-reviewed candidates, not independent validation, unit-sales evidence or successful original applications. Best-seller order is merchant-controlled and one targeted source has no verified rank. [Image/voice cases and color comparisons](../../design-language/studies/DADLORE-01/README.md) remain separate from TRACE operations. No overall methodology version changes.
+
 ## HistoreeTees humor supplement — proposed release 1.3
 
 The [HISTOREE-002 five-page study](../brand-studies/HISTOREE-002-Humor-Study-2026-10-19.md) visually inspects 80 shirts and retains 53 candidate source interpretations. It adds [21 candidate operations, TRM-072–092](TRM-Catalog-072-092.md), and links sources to six existing recipes. The proposed active catalog contains **89 candidates** (68 existing + 21 additions); the historical 68-recipe Etsy ranking below remains unchanged and does not rank the new DTC entries.

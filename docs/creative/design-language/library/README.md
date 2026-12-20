@@ -4,6 +4,16 @@
 
 Start with [24 retrieval directions](Directions.md), then inspect the linked source images and comparisons. [All 268 records](Index.md) provides the complete index; [Catalog.json](Catalog.json) preserves the structured captures. The directions are decision aids, not 24 new validated recipe families. Historical DLF membership/counts remain unchanged.
 
+## Targeted repertoire supplements
+
+[MANGROVE-01](../studies/MANGROVE-01/README.md) adds four image-backed teaching cases from a December 19 scan of 20 merchant-ranked tee listings: a calm graphic panel, a solid/outline motif group, a tonal mosaic with unequal cells, and an engraved action vignette. They are linked to VD-18, VD-19, VD-09 and VD-03 respectively. These are provisional variants with explicit fit and failure boundaries; three are back-led and are not front-qualified archive admissions. Keep the 268 archive records and 69 numbered teaching cases separate from this four-case supplement.
+
+[HAPPY-CAT-01](../studies/HAPPY-CAT-01/README.md) adds four further cases from 24 visually inspected listings: a shared-carrier scene, a staged setup/image/payoff, a maze-built silhouette and a quiet character ritual. Its storefront order was Recommended, not verified best sellers. HC-01/02 link to VD-03, HC-03 to VD-11 and HC-04 to VD-21. These first two studies contain eight separately labeled supplemental cases.
+
+[DADLORE-01](../studies/DADLORE-01/README.md) adds six cases from a 24-listing merchant-ranked screen and two targeted additions. It connects short-copy concept operations to physical storytelling, quiet gestures and contrasting typography. Its [color judgment boards](../studies/DADLORE-01/Color-judgment.md) compare 22 garment/artwork pairings and preserve preferred choices, alternatives and failures. Cases link to VD-02/05/13/14 as related structures or explicit voice contrasts. Across the three studies there are **14 supplemental cases**, not 14 new visual recipe families or archive admissions. [TRACE concept decodes](../../trace/brand-studies/DADLORE-001-Concept-Study.md) are separate from the visual captures.
+
+The purpose is to broaden design judgment and available recipes/voices, **not to shift the assortment toward design-led products**. [Supplemental-studies.json](Supplemental-studies.json) makes the captures discoverable. Direction searches show related study links; add `--include-supplements` to search their captures alongside the archive. Counts and results label the two pools separately. No original adaptation or sales/production validation is implied.
+
 ## Select in this order
 
 1. State the concept's communication job: action, emotional appreciation, verbal reversal, collecting, factual comparison, or another specific job. Keep authenticity, credible breadth and unaided buyer identity as separate gates.
