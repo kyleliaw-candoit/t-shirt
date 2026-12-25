@@ -86,6 +86,10 @@ The goal is to automate the right things.
 
 We intentionally avoid solving difficult automation problems before they become business bottlenecks.
 
+The intended operating model is a **portfolio of multiple brands running at the same time**, with ongoing launches of new brands and retirement of brands that do not work. For every active brand, the vision includes **new design drops every week, newsletters, and a CRM program**. Newsletter and CRM cadence remain to be defined; weekly refers to design drops.
+
+Case studies and service-provider assessments should use this company-wide model as their default perspective, including shared workflows, distinct brand identities, retention, founder workload, and economics across the portfolio. Still a Find is one brand application. Assess both immediate usefulness and future portfolio value without treating the long-term vision as authorization to build every capability now. See the [case-study and provider-assessment guidance](docs/company/Operating-Principles.md#case-study-and-provider-assessment-perspective--december-25-2026).
+
 ---
 
 # Company Philosophy
