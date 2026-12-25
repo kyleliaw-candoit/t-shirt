@@ -2,8 +2,8 @@
 title: Operating Principles
 owner: Knowledge Librarian
 status: Active
-version: 0.4
-last_updated: 2026-11-13
+version: 0.5
+last_updated: 2026-12-25
 reviewed_by: CEO
 ---
 
@@ -358,3 +358,22 @@ Founder instruction: when a task is not blocked or waiting on another task, proa
 - State execution truthfully: work performed during the session is not ongoing background work. Claim a background agent, monitoring or automation only when it has actually been started; this instruction alone does not create a schedule or reminder.
 
 Record material decisions and evidence in the repository, and keep the shared execution tracker current. Apply existing documentation/merge authorization to its actual scope; this execution preference is not a blanket approval of every proposed business decision.
+
+
+## Case-study and provider-assessment perspective — December 25, 2026
+
+Founder direction: study businesses, brands, tools, and service providers from the perspective of the **AI-native T-shirt business as a whole**. The intended operating model is multiple brands running concurrently, ongoing launches of new brands, and retirement of brands that do not work. Every active brand should have new design drops each week, newsletters, and a CRM program. Weekly is the design-release target; no newsletter frequency or CRM schedule was specified.
+
+Use this model as the default scope unless the Founder explicitly requests a narrower assessment. Still a Find may illustrate a finding, but its current niche, aesthetic, or stage must not define the company's full opportunity set.
+
+For each relevant study, assess:
+
+- **Brand portfolio:** distinct positioning and voice across brands; repeatable launch, validation, continuation, and retirement; reusable learning without homogenizing brands.
+- **Weekly design releases:** sustainable research, concept development, artwork, review, merchandising, product setup, and launch-asset production for every active brand.
+- **Newsletters and CRM:** audience growth, useful brand-specific content, segmentation, lifecycle communication, repeat purchase, and retention. Separate observed capabilities from inferred potential.
+- **AI-native operating efficiency:** work that agents can actually execute, supported integrations, repeatability, exception handling, and founder time per brand, launch, and weekly release.
+- **Portfolio economics and flexibility:** shared versus per-brand costs, usage and contact-based charges where relevant, marginal cost of adding a brand or release, and switching or retirement costs. Assess production and inventory commitments when applicable.
+
+State the company-wide implication first, then any brand-specific application. Distinguish usefulness today from future value and name the evidence or trigger that would justify adoption. Mark dimensions unsupported by public evidence as unknown; do not force every case to offer all five capabilities.
+
+This direction defines the assessment lens and intended operating model. It preserves evidence-led sequencing and earned complexity; it does not declare these capabilities operational, activate schedules, send communications, or authorize brand launches, retirements, spending, or system changes.
